@@ -432,7 +432,7 @@ function alRecibirPosicion(pos) {
 function alFallarGps() {
   const aviso = $("aviso-ubicacion");
   aviso.hidden = false;
-  aviso.textContent = "Activa la ubicación del celular y da permiso a ¿Qué dan? para ver los cines cercanos.";
+  aviso.textContent = "Activa la ubicación del celular y da permiso a BogoCine para ver los cines cercanos.";
 }
 
 async function iniciarUbicacion() {

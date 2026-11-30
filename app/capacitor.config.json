@@ -1,6 +1,6 @@
 {
   "appId": "co.bogocine.app",
-  "appName": "¿Qué dan?",
+  "appName": "BogoCine",
   "webDir": "www",
   "server": {
     "androidScheme": "https"

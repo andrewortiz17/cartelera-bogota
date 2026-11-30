@@ -1,4 +1,4 @@
-/* ¿Qué dan? (antes BogoCine) — paleta de sala de cine: pantalla negra, telón rojo, latón dorado, papel crema */
+/* BogoCine — paleta de sala de cine: pantalla negra, telón rojo, latón dorado, papel crema */
 @font-face { font-family: "Bebas Neue"; src: url(vendor/fonts/bebas-neue-latin-400-normal.woff2) format("woff2"); font-display: swap; }
 @font-face { font-family: "Inter"; font-weight: 400; src: url(vendor/fonts/inter-latin-400-normal.woff2) format("woff2"); font-display: swap; }
 @font-face { font-family: "Inter"; font-weight: 600; src: url(vendor/fonts/inter-latin-600-normal.woff2) format("woff2"); font-display: swap; }
