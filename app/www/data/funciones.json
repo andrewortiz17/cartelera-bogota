@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-02T03:44:08-05:00",
+ "generado": "2026-12-02T10:25:28-05:00",
  "estado": {
   "cinemark": {
    "funciones": 167,
@@ -14,7 +14,7 @@
    "error": null
   },
   "cinepolis": {
-   "funciones": 175,
+   "funciones": 208,
    "error": null
   },
   "viziona": {
@@ -41,14 +41,14 @@
  "posters": {
   "El gato con sombrero": "https://static.cinepolis.com/img/peliculas/53860/1/1/53860.jpg",
   "Clc-fut | colecciones: fútbol": "https://cinematecadebogota.gov.co/sites/default/files/styles/poster/public/2026-10/CLC-FUT_AFICHE%20%281%29.jpg?itok=m8Aksy-T",
-  "Hechizo: bienvenidos a hexe": "https://d1h560xa7cmqwq.cloudfront.net/movies-poster/1792605972076-HECHIZO BIENVENIDOS A HEXE_.webp",
+  "Hechizo: bienvenidos a hexe": "https://d11w3vv8f1cdqg.cloudfront.net/movies-poster/1792605972076-HECHIZO BIENVENIDOS A HEXE_.webp",
   "Wt-cro1 | world tour: croacia 1": "https://cinematecadebogota.gov.co/sites/default/files/styles/poster/public/2026-10/WT-CROACIA%201_AFICHE.jpg?itok=qOkTDGDo",
   "Juegos del hambre: amanecer": "https://static.cinepolis.com/img/peliculas/54259/1/1/54259.jpg",
   "Tierra de mi padre": "https://cinematecadebogota.gov.co/sites/default/files/styles/poster/public/2026-10/Tierra-de-mi-padre_webp.JPG?itok=8VqnmKwX",
-  "La nueva focker": "https://d11w3vv8f1cdqg.cloudfront.net/movies-poster/1793723931916-FIL_INTL_Teaser_1sheet_WatchingYou_OV_1080x1350_LAS_.webp",
+  "La nueva focker": "https://d1h560xa7cmqwq.cloudfront.net/movies-poster/1793723931916-FIL_INTL_Teaser_1sheet_WatchingYou_OV_1080x1350_LAS_.webp",
   "Quedate conmigo": "https://score.vizionacines.com/scoreimg/imgpel/440.jpg",
   "Ebenezer": "https://static.cinepolis.com/img/peliculas/54048/1/1/54048.jpg",
-  "Ramayana": "https://d2gok2bmf4ckrg.cloudfront.net/movies-poster/1795108492024-RAMA_INTL_Online_1080x1350_TSR_04_LAS_.webp",
+  "Ramayana": "https://dqq1cn0vfegag.cloudfront.net/movies-poster/1795108492024-RAMA_INTL_Online_1080x1350_TSR_04_LAS_.webp",
   "Cn-exp | competencia nacional experimental": "https://cinematecadebogota.gov.co/sites/default/files/styles/poster/public/2026-10/CN-EXP_AFICHE%20%281%29.jpg?itok=3_XcjxW3",
   "Ci-ani1 | competencia internacional animación 1": "https://cinematecadebogota.gov.co/sites/default/files/styles/poster/public/2026-10/CI-ANI1_AFICHE.jpg?itok=l6-Y4e-L",
   "Yo soy rocky": "https://assets.cinemark-core.com/5db771be04daec00076df3f5/vista/movies/6ae4ba5517e69207e5ea000f/common/yo-soy-rocky-114022-1793482545610",
@@ -62,22 +62,22 @@
   "热辣滚烫 yolo": "https://cinemania.com.co/wp-content/uploads/2026/09/falsificador.jpg",
   "抓娃娃 Successor": "https://cinemania.com.co/wp-content/uploads/2026/08/padre.jpg",
   "F3-02 | fanático freak fantástico 2": "https://cinematecadebogota.gov.co/sites/default/files/styles/poster/public/2026-10/F3-02_AFICHE.jpg?itok=Uv0jGGAa",
-  "HABITACIÓN Nº13": "https://d1h560xa7cmqwq.cloudfront.net/movies-poster/1795634317167-Poster.webp",
+  "HABITACIÓN Nº13": "https://d2gok2bmf4ckrg.cloudfront.net/movies-poster/1795634317167-Poster.webp",
   "Ci-doc2 | competencia internacional documental 2": "https://cinematecadebogota.gov.co/sites/default/files/styles/poster/public/2026-10/CI-DOC2_AFICHE.jpg?itok=_Dnabj0N",
   "Pac-fic | panorama colombia: ficción": "https://cinematecadebogota.gov.co/sites/default/files/styles/poster/public/2026-10/PAC_FIC_AFICHE.jpg?itok=YC1uMh54",
   "Minotauro": "https://cinematecadebogota.gov.co/sites/default/files/styles/poster/public/2026-10/Poster_Minotauro_PaginaWeb.JPG?itok=KsKQKxxZ",
-  "La caja del demonio": "https://dqq1cn0vfegag.cloudfront.net/movies-poster/1788990141440-LOCKBOX_PayOff_Regionalizado_.webp",
-  "El Bulo": "https://dqq1cn0vfegag.cloudfront.net/movies-poster/1795563007374-Poster_.webp",
+  "La caja del demonio": "https://d1h560xa7cmqwq.cloudfront.net/movies-poster/1788990141440-LOCKBOX_PayOff_Regionalizado_.webp",
+  "El Bulo": "https://d2gok2bmf4ckrg.cloudfront.net/movies-poster/1795563007374-Poster_.webp",
   "Pinocho sin cuerdas": "https://assets.cinemark-core.com/5db771be04daec00076df3f5/vista/movies/6aee2996f8c909a6d43c5e51/common/pinocho-sin-cuerdas-114036-1794228679632",
   "Clayface": "https://score.vizionacines.com/scoreimg/imgpel/388.jpg",
   "Cn-doc | competencia nacional documental": "https://cinematecadebogota.gov.co/sites/default/files/styles/poster/public/2026-10/CN-DOC_AFICHE.jpg?itok=OYXGCHN1",
   "Clc-divx | colecciones: disidencias": "https://cinematecadebogota.gov.co/sites/default/files/styles/poster/public/2026-10/CLC-DIVX_AFICHE.jpg?itok=ofzM9jyT",
-  "Noche sin paz 2": "https://d2gok2bmf4ckrg.cloudfront.net/movies-poster/1786469982097-VN2_INTL_Teaser_Social_4x5_LAS_.webp",
+  "Noche sin paz 2": "https://d11w3vv8f1cdqg.cloudfront.net/movies-poster/1786469982097-VN2_INTL_Teaser_Social_4x5_LAS_.webp",
   "City-bcn2 | viva la ciudad: barcelona 2": "https://cinematecadebogota.gov.co/sites/default/files/styles/poster/public/2026-10/CITY-BCN2_AFICHE.jpg?itok=EoTZC3s1",
   "La psicópata": "https://d1h560xa7cmqwq.cloudfront.net/movies-poster/1793143001928-VICTORIAN_PSYCHO_1_SHT_ALT_ART_Regionalizado_.webp",
+  "Spider-Man: Un Nuevo (Nuevo) Día": "https://static.cinepolis.com/img/peliculas/54467/1/1/54467.jpg",
   "Como tener amante y no morir en el intento": "https://static.cinepolis.com/img/peliculas/54257/1/1/54257.jpg",
   "Cn-ani | competencia nacional animación": "https://cinematecadebogota.gov.co/sites/default/files/styles/poster/public/2026-10/CN-ANI_AFICHE%20%281%29.jpg?itok=rb4FX1kK",
-  "Spider-Man: Un Nuevo (Nuevo) Día": "https://static.cinepolis.com/img/peliculas/54467/1/1/54467.jpg",
   "Wt-cro2 | world tour: croacia 2": "https://cinematecadebogota.gov.co/sites/default/files/styles/poster/public/2026-10/WT-CROACIA%202_AFICHE.jpg?itok=AgGF1Thr",
   "Josephine": "https://static.cinepolis.com/img/peliculas/54256/1/1/54256.jpg",
   "Con-bra | conexión: brasil": "https://cinematecadebogota.gov.co/sites/default/files/styles/poster/public/2026-10/CON-BRA.jpg?itok=DqsZstaw",
@@ -86,7 +86,7 @@
   "Cefe chapinero": "https://cinematecadebogota.gov.co/sites/default/files/styles/poster/public/2026-08/NOC_Key-Artwork_GRID_ES-CO_Jan15%20%281%29_0.png?itok=PAlfIqkB",
   "Cuento diabólico": "https://static.cinepolis.com/img/peliculas/53863/1/1/53863.jpg",
   "Es-metro | especial metrópolis: cuerpos del futuro": "https://cinematecadebogota.gov.co/sites/default/files/styles/poster/public/2026-10/ES-METRO_AFICHE.jpg?itok=0Y46xvtd",
-  "Spider-man nuevo día ex": "https://assets.cinemark-core.com/5db771be04daec00076df3f5/vista/movies/6aff3b86f8fd96980048f205/common/spider-man-nuevo-dia-ex-1000724-1796049659194",
+  "Spider-man nuevo día ex": "https://assets.cinemark-core.com/5db771be04daec00076df3f5/vista/movies/6b101c29f2a228ddab94c234/common/spider-man-nuevo-dia-ex-114356-1796220253100",
   "F3-03 | fanático freak fantástico 3": "https://cinematecadebogota.gov.co/sites/default/files/styles/poster/public/2026-10/F3-03_AFICHE.jpg?itok=S7Fs8NBe",
   "Atrapados en mar abierto": "https://score.vizionacines.com/scoreimg/imgpel/459.jpg",
   "Ci-ani2 | competencia internacional animación 2": "https://cinematecadebogota.gov.co/sites/default/files/styles/poster/public/2026-10/CI-ANI2_AFICHE.jpg?itok=Pg6wVTwQ",
@@ -4642,6 +4642,18 @@
    "fuente": "cinemateca"
   },
   {
+   "sala_id": "cp-mallplaza-nqs",
+   "pelicula": "Noche sin paz 2",
+   "hora": "2026-12-03T14:00:00-05:00",
+   "titulo_original": "Violent night 2",
+   "formato": "2D",
+   "idioma": "Doblada",
+   "clasificacion": "A15",
+   "duracion_min": 110,
+   "url_compra": "https://cinepolis.com.co/cartelera/bogota-colombia",
+   "fuente": "cinepolis"
+  },
+  {
    "sala_id": "vz-eden",
    "pelicula": "La nueva focker",
    "hora": "2026-12-03T14:00:00-05:00",
@@ -4664,6 +4676,18 @@
    "duracion_min": null,
    "url_compra": "https://vizionacines.com/",
    "fuente": "viziona"
+  },
+  {
+   "sala_id": "cp-mallplaza-nqs",
+   "pelicula": "El gato con sombrero",
+   "hora": "2026-12-03T14:20:00-05:00",
+   "titulo_original": "",
+   "formato": "2D",
+   "idioma": "Doblada",
+   "clasificacion": "A7",
+   "duracion_min": 115,
+   "url_compra": "https://cinepolis.com.co/cartelera/bogota-colombia",
+   "fuente": "cinepolis"
   },
   {
    "sala_id": "rf-americas",
@@ -4726,6 +4750,18 @@
    "fuente": "royal_films"
   },
   {
+   "sala_id": "cp-mallplaza-nqs",
+   "pelicula": "Spider-Man: Un Nuevo (Nuevo) Día",
+   "hora": "2026-12-03T14:40:00-05:00",
+   "titulo_original": "",
+   "formato": "2D",
+   "idioma": "Doblada",
+   "clasificacion": "A12",
+   "duracion_min": 152,
+   "url_compra": "https://cinepolis.com.co/cartelera/bogota-colombia",
+   "fuente": "cinepolis"
+  },
+  {
    "sala_id": "vz-eden",
    "pelicula": "Hechizo: bienvenidos a hexe",
    "hora": "2026-12-03T14:40:00-05:00",
@@ -4775,6 +4811,18 @@
   },
   {
    "sala_id": "cp-hayuelos",
+   "pelicula": "Spider-Man: Un Nuevo (Nuevo) Día",
+   "hora": "2026-12-03T15:00:00-05:00",
+   "titulo_original": "",
+   "formato": "2D",
+   "idioma": "Doblada",
+   "clasificacion": "A12",
+   "duracion_min": 152,
+   "url_compra": "https://cinepolis.com.co/cartelera/bogota-colombia",
+   "fuente": "cinepolis"
+  },
+  {
+   "sala_id": "cp-mallplaza-nqs",
    "pelicula": "Spider-Man: Un Nuevo (Nuevo) Día",
    "hora": "2026-12-03T15:00:00-05:00",
    "titulo_original": "",
@@ -4918,6 +4966,18 @@
    "fuente": "viziona"
   },
   {
+   "sala_id": "cp-mallplaza-nqs",
+   "pelicula": "Ebenezer",
+   "hora": "2026-12-03T15:50:00-05:00",
+   "titulo_original": "",
+   "formato": "2D",
+   "idioma": "Doblada",
+   "clasificacion": "A12",
+   "duracion_min": 100,
+   "url_compra": "https://cinepolis.com.co/cartelera/bogota-colombia",
+   "fuente": "cinepolis"
+  },
+  {
    "sala_id": "rf-milenio",
    "pelicula": "Noche sin paz 2",
    "hora": "2026-12-03T15:50:00-05:00",
@@ -5026,6 +5086,18 @@
    "fuente": "royal_films"
   },
   {
+   "sala_id": "cp-mallplaza-nqs",
+   "pelicula": "Noche sin paz 2",
+   "hora": "2026-12-03T16:25:00-05:00",
+   "titulo_original": "Violent night 2",
+   "formato": "2D",
+   "idioma": "Doblada",
+   "clasificacion": "A15",
+   "duracion_min": 110,
+   "url_compra": "https://cinepolis.com.co/cartelera/bogota-colombia",
+   "fuente": "cinepolis"
+  },
+  {
    "sala_id": "cp-hayuelos",
    "pelicula": "El gato con sombrero",
    "hora": "2026-12-03T16:30:00-05:00",
@@ -5122,6 +5194,18 @@
    "fuente": "viziona"
   },
   {
+   "sala_id": "cp-mallplaza-nqs",
+   "pelicula": "El gato con sombrero",
+   "hora": "2026-12-03T16:55:00-05:00",
+   "titulo_original": "",
+   "formato": "2D",
+   "idioma": "Doblada",
+   "clasificacion": "A7",
+   "duracion_min": 115,
+   "url_compra": "https://cinepolis.com.co/cartelera/bogota-colombia",
+   "fuente": "cinepolis"
+  },
+  {
    "sala_id": "cine-cinemateca",
    "pelicula": "Ci-fic1 | competencia internacional ficción 1",
    "hora": "2026-12-03T17:00:00-05:00",
@@ -5168,6 +5252,18 @@
    "duracion_min": 109,
    "url_compra": "https://www.cinemasroyalfilms.com/pelicula/4197/hechizo:-bienvenidos-a-hexe",
    "fuente": "royal_films"
+  },
+  {
+   "sala_id": "cp-mallplaza-nqs",
+   "pelicula": "Juegos del hambre: amanecer",
+   "hora": "2026-12-03T17:15:00-05:00",
+   "titulo_original": "",
+   "formato": "2D",
+   "idioma": "Doblada",
+   "clasificacion": "A12",
+   "duracion_min": 158,
+   "url_compra": "https://cinepolis.com.co/cartelera/bogota-colombia",
+   "fuente": "cinepolis"
   },
   {
    "sala_id": "vz-eden",
@@ -5338,6 +5434,18 @@
    "fuente": "royal_films"
   },
   {
+   "sala_id": "cp-mallplaza-nqs",
+   "pelicula": "Spider-Man: Un Nuevo (Nuevo) Día",
+   "hora": "2026-12-03T18:05:00-05:00",
+   "titulo_original": "",
+   "formato": "2D",
+   "idioma": "Doblada",
+   "clasificacion": "A12",
+   "duracion_min": 152,
+   "url_compra": "https://cinepolis.com.co/cartelera/bogota-colombia",
+   "fuente": "cinepolis"
+  },
+  {
    "sala_id": "cp-hayuelos",
    "pelicula": "Ebenezer",
    "hora": "2026-12-03T18:15:00-05:00",
@@ -5470,6 +5578,18 @@
    "fuente": "cinepolis"
   },
   {
+   "sala_id": "cp-mallplaza-nqs",
+   "pelicula": "Como tener amante y no morir en el intento",
+   "hora": "2026-12-03T18:55:00-05:00",
+   "titulo_original": "",
+   "formato": "2D",
+   "idioma": "Español",
+   "clasificacion": "A15",
+   "duracion_min": 90,
+   "url_compra": "https://cinepolis.com.co/cartelera/bogota-colombia",
+   "fuente": "cinepolis"
+  },
+  {
    "sala_id": "cine-cinemateca",
    "pelicula": "Ci-ani2 | competencia internacional animación 2",
    "hora": "2026-12-03T19:00:00-05:00",
@@ -5566,6 +5686,18 @@
    "fuente": "cinepolis"
   },
   {
+   "sala_id": "cp-mallplaza-nqs",
+   "pelicula": "Noche sin paz 2",
+   "hora": "2026-12-03T19:20:00-05:00",
+   "titulo_original": "Violent night 2",
+   "formato": "2D",
+   "idioma": "Doblada",
+   "clasificacion": "A15",
+   "duracion_min": 110,
+   "url_compra": "https://cinepolis.com.co/cartelera/bogota-colombia",
+   "fuente": "cinepolis"
+  },
+  {
    "sala_id": "rf-villa-del-rio",
    "pelicula": "La psicópata",
    "hora": "2026-12-03T19:20:00-05:00",
@@ -5648,6 +5780,18 @@
    "duracion_min": null,
    "url_compra": "https://vizionacines.com/",
    "fuente": "viziona"
+  },
+  {
+   "sala_id": "cp-mallplaza-nqs",
+   "pelicula": "La nueva focker",
+   "hora": "2026-12-03T19:40:00-05:00",
+   "titulo_original": "Focker in law",
+   "formato": "2D",
+   "idioma": "Doblada",
+   "clasificacion": "A12",
+   "duracion_min": 105,
+   "url_compra": "https://cinepolis.com.co/cartelera/bogota-colombia",
+   "fuente": "cinepolis"
   },
   {
    "sala_id": "cp-hayuelos",
@@ -5826,6 +5970,18 @@
    "idioma": "Doblada",
    "clasificacion": "A15",
    "duracion_min": 121,
+   "url_compra": "https://cinepolis.com.co/cartelera/bogota-colombia",
+   "fuente": "cinepolis"
+  },
+  {
+   "sala_id": "cp-mallplaza-nqs",
+   "pelicula": "Juegos del hambre: amanecer",
+   "hora": "2026-12-03T20:45:00-05:00",
+   "titulo_original": "",
+   "formato": "2D",
+   "idioma": "Doblada",
+   "clasificacion": "A12",
+   "duracion_min": 158,
    "url_compra": "https://cinepolis.com.co/cartelera/bogota-colombia",
    "fuente": "cinepolis"
   },
@@ -6046,6 +6202,18 @@
    "fuente": "cinepolis"
   },
   {
+   "sala_id": "cp-mallplaza-nqs",
+   "pelicula": "Spider-Man: Un Nuevo (Nuevo) Día",
+   "hora": "2026-12-03T21:45:00-05:00",
+   "titulo_original": "",
+   "formato": "2D",
+   "idioma": "Doblada",
+   "clasificacion": "A12",
+   "duracion_min": 152,
+   "url_compra": "https://cinepolis.com.co/cartelera/bogota-colombia",
+   "fuente": "cinepolis"
+  },
+  {
    "sala_id": "rf-villa-del-rio",
    "pelicula": "La psicópata",
    "hora": "2026-12-03T21:50:00-05:00",
@@ -6066,6 +6234,18 @@
    "idioma": "Doblada",
    "clasificacion": "A12",
    "duracion_min": 105,
+   "url_compra": "https://cinepolis.com.co/cartelera/bogota-colombia",
+   "fuente": "cinepolis"
+  },
+  {
+   "sala_id": "cp-mallplaza-nqs",
+   "pelicula": "Noche sin paz 2",
+   "hora": "2026-12-03T22:00:00-05:00",
+   "titulo_original": "Violent night 2",
+   "formato": "2D",
+   "idioma": "Doblada",
+   "clasificacion": "A15",
+   "duracion_min": 110,
    "url_compra": "https://cinepolis.com.co/cartelera/bogota-colombia",
    "fuente": "cinepolis"
   },
@@ -6092,6 +6272,18 @@
    "duracion_min": 102,
    "url_compra": "https://www.cinemasroyalfilms.com/pelicula/4199/la-psic%C3%B3pata",
    "fuente": "royal_films"
+  },
+  {
+   "sala_id": "cp-mallplaza-nqs",
+   "pelicula": "La nueva focker",
+   "hora": "2026-12-03T22:10:00-05:00",
+   "titulo_original": "Focker in law",
+   "formato": "2D",
+   "idioma": "Doblada",
+   "clasificacion": "A12",
+   "duracion_min": 105,
+   "url_compra": "https://cinepolis.com.co/cartelera/bogota-colombia",
+   "fuente": "cinepolis"
   },
   {
    "sala_id": "cine-cinemateca",
@@ -6178,6 +6370,30 @@
    "fuente": "cinemateca"
   },
   {
+   "sala_id": "cp-mallplaza-nqs",
+   "pelicula": "Noche sin paz 2",
+   "hora": "2026-12-04T14:00:00-05:00",
+   "titulo_original": "Violent night 2",
+   "formato": "2D",
+   "idioma": "Doblada",
+   "clasificacion": "A15",
+   "duracion_min": 110,
+   "url_compra": "https://cinepolis.com.co/cartelera/bogota-colombia",
+   "fuente": "cinepolis"
+  },
+  {
+   "sala_id": "cp-mallplaza-nqs",
+   "pelicula": "El gato con sombrero",
+   "hora": "2026-12-04T14:20:00-05:00",
+   "titulo_original": "",
+   "formato": "2D",
+   "idioma": "Doblada",
+   "clasificacion": "A7",
+   "duracion_min": 115,
+   "url_compra": "https://cinepolis.com.co/cartelera/bogota-colombia",
+   "fuente": "cinepolis"
+  },
+  {
    "sala_id": "rf-villa-del-rio",
    "pelicula": "La psicópata",
    "hora": "2026-12-04T14:20:00-05:00",
@@ -6188,6 +6404,18 @@
    "duracion_min": 102,
    "url_compra": "https://www.cinemasroyalfilms.com/pelicula/4199/la-psic%C3%B3pata",
    "fuente": "royal_films"
+  },
+  {
+   "sala_id": "cp-mallplaza-nqs",
+   "pelicula": "Ebenezer",
+   "hora": "2026-12-04T14:25:00-05:00",
+   "titulo_original": "",
+   "formato": "2D",
+   "idioma": "Doblada",
+   "clasificacion": "A12",
+   "duracion_min": 100,
+   "url_compra": "https://cinepolis.com.co/cartelera/bogota-colombia",
+   "fuente": "cinepolis"
   },
   {
    "sala_id": "cp-hayuelos",
@@ -6212,6 +6440,18 @@
    "duracion_min": 109,
    "url_compra": "https://www.cinemasroyalfilms.com/pelicula/4197/hechizo:-bienvenidos-a-hexe",
    "fuente": "royal_films"
+  },
+  {
+   "sala_id": "cp-mallplaza-nqs",
+   "pelicula": "Spider-Man: Un Nuevo (Nuevo) Día",
+   "hora": "2026-12-04T14:40:00-05:00",
+   "titulo_original": "",
+   "formato": "2D",
+   "idioma": "Doblada",
+   "clasificacion": "A12",
+   "duracion_min": 152,
+   "url_compra": "https://cinepolis.com.co/cartelera/bogota-colombia",
+   "fuente": "cinepolis"
   },
   {
    "sala_id": "cp-hayuelos",
@@ -6258,6 +6498,18 @@
    "idioma": "Español",
    "clasificacion": "A15",
    "duracion_min": 90,
+   "url_compra": "https://cinepolis.com.co/cartelera/bogota-colombia",
+   "fuente": "cinepolis"
+  },
+  {
+   "sala_id": "cp-mallplaza-nqs",
+   "pelicula": "Spider-Man: Un Nuevo (Nuevo) Día",
+   "hora": "2026-12-04T15:00:00-05:00",
+   "titulo_original": "",
+   "formato": "2D",
+   "idioma": "Doblada",
+   "clasificacion": "A12",
+   "duracion_min": 152,
    "url_compra": "https://cinepolis.com.co/cartelera/bogota-colombia",
    "fuente": "cinepolis"
   },
@@ -6454,6 +6706,18 @@
    "fuente": "royal_films"
   },
   {
+   "sala_id": "cp-mallplaza-nqs",
+   "pelicula": "Noche sin paz 2",
+   "hora": "2026-12-04T16:25:00-05:00",
+   "titulo_original": "Violent night 2",
+   "formato": "2D",
+   "idioma": "Doblada",
+   "clasificacion": "A15",
+   "duracion_min": 110,
+   "url_compra": "https://cinepolis.com.co/cartelera/bogota-colombia",
+   "fuente": "cinepolis"
+  },
+  {
    "sala_id": "cp-hayuelos",
    "pelicula": "Hechizo: bienvenidos a hexe",
    "hora": "2026-12-04T16:30:00-05:00",
@@ -6502,6 +6766,18 @@
    "fuente": "royal_films"
   },
   {
+   "sala_id": "cp-mallplaza-nqs",
+   "pelicula": "El gato con sombrero",
+   "hora": "2026-12-04T16:55:00-05:00",
+   "titulo_original": "",
+   "formato": "2D",
+   "idioma": "Doblada",
+   "clasificacion": "A7",
+   "duracion_min": 115,
+   "url_compra": "https://cinepolis.com.co/cartelera/bogota-colombia",
+   "fuente": "cinepolis"
+  },
+  {
    "sala_id": "cine-cinemateca",
    "pelicula": "So-fco | selección - fuera de competencia",
    "hora": "2026-12-04T17:00:00-05:00",
@@ -6515,6 +6791,18 @@
   },
   {
    "sala_id": "cp-hayuelos",
+   "pelicula": "Yorushika Concert Film \"Plagiarism\"",
+   "hora": "2026-12-04T17:00:00-05:00",
+   "titulo_original": "",
+   "formato": "2D",
+   "idioma": "Subtitulada",
+   "clasificacion": "A12",
+   "duracion_min": 88,
+   "url_compra": "https://cinepolis.com.co/cartelera/bogota-colombia",
+   "fuente": "cinepolis"
+  },
+  {
+   "sala_id": "cp-mallplaza-nqs",
    "pelicula": "Yorushika Concert Film \"Plagiarism\"",
    "hora": "2026-12-04T17:00:00-05:00",
    "titulo_original": "",
@@ -6548,6 +6836,18 @@
    "duracion_min": 109,
    "url_compra": "https://www.cinemasroyalfilms.com/pelicula/4197/hechizo:-bienvenidos-a-hexe",
    "fuente": "royal_films"
+  },
+  {
+   "sala_id": "cp-mallplaza-nqs",
+   "pelicula": "Juegos del hambre: amanecer",
+   "hora": "2026-12-04T17:15:00-05:00",
+   "titulo_original": "",
+   "formato": "2D",
+   "idioma": "Doblada",
+   "clasificacion": "A12",
+   "duracion_min": 158,
+   "url_compra": "https://cinepolis.com.co/cartelera/bogota-colombia",
+   "fuente": "cinepolis"
   },
   {
    "sala_id": "cp-plaza-claro",
@@ -6632,6 +6932,18 @@
    "duracion_min": 109,
    "url_compra": "https://www.cinemasroyalfilms.com/pelicula/4197/hechizo:-bienvenidos-a-hexe",
    "fuente": "royal_films"
+  },
+  {
+   "sala_id": "cp-mallplaza-nqs",
+   "pelicula": "Spider-Man: Un Nuevo (Nuevo) Día",
+   "hora": "2026-12-04T18:05:00-05:00",
+   "titulo_original": "",
+   "formato": "2D",
+   "idioma": "Doblada",
+   "clasificacion": "A12",
+   "duracion_min": 152,
+   "url_compra": "https://cinepolis.com.co/cartelera/bogota-colombia",
+   "fuente": "cinepolis"
   },
   {
    "sala_id": "cp-hayuelos",
@@ -6826,6 +7138,18 @@
    "fuente": "royal_films"
   },
   {
+   "sala_id": "cp-mallplaza-nqs",
+   "pelicula": "Como tener amante y no morir en el intento",
+   "hora": "2026-12-04T19:05:00-05:00",
+   "titulo_original": "",
+   "formato": "2D",
+   "idioma": "Español",
+   "clasificacion": "A15",
+   "duracion_min": 90,
+   "url_compra": "https://cinepolis.com.co/cartelera/bogota-colombia",
+   "fuente": "cinepolis"
+  },
+  {
    "sala_id": "cp-hayuelos",
    "pelicula": "La nueva focker",
    "hora": "2026-12-04T19:15:00-05:00",
@@ -6834,6 +7158,18 @@
    "idioma": "Doblada",
    "clasificacion": "A12",
    "duracion_min": 105,
+   "url_compra": "https://cinepolis.com.co/cartelera/bogota-colombia",
+   "fuente": "cinepolis"
+  },
+  {
+   "sala_id": "cp-mallplaza-nqs",
+   "pelicula": "Noche sin paz 2",
+   "hora": "2026-12-04T19:20:00-05:00",
+   "titulo_original": "Violent night 2",
+   "formato": "2D",
+   "idioma": "Doblada",
+   "clasificacion": "A15",
+   "duracion_min": 110,
    "url_compra": "https://cinepolis.com.co/cartelera/bogota-colombia",
    "fuente": "cinepolis"
   },
@@ -6889,6 +7225,18 @@
    "sala_id": "cp-plaza-claro",
    "pelicula": "La nueva focker",
    "hora": "2026-12-04T19:30:00-05:00",
+   "titulo_original": "Focker in law",
+   "formato": "2D",
+   "idioma": "Doblada",
+   "clasificacion": "A12",
+   "duracion_min": 105,
+   "url_compra": "https://cinepolis.com.co/cartelera/bogota-colombia",
+   "fuente": "cinepolis"
+  },
+  {
+   "sala_id": "cp-mallplaza-nqs",
+   "pelicula": "La nueva focker",
+   "hora": "2026-12-04T19:40:00-05:00",
    "titulo_original": "Focker in law",
    "formato": "2D",
    "idioma": "Doblada",
@@ -7026,6 +7374,18 @@
    "idioma": "Doblada",
    "clasificacion": "A15",
    "duracion_min": 121,
+   "url_compra": "https://cinepolis.com.co/cartelera/bogota-colombia",
+   "fuente": "cinepolis"
+  },
+  {
+   "sala_id": "cp-mallplaza-nqs",
+   "pelicula": "Juegos del hambre: amanecer",
+   "hora": "2026-12-04T20:45:00-05:00",
+   "titulo_original": "",
+   "formato": "2D",
+   "idioma": "Doblada",
+   "clasificacion": "A12",
+   "duracion_min": 158,
    "url_compra": "https://cinepolis.com.co/cartelera/bogota-colombia",
    "fuente": "cinepolis"
   },
@@ -7174,6 +7534,18 @@
    "fuente": "cinepolis"
   },
   {
+   "sala_id": "cp-mallplaza-nqs",
+   "pelicula": "Spider-Man: Un Nuevo (Nuevo) Día",
+   "hora": "2026-12-04T21:45:00-05:00",
+   "titulo_original": "",
+   "formato": "2D",
+   "idioma": "Doblada",
+   "clasificacion": "A12",
+   "duracion_min": 152,
+   "url_compra": "https://cinepolis.com.co/cartelera/bogota-colombia",
+   "fuente": "cinepolis"
+  },
+  {
    "sala_id": "rf-villa-del-rio",
    "pelicula": "La psicópata",
    "hora": "2026-12-04T21:50:00-05:00",
@@ -7198,6 +7570,18 @@
    "fuente": "cinepolis"
   },
   {
+   "sala_id": "cp-mallplaza-nqs",
+   "pelicula": "Noche sin paz 2",
+   "hora": "2026-12-04T22:00:00-05:00",
+   "titulo_original": "Violent night 2",
+   "formato": "2D",
+   "idioma": "Doblada",
+   "clasificacion": "A15",
+   "duracion_min": 110,
+   "url_compra": "https://cinepolis.com.co/cartelera/bogota-colombia",
+   "fuente": "cinepolis"
+  },
+  {
    "sala_id": "cp-plaza-claro",
    "pelicula": "Josephine",
    "hora": "2026-12-04T22:00:00-05:00",
@@ -7218,6 +7602,18 @@
    "idioma": "Doblada",
    "clasificacion": "A12",
    "duracion_min": 102,
+   "url_compra": "https://cinepolis.com.co/cartelera/bogota-colombia",
+   "fuente": "cinepolis"
+  },
+  {
+   "sala_id": "cp-mallplaza-nqs",
+   "pelicula": "La nueva focker",
+   "hora": "2026-12-04T22:10:00-05:00",
+   "titulo_original": "Focker in law",
+   "formato": "2D",
+   "idioma": "Doblada",
+   "clasificacion": "A12",
+   "duracion_min": 105,
    "url_compra": "https://cinepolis.com.co/cartelera/bogota-colombia",
    "fuente": "cinepolis"
   },
