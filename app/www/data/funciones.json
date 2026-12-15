@@ -1,8 +1,8 @@
 {
- "generado": "2026-12-15T03:23:28-05:00",
+ "generado": "2026-12-15T09:17:02-05:00",
  "estado": {
   "cinemark": {
-   "funciones": 538,
+   "funciones": 537,
    "error": null
   },
   "procinal": {
@@ -10,8 +10,9 @@
    "error": "0 funciones: revisar"
   },
   "royal_films": {
-   "funciones": 281,
-   "error": null
+   "funciones": 0,
+   "error": "TimeoutError: Locator.click: Timeout 30000ms exceeded.\nCall log:\n  - waiting for get_by_text(\"País\", exact=True).first\n    - locator resolved to <span class=\"current\" _ngcontent-vug-c46=\"\"> País </span>\n  - attempting click action\n    2 × waiting for element to be visible, enabled and stable\n      -",
+   "conservadas": 281
   },
   "cinepolis": {
    "funciones": 290,
@@ -6614,18 +6615,6 @@
    "duracion_min": 150,
    "url_compra": "https://cinepolis.com.co/cartelera/bogota-colombia",
    "fuente": "cinepolis"
-  },
-  {
-   "sala_id": "cm-colina",
-   "pelicula": "Avengers: doomsday",
-   "hora": "2026-12-16T14:55:00-05:00",
-   "titulo_original": "Avengers: doomsday",
-   "formato": "2D",
-   "idioma": "Doblada",
-   "clasificacion": "",
-   "duracion_min": 150,
-   "url_compra": "https://www.cinemark.com.co/ciudad/bogota/parque-colina",
-   "fuente": "cinemark"
   },
   {
    "sala_id": "cm-ensueno",
