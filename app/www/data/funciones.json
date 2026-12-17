@@ -1,8 +1,8 @@
 {
- "generado": "2026-12-16T15:16:00-05:00",
+ "generado": "2026-12-16T19:27:41-05:00",
  "estado": {
   "cinemark": {
-   "funciones": 446,
+   "funciones": 439,
    "error": null
   },
   "procinal": {
@@ -10,15 +10,16 @@
    "error": "0 funciones: revisar"
   },
   "royal_films": {
-   "funciones": 335,
-   "error": null
+   "funciones": 0,
+   "error": "TimeoutError: Locator.click: Timeout 30000ms exceeded.\nCall log:\n  - waiting for get_by_text(\"País\", exact=True).first\n    - locator resolved to <span class=\"current\" _ngcontent-tpx-c46=\"\"> País </span>\n  - attempting click action\n    2 × waiting for element to be visible, enabled and stable\n      -",
+   "conservadas": 298
   },
   "cinepolis": {
-   "funciones": 305,
+   "funciones": 273,
    "error": null
   },
   "viziona": {
-   "funciones": 90,
+   "funciones": 80,
    "error": null
   },
   "cinemateca": {
@@ -28,12 +29,11 @@
   "cinemania": {
    "funciones": 0,
    "error": "0 funciones: revisar",
-   "conservadas": 9
+   "conservadas": 3
   },
   "elmuro": {
-   "funciones": 0,
-   "error": "ConnectTimeout: HTTPSConnectionPool(host='cineclubelmuro.com', port=443): Max retries exceeded with url: /wp-json/tribe/events/v1/events?per_page=50&start_date=2026-12-16 (Caused by ConnectTimeoutError(<HTTPSConnection(host='cineclubelmuro.com', port=443) at 0x7ee860c709b0>, 'Connection to cineclube",
-   "conservadas": 6
+   "funciones": 6,
+   "error": null
   },
   "manual": {
    "funciones": 0,
@@ -41,28 +41,26 @@
   }
  },
  "posters": {
-  "Avengers: doomsday": "https://d1h560xa7cmqwq.cloudfront.net/movies-poster/1793734585929-3_ALTA_APPLEPIE_4DX_1Sht_DigiPrint_.webp",
-  "Duna: parte tres": "https://d2gok2bmf4ckrg.cloudfront.net/movies-poster/1795470212449-Poster_2.webp",
   "Caballo salvaje nueve": "https://cinematecadebogota.gov.co/sites/default/files/styles/poster/public/2026-11/CaballoNueve.jpg?itok=ylGaFVbW",
-  "Duna parte 3": "https://assets.cinemark-core.com/5db771be04daec00076df3f5/vista/movies/6a9b3ab0c01df9896847f5bf/common/duna-parte-3-112803-1788809722931",
-  "Calle málaga": "https://cinematecadebogota.gov.co/sites/default/files/styles/poster/public/2026-11/CalleMalaga.jpg?itok=jPMFHAlI",
-  "Los juegos del hambre: amanecer en la cosecha": "https://d2gok2bmf4ckrg.cloudfront.net/movies-poster/1786393635035-SOLSTICE_4x5_EXPLO_LAT_ESP_P2_.webp",
   "La séptima letra": "https://cinematecadebogota.gov.co/sites/default/files/styles/poster/public/2026-11/Imagen%20para%20comprimir.png?itok=EvrzGQZL",
-  "Josephine": "https://cinematecadebogota.gov.co/sites/default/files/styles/poster/public/2026-11/Josephine.JPG?itok=Euahrm9_",
   "Trilogía de oslo": "https://cinematecadebogota.gov.co/sites/default/files/styles/poster/public/2026-05/Trilog%C3%ADa%20Oslo_0.PNG?itok=CptXs2rV",
-  "El ángel guardian": "https://d11w3vv8f1cdqg.cloudfront.net/movies-poster/1795025091801-Poster_El Angel Guardian_.webp",
-  "Hechizo: bienvenidos a hexe": "https://d11w3vv8f1cdqg.cloudfront.net/movies-poster/1792605972076-HECHIZO BIENVENIDOS A HEXE_.webp",
   "Dolor y gloria": "https://cinematecadebogota.gov.co/sites/default/files/styles/poster/public/2026-11/DolorGloria.jpg?itok=rdTKJJvt",
-  "¡behemoth!": "https://assets.cinemark-core.com/5db771be04daec00076df3f5/vista/movies/6b059aaff2fa6bb82a163458/common/behemoth-114131-1795541776748",
-  "La nueva focker": "https://dqq1cn0vfegag.cloudfront.net/movies-poster/1793723931916-FIL_INTL_Teaser_1sheet_WatchingYou_OV_1080x1350_LAS_.webp",
-  "Tierra de mi padre": "https://cinematecadebogota.gov.co/sites/default/files/styles/poster/public/2026-10/Tierra-de-mi-padre_webp.JPG?itok=8VqnmKwX",
+  "Duna: parte tres": "https://d2gok2bmf4ckrg.cloudfront.net/movies-poster/1795470212449-Poster_2.webp",
+  "Avengers: doomsday": "https://d1h560xa7cmqwq.cloudfront.net/movies-poster/1793734585929-3_ALTA_APPLEPIE_4DX_1Sht_DigiPrint_.webp",
   "Cómo limpiar una casa en 10 pasos fáciles": "https://cinematecadebogota.gov.co/sites/default/files/styles/poster/public/2026-11/Captura%20de%20pantalla%202026-11-06%20122427.png?itok=ShYDcHix",
   "El silencio de los palafitos": "https://cinematecadebogota.gov.co/sites/default/files/styles/poster/public/2026-10/POSTER.jpg?itok=8HVT9Ffj",
   "Mujeres al borde de un ataque de nervios": "https://cinematecadebogota.gov.co/sites/default/files/styles/poster/public/2026-11/MujeresAlBorde.jpg.jfif_.jpg?itok=EtTEpUUj",
+  "Calle málaga": "https://cinematecadebogota.gov.co/sites/default/files/styles/poster/public/2026-11/CalleMalaga.jpg?itok=jPMFHAlI",
+  "Josephine": "https://cinematecadebogota.gov.co/sites/default/files/styles/poster/public/2026-11/Josephine.JPG?itok=Euahrm9_",
+  "Duna parte 3": "https://assets.cinemark-core.com/5db771be04daec00076df3f5/vista/movies/6a9b3ab0c01df9896847f5bf/common/duna-parte-3-112803-1788809722931",
+  "El ángel guardian": "https://d11w3vv8f1cdqg.cloudfront.net/movies-poster/1795025091801-Poster_El Angel Guardian_.webp",
+  "Bienvenidos a hexe": "https://d11w3vv8f1cdqg.cloudfront.net/movies-poster/1792605972076-HECHIZO BIENVENIDOS A HEXE_.webp",
   "El increíble castillo vagabundo": "https://cinematecadebogota.gov.co/sites/default/files/styles/poster/public/2026-03/EL%20INCREI%CC%81BLE%20CASTILLO%20VAGABUNDO_POSTER_MAIN_35X50.jpg?itok=sbxnGCj8",
   "Clímax": "https://cinematecadebogota.gov.co/sites/default/files/styles/poster/public/2026-11/Climax.jpg?itok=DyoksZNT",
   "Close": "https://cinematecadebogota.gov.co/sites/default/files/styles/poster/public/2026-11/Close.jpg?itok=oEclKJ0C",
   "Pícaros: la vida o el dinero": "https://cinematecadebogota.gov.co/sites/default/files/styles/poster/public/2026-11/Picaros.jpg?itok=OxhfDKNW",
+  "Tierra de mi padre": "https://cinematecadebogota.gov.co/sites/default/files/styles/poster/public/2026-10/Tierra-de-mi-padre_webp.JPG?itok=8VqnmKwX",
+  "Los juegos del hambre: amanecer en la cosecha": "https://d2gok2bmf4ckrg.cloudfront.net/movies-poster/1786393635035-SOLSTICE_4x5_EXPLO_LAT_ESP_P2_.webp",
   "Alix": "https://cinematecadebogota.gov.co/sites/default/files/styles/poster/public/2026-11/Alix.jpg?itok=iA6rLgKX",
   "Kmkz: salvaje, libre y valiente": "https://cinematecadebogota.gov.co/sites/default/files/styles/poster/public/2026-11/POSTER%202026%20CON%20laureles%20ganadoreslow.jpg?itok=AQlsrzCj",
   "Cefe chapinero": "https://cinematecadebogota.gov.co/sites/default/files/styles/poster/public/2026-08/NOC_Key-Artwork_GRID_ES-CO_Jan15%20%281%29_0.png?itok=PAlfIqkB",
@@ -104,114 +102,6 @@
  },
  "funciones": [
   {
-   "sala_id": "cp-diverplaza",
-   "pelicula": "Avengers: doomsday",
-   "hora": "2026-12-16T14:15:00-05:00",
-   "titulo_original": "Avengers: doomsday",
-   "formato": "2D",
-   "idioma": "Doblada",
-   "clasificacion": "A12",
-   "duracion_min": 150,
-   "url_compra": "https://cinepolis.com.co/cartelera/bogota-colombia",
-   "fuente": "cinepolis"
-  },
-  {
-   "sala_id": "cp-mallplaza-nqs",
-   "pelicula": "Avengers: doomsday",
-   "hora": "2026-12-16T14:15:00-05:00",
-   "titulo_original": "Avengers: doomsday",
-   "formato": "2D",
-   "idioma": "Doblada",
-   "clasificacion": "A12",
-   "duracion_min": 150,
-   "url_compra": "https://cinepolis.com.co/cartelera/bogota-colombia",
-   "fuente": "cinepolis"
-  },
-  {
-   "sala_id": "cp-diverplaza",
-   "pelicula": "Duna: parte tres",
-   "hora": "2026-12-16T14:20:00-05:00",
-   "titulo_original": "Dune: part three",
-   "formato": "2D",
-   "idioma": "Doblada",
-   "clasificacion": "A12",
-   "duracion_min": 150,
-   "url_compra": "https://cinepolis.com.co/cartelera/bogota-colombia",
-   "fuente": "cinepolis"
-  },
-  {
-   "sala_id": "cp-hayuelos",
-   "pelicula": "Duna: parte tres",
-   "hora": "2026-12-16T14:20:00-05:00",
-   "titulo_original": "Dune: part three",
-   "formato": "2D",
-   "idioma": "Doblada",
-   "clasificacion": "A12",
-   "duracion_min": 150,
-   "url_compra": "https://cinepolis.com.co/cartelera/bogota-colombia",
-   "fuente": "cinepolis"
-  },
-  {
-   "sala_id": "cp-mallplaza-nqs",
-   "pelicula": "Duna: parte tres",
-   "hora": "2026-12-16T14:30:00-05:00",
-   "titulo_original": "Dune: part three",
-   "formato": "2D",
-   "idioma": "Doblada",
-   "clasificacion": "A12",
-   "duracion_min": 150,
-   "url_compra": "https://cinepolis.com.co/cartelera/bogota-colombia",
-   "fuente": "cinepolis"
-  },
-  {
-   "sala_id": "cp-plaza-claro",
-   "pelicula": "Avengers: doomsday",
-   "hora": "2026-12-16T14:30:00-05:00",
-   "titulo_original": "Avengers: doomsday",
-   "formato": "IFV",
-   "idioma": "Doblada",
-   "clasificacion": "A12",
-   "duracion_min": 150,
-   "url_compra": "https://cinepolis.com.co/cartelera/bogota-colombia",
-   "fuente": "cinepolis"
-  },
-  {
-   "sala_id": "cp-hayuelos",
-   "pelicula": "El ángel guardian",
-   "hora": "2026-12-16T14:35:00-05:00",
-   "titulo_original": "The gosht soldier",
-   "formato": "2D",
-   "idioma": "Doblada",
-   "clasificacion": "A12",
-   "duracion_min": 90,
-   "url_compra": "https://cinepolis.com.co/cartelera/bogota-colombia",
-   "fuente": "cinepolis"
-  },
-  {
-   "sala_id": "cp-diverplaza",
-   "pelicula": "Avengers: doomsday",
-   "hora": "2026-12-16T14:45:00-05:00",
-   "titulo_original": "Avengers: doomsday",
-   "formato": "3D",
-   "idioma": "Doblada",
-   "clasificacion": "A12",
-   "duracion_min": 150,
-   "url_compra": "https://cinepolis.com.co/cartelera/bogota-colombia",
-   "fuente": "cinepolis"
-  },
-  {
-   "sala_id": "cp-hayuelos",
-   "pelicula": "Avengers: doomsday",
-   "hora": "2026-12-16T14:50:00-05:00",
-   "titulo_original": "Avengers: doomsday",
-   "formato": "2D",
-   "idioma": "Doblada",
-   "clasificacion": "A12",
-   "duracion_min": 150,
-   "url_compra": "https://cinepolis.com.co/cartelera/bogota-colombia",
-   "fuente": "cinepolis"
-  },
-  {
    "sala_id": "cine-cinemateca",
    "pelicula": "Caballo salvaje nueve",
    "hora": "2026-12-16T15:00:00-05:00",
@@ -222,354 +112,6 @@
    "duracion_min": null,
    "url_compra": "https://cinematecadebogota.gov.co/agenda/11",
    "fuente": "cinemateca"
-  },
-  {
-   "sala_id": "cm-multiplaza",
-   "pelicula": "Avengers: doomsday",
-   "hora": "2026-12-16T15:00:00-05:00",
-   "titulo_original": "Avengers: doomsday",
-   "formato": "2D",
-   "idioma": "Doblada",
-   "clasificacion": "",
-   "duracion_min": 150,
-   "url_compra": "https://www.cinemark.com.co/ciudad/bogota/multiplaza",
-   "fuente": "cinemark"
-  },
-  {
-   "sala_id": "cp-diverplaza",
-   "pelicula": "Avengers: doomsday",
-   "hora": "2026-12-16T15:00:00-05:00",
-   "titulo_original": "Avengers: doomsday",
-   "formato": "2D",
-   "idioma": "Doblada",
-   "clasificacion": "A12",
-   "duracion_min": 150,
-   "url_compra": "https://cinepolis.com.co/cartelera/bogota-colombia",
-   "fuente": "cinepolis"
-  },
-  {
-   "sala_id": "cp-mallplaza-nqs",
-   "pelicula": "Avengers: doomsday",
-   "hora": "2026-12-16T15:00:00-05:00",
-   "titulo_original": "Avengers: doomsday",
-   "formato": "3D",
-   "idioma": "Doblada",
-   "clasificacion": "A12",
-   "duracion_min": 150,
-   "url_compra": "https://cinepolis.com.co/cartelera/bogota-colombia",
-   "fuente": "cinepolis"
-  },
-  {
-   "sala_id": "cp-plaza-claro",
-   "pelicula": "Avengers: doomsday",
-   "hora": "2026-12-16T15:00:00-05:00",
-   "titulo_original": "Avengers: doomsday",
-   "formato": "IFV",
-   "idioma": "Doblada",
-   "clasificacion": "A12",
-   "duracion_min": 150,
-   "url_compra": "https://cinepolis.com.co/cartelera/bogota-colombia",
-   "fuente": "cinepolis"
-  },
-  {
-   "sala_id": "cm-colina",
-   "pelicula": "Duna parte 3",
-   "hora": "2026-12-16T15:05:00-05:00",
-   "titulo_original": "",
-   "formato": "2D",
-   "idioma": "Doblada",
-   "clasificacion": "+12 AÑOS",
-   "duracion_min": 150,
-   "url_compra": "https://www.cinemark.com.co/ciudad/bogota/parque-colina",
-   "fuente": "cinemark"
-  },
-  {
-   "sala_id": "cp-hayuelos",
-   "pelicula": "Avengers: doomsday",
-   "hora": "2026-12-16T15:10:00-05:00",
-   "titulo_original": "Avengers: doomsday",
-   "formato": "3D",
-   "idioma": "Doblada",
-   "clasificacion": "A12",
-   "duracion_min": 150,
-   "url_compra": "https://cinepolis.com.co/cartelera/bogota-colombia",
-   "fuente": "cinepolis"
-  },
-  {
-   "sala_id": "vz-eden",
-   "pelicula": "Avengers: doomsday",
-   "hora": "2026-12-16T15:10:00-05:00",
-   "titulo_original": "Avengers: doomsday",
-   "formato": "3D General",
-   "idioma": "Doblada",
-   "clasificacion": "",
-   "duracion_min": null,
-   "url_compra": "https://vizionacines.com/",
-   "fuente": "viziona"
-  },
-  {
-   "sala_id": "cp-diverplaza",
-   "pelicula": "Avengers: doomsday",
-   "hora": "2026-12-16T15:15:00-05:00",
-   "titulo_original": "Avengers: doomsday",
-   "formato": "2D",
-   "idioma": "Doblada",
-   "clasificacion": "A12",
-   "duracion_min": 150,
-   "url_compra": "https://cinepolis.com.co/cartelera/bogota-colombia",
-   "fuente": "cinepolis"
-  },
-  {
-   "sala_id": "cm-colina",
-   "pelicula": "Avengers: doomsday",
-   "hora": "2026-12-16T15:20:00-05:00",
-   "titulo_original": "Avengers: doomsday",
-   "formato": "2D",
-   "idioma": "",
-   "clasificacion": "",
-   "duracion_min": 150,
-   "url_compra": "https://www.cinemark.com.co/ciudad/bogota/parque-colina",
-   "fuente": "cinemark"
-  },
-  {
-   "sala_id": "cm-ensueno",
-   "pelicula": "Avengers: doomsday",
-   "hora": "2026-12-16T15:20:00-05:00",
-   "titulo_original": "Avengers: doomsday",
-   "formato": "2D",
-   "idioma": "Doblada",
-   "clasificacion": "",
-   "duracion_min": 150,
-   "url_compra": "https://www.cinemark.com.co/ciudad/bogota/gran-plaza-el-ensueno",
-   "fuente": "cinemark"
-  },
-  {
-   "sala_id": "cm-floresta",
-   "pelicula": "Avengers: doomsday",
-   "hora": "2026-12-16T15:20:00-05:00",
-   "titulo_original": "Avengers: doomsday",
-   "formato": "2D",
-   "idioma": "Doblada",
-   "clasificacion": "",
-   "duracion_min": 150,
-   "url_compra": "https://www.cinemark.com.co/ciudad/bogota/floresta",
-   "fuente": "cinemark"
-  },
-  {
-   "sala_id": "cm-gran-plaza-bosa",
-   "pelicula": "Avengers: doomsday",
-   "hora": "2026-12-16T15:20:00-05:00",
-   "titulo_original": "Avengers: doomsday",
-   "formato": "2D",
-   "idioma": "Doblada",
-   "clasificacion": "+12 AÑOS",
-   "duracion_min": 150,
-   "url_compra": "https://www.cinemark.com.co/ciudad/bogota/gran-plaza-bosa",
-   "fuente": "cinemark"
-  },
-  {
-   "sala_id": "cm-multiplaza",
-   "pelicula": "Avengers: doomsday",
-   "hora": "2026-12-16T15:20:00-05:00",
-   "titulo_original": "Avengers: doomsday",
-   "formato": "2D",
-   "idioma": "Doblada",
-   "clasificacion": "",
-   "duracion_min": 150,
-   "url_compra": "https://www.cinemark.com.co/ciudad/bogota/multiplaza",
-   "fuente": "cinemark"
-  },
-  {
-   "sala_id": "cm-plaza-imperial",
-   "pelicula": "Avengers: doomsday",
-   "hora": "2026-12-16T15:20:00-05:00",
-   "titulo_original": "Avengers: doomsday",
-   "formato": "2D",
-   "idioma": "Doblada",
-   "clasificacion": "+12 AÑOS",
-   "duracion_min": 150,
-   "url_compra": "https://www.cinemark.com.co/ciudad/bogota/plaza-imperial",
-   "fuente": "cinemark"
-  },
-  {
-   "sala_id": "cm-porvenir",
-   "pelicula": "Avengers: doomsday",
-   "hora": "2026-12-16T15:20:00-05:00",
-   "titulo_original": "Avengers: doomsday",
-   "formato": "2D",
-   "idioma": "Doblada",
-   "clasificacion": "+12 AÑOS",
-   "duracion_min": 150,
-   "url_compra": "https://www.cinemark.com.co/ciudad/bogota/micentro-el-porvenir",
-   "fuente": "cinemark"
-  },
-  {
-   "sala_id": "cp-mallplaza-nqs",
-   "pelicula": "Avengers: doomsday",
-   "hora": "2026-12-16T15:20:00-05:00",
-   "titulo_original": "Avengers: doomsday",
-   "formato": "2D",
-   "idioma": "Doblada",
-   "clasificacion": "A12",
-   "duracion_min": 150,
-   "url_compra": "https://cinepolis.com.co/cartelera/bogota-colombia",
-   "fuente": "cinepolis"
-  },
-  {
-   "sala_id": "cp-hayuelos",
-   "pelicula": "Avengers: doomsday",
-   "hora": "2026-12-16T15:25:00-05:00",
-   "titulo_original": "Avengers: doomsday",
-   "formato": "2D",
-   "idioma": "Doblada",
-   "clasificacion": "A12",
-   "duracion_min": 150,
-   "url_compra": "https://cinepolis.com.co/cartelera/bogota-colombia",
-   "fuente": "cinepolis"
-  },
-  {
-   "sala_id": "cp-diverplaza",
-   "pelicula": "Avengers: doomsday",
-   "hora": "2026-12-16T15:30:00-05:00",
-   "titulo_original": "Avengers: doomsday",
-   "formato": "3D",
-   "idioma": "Doblada",
-   "clasificacion": "A12",
-   "duracion_min": 150,
-   "url_compra": "https://cinepolis.com.co/cartelera/bogota-colombia",
-   "fuente": "cinepolis"
-  },
-  {
-   "sala_id": "cp-mallplaza-nqs",
-   "pelicula": "El ángel guardian",
-   "hora": "2026-12-16T15:30:00-05:00",
-   "titulo_original": "The gosht soldier",
-   "formato": "2D",
-   "idioma": "Doblada",
-   "clasificacion": "A12",
-   "duracion_min": 90,
-   "url_compra": "https://cinepolis.com.co/cartelera/bogota-colombia",
-   "fuente": "cinepolis"
-  },
-  {
-   "sala_id": "rf-altavista",
-   "pelicula": "Avengers: doomsday",
-   "hora": "2026-12-16T15:30:00-05:00",
-   "titulo_original": "Avengers: doomsday",
-   "formato": "3D",
-   "idioma": "Doblada",
-   "clasificacion": "Para mayores de 12 años",
-   "duracion_min": 165,
-   "url_compra": "https://www.cinemasroyalfilms.com/pelicula/4097/avengers:-doomsday",
-   "fuente": "royal_films"
-  },
-  {
-   "sala_id": "rf-americas",
-   "pelicula": "Avengers: doomsday",
-   "hora": "2026-12-16T15:30:00-05:00",
-   "titulo_original": "Avengers: doomsday",
-   "formato": "",
-   "idioma": "",
-   "clasificacion": "Para mayores de 12 años",
-   "duracion_min": 165,
-   "url_compra": "https://www.cinemasroyalfilms.com/pelicula/4097/avengers:-doomsday",
-   "fuente": "royal_films"
-  },
-  {
-   "sala_id": "rf-villa-del-rio",
-   "pelicula": "Avengers: doomsday",
-   "hora": "2026-12-16T15:30:00-05:00",
-   "titulo_original": "Avengers: doomsday",
-   "formato": "",
-   "idioma": "",
-   "clasificacion": "Para mayores de 12 años",
-   "duracion_min": 165,
-   "url_compra": "https://www.cinemasroyalfilms.com/pelicula/4097/avengers:-doomsday",
-   "fuente": "royal_films"
-  },
-  {
-   "sala_id": "cp-hayuelos",
-   "pelicula": "Avengers: doomsday",
-   "hora": "2026-12-16T15:40:00-05:00",
-   "titulo_original": "Avengers: doomsday",
-   "formato": "2D",
-   "idioma": "Doblada",
-   "clasificacion": "A12",
-   "duracion_min": 150,
-   "url_compra": "https://cinepolis.com.co/cartelera/bogota-colombia",
-   "fuente": "cinepolis"
-  },
-  {
-   "sala_id": "cp-mallplaza-nqs",
-   "pelicula": "Avengers: doomsday",
-   "hora": "2026-12-16T15:40:00-05:00",
-   "titulo_original": "Avengers: doomsday",
-   "formato": "2D",
-   "idioma": "Doblada",
-   "clasificacion": "A12",
-   "duracion_min": 150,
-   "url_compra": "https://cinepolis.com.co/cartelera/bogota-colombia",
-   "fuente": "cinepolis"
-  },
-  {
-   "sala_id": "ind-cinemania",
-   "pelicula": "Calle málaga",
-   "hora": "2026-12-16T15:40:00-05:00",
-   "titulo_original": "",
-   "formato": "",
-   "idioma": "",
-   "clasificacion": "",
-   "duracion_min": null,
-   "url_compra": "https://cinemania.com.co/",
-   "fuente": "cinemania"
-  },
-  {
-   "sala_id": "rf-villa-del-rio",
-   "pelicula": "Los juegos del hambre: amanecer en la cosecha",
-   "hora": "2026-12-16T15:40:00-05:00",
-   "titulo_original": "The hunger games: sunrise on the reaping",
-   "formato": "2D",
-   "idioma": "Doblada",
-   "clasificacion": "Para mayores de 12 años",
-   "duracion_min": 150,
-   "url_compra": "https://www.cinemasroyalfilms.com/pelicula/4002/los-juegos-del-hambre:-amanecer-en-la-cosecha",
-   "fuente": "royal_films"
-  },
-  {
-   "sala_id": "cp-diverplaza",
-   "pelicula": "Avengers: doomsday",
-   "hora": "2026-12-16T15:45:00-05:00",
-   "titulo_original": "Avengers: doomsday",
-   "formato": "2D",
-   "idioma": "Doblada",
-   "clasificacion": "A12",
-   "duracion_min": 150,
-   "url_compra": "https://cinepolis.com.co/cartelera/bogota-colombia",
-   "fuente": "cinepolis"
-  },
-  {
-   "sala_id": "vz-eden",
-   "pelicula": "Avengers: doomsday",
-   "hora": "2026-12-16T15:45:00-05:00",
-   "titulo_original": "Avengers: doomsday",
-   "formato": "2D General",
-   "idioma": "Doblada",
-   "clasificacion": "",
-   "duracion_min": null,
-   "url_compra": "https://vizionacines.com/",
-   "fuente": "viziona"
-  },
-  {
-   "sala_id": "cp-hayuelos",
-   "pelicula": "Avengers: doomsday",
-   "hora": "2026-12-16T15:55:00-05:00",
-   "titulo_original": "Avengers: doomsday",
-   "formato": "2D",
-   "idioma": "Doblada",
-   "clasificacion": "A12",
-   "duracion_min": 150,
-   "url_compra": "https://cinepolis.com.co/cartelera/bogota-colombia",
-   "fuente": "cinepolis"
   },
   {
    "sala_id": "cine-cinemateca",
@@ -584,270 +126,6 @@
    "fuente": "cinemateca"
   },
   {
-   "sala_id": "cm-ensueno",
-   "pelicula": "Avengers: doomsday",
-   "hora": "2026-12-16T16:00:00-05:00",
-   "titulo_original": "Avengers: doomsday",
-   "formato": "2D",
-   "idioma": "Doblada",
-   "clasificacion": "",
-   "duracion_min": 150,
-   "url_compra": "https://www.cinemark.com.co/ciudad/bogota/gran-plaza-el-ensueno",
-   "fuente": "cinemark"
-  },
-  {
-   "sala_id": "cp-mallplaza-nqs",
-   "pelicula": "Avengers: doomsday",
-   "hora": "2026-12-16T16:00:00-05:00",
-   "titulo_original": "Avengers: doomsday",
-   "formato": "2D",
-   "idioma": "Doblada",
-   "clasificacion": "A12",
-   "duracion_min": 150,
-   "url_compra": "https://cinepolis.com.co/cartelera/bogota-colombia",
-   "fuente": "cinepolis"
-  },
-  {
-   "sala_id": "ind-cinemania",
-   "pelicula": "Josephine",
-   "hora": "2026-12-16T16:00:00-05:00",
-   "titulo_original": "",
-   "formato": "",
-   "idioma": "",
-   "clasificacion": "",
-   "duracion_min": null,
-   "url_compra": "https://cinemania.com.co/",
-   "fuente": "cinemania"
-  },
-  {
-   "sala_id": "rf-altavista",
-   "pelicula": "Avengers: doomsday",
-   "hora": "2026-12-16T16:00:00-05:00",
-   "titulo_original": "Avengers: doomsday",
-   "formato": "2D",
-   "idioma": "Doblada",
-   "clasificacion": "Para mayores de 12 años",
-   "duracion_min": 165,
-   "url_compra": "https://www.cinemasroyalfilms.com/pelicula/4097/avengers:-doomsday",
-   "fuente": "royal_films"
-  },
-  {
-   "sala_id": "rf-americas",
-   "pelicula": "Avengers: doomsday",
-   "hora": "2026-12-16T16:00:00-05:00",
-   "titulo_original": "Avengers: doomsday",
-   "formato": "",
-   "idioma": "",
-   "clasificacion": "Para mayores de 12 años",
-   "duracion_min": 165,
-   "url_compra": "https://www.cinemasroyalfilms.com/pelicula/4097/avengers:-doomsday",
-   "fuente": "royal_films"
-  },
-  {
-   "sala_id": "rf-villa-del-rio",
-   "pelicula": "Avengers: doomsday",
-   "hora": "2026-12-16T16:00:00-05:00",
-   "titulo_original": "Avengers: doomsday",
-   "formato": "",
-   "idioma": "",
-   "clasificacion": "Para mayores de 12 años",
-   "duracion_min": 165,
-   "url_compra": "https://www.cinemasroyalfilms.com/pelicula/4097/avengers:-doomsday",
-   "fuente": "royal_films"
-  },
-  {
-   "sala_id": "cm-multiplaza",
-   "pelicula": "Avengers: doomsday",
-   "hora": "2026-12-16T16:10:00-05:00",
-   "titulo_original": "Avengers: doomsday",
-   "formato": "2D",
-   "idioma": "Doblada",
-   "clasificacion": "",
-   "duracion_min": 150,
-   "url_compra": "https://www.cinemark.com.co/ciudad/bogota/multiplaza",
-   "fuente": "cinemark"
-  },
-  {
-   "sala_id": "cp-diverplaza",
-   "pelicula": "Los juegos del hambre: amanecer en la cosecha",
-   "hora": "2026-12-16T16:20:00-05:00",
-   "titulo_original": "The hunger games: sunrise on the reaping",
-   "formato": "2D",
-   "idioma": "Doblada",
-   "clasificacion": "A12",
-   "duracion_min": 158,
-   "url_compra": "https://cinepolis.com.co/cartelera/bogota-colombia",
-   "fuente": "cinepolis"
-  },
-  {
-   "sala_id": "vz-eden",
-   "pelicula": "Avengers: doomsday",
-   "hora": "2026-12-16T16:20:00-05:00",
-   "titulo_original": "Avengers: doomsday",
-   "formato": "3D Vip",
-   "idioma": "Doblada",
-   "clasificacion": "",
-   "duracion_min": null,
-   "url_compra": "https://vizionacines.com/",
-   "fuente": "viziona"
-  },
-  {
-   "sala_id": "cm-ensueno",
-   "pelicula": "Avengers: doomsday",
-   "hora": "2026-12-16T16:25:00-05:00",
-   "titulo_original": "Avengers: doomsday",
-   "formato": "2D",
-   "idioma": "Doblada",
-   "clasificacion": "",
-   "duracion_min": 150,
-   "url_compra": "https://www.cinemark.com.co/ciudad/bogota/gran-plaza-el-ensueno",
-   "fuente": "cinemark"
-  },
-  {
-   "sala_id": "cm-plaza-imperial",
-   "pelicula": "Avengers: doomsday",
-   "hora": "2026-12-16T16:30:00-05:00",
-   "titulo_original": "Avengers: doomsday",
-   "formato": "2D",
-   "idioma": "Doblada",
-   "clasificacion": "+12 AÑOS",
-   "duracion_min": 150,
-   "url_compra": "https://www.cinemark.com.co/ciudad/bogota/plaza-imperial",
-   "fuente": "cinemark"
-  },
-  {
-   "sala_id": "cp-plaza-claro",
-   "pelicula": "Los juegos del hambre: amanecer en la cosecha",
-   "hora": "2026-12-16T16:30:00-05:00",
-   "titulo_original": "The hunger games: sunrise on the reaping",
-   "formato": "2D",
-   "idioma": "Subtitulada",
-   "clasificacion": "A12",
-   "duracion_min": 158,
-   "url_compra": "https://cinepolis.com.co/cartelera/bogota-colombia",
-   "fuente": "cinepolis"
-  },
-  {
-   "sala_id": "rf-altavista",
-   "pelicula": "Avengers: doomsday",
-   "hora": "2026-12-16T16:30:00-05:00",
-   "titulo_original": "Avengers: doomsday",
-   "formato": "2D",
-   "idioma": "Doblada",
-   "clasificacion": "Para mayores de 12 años",
-   "duracion_min": 165,
-   "url_compra": "https://www.cinemasroyalfilms.com/pelicula/4097/avengers:-doomsday",
-   "fuente": "royal_films"
-  },
-  {
-   "sala_id": "rf-villa-del-rio",
-   "pelicula": "Avengers: doomsday",
-   "hora": "2026-12-16T16:30:00-05:00",
-   "titulo_original": "Avengers: doomsday",
-   "formato": "",
-   "idioma": "",
-   "clasificacion": "Para mayores de 12 años",
-   "duracion_min": 165,
-   "url_compra": "https://www.cinemasroyalfilms.com/pelicula/4097/avengers:-doomsday",
-   "fuente": "royal_films"
-  },
-  {
-   "sala_id": "cm-floresta",
-   "pelicula": "Avengers: doomsday",
-   "hora": "2026-12-16T16:40:00-05:00",
-   "titulo_original": "Avengers: doomsday",
-   "formato": "2D",
-   "idioma": "Doblada",
-   "clasificacion": "",
-   "duracion_min": 150,
-   "url_compra": "https://www.cinemark.com.co/ciudad/bogota/floresta",
-   "fuente": "cinemark"
-  },
-  {
-   "sala_id": "cm-multiplaza",
-   "pelicula": "Avengers: doomsday",
-   "hora": "2026-12-16T16:40:00-05:00",
-   "titulo_original": "Avengers: doomsday",
-   "formato": "2D",
-   "idioma": "Doblada",
-   "clasificacion": "",
-   "duracion_min": 150,
-   "url_compra": "https://www.cinemark.com.co/ciudad/bogota/multiplaza",
-   "fuente": "cinemark"
-  },
-  {
-   "sala_id": "cm-ensueno",
-   "pelicula": "Avengers: doomsday",
-   "hora": "2026-12-16T16:45:00-05:00",
-   "titulo_original": "Avengers: doomsday",
-   "formato": "2D",
-   "idioma": "Doblada",
-   "clasificacion": "",
-   "duracion_min": 150,
-   "url_compra": "https://www.cinemark.com.co/ciudad/bogota/gran-plaza-el-ensueno",
-   "fuente": "cinemark"
-  },
-  {
-   "sala_id": "cp-hayuelos",
-   "pelicula": "El gato con sombrero",
-   "hora": "2026-12-16T16:45:00-05:00",
-   "titulo_original": "",
-   "formato": "2D",
-   "idioma": "Doblada",
-   "clasificacion": "A7",
-   "duracion_min": 115,
-   "url_compra": "https://cinepolis.com.co/cartelera/bogota-colombia",
-   "fuente": "cinepolis"
-  },
-  {
-   "sala_id": "cm-gran-plaza-bosa",
-   "pelicula": "Avengers: doomsday",
-   "hora": "2026-12-16T16:50:00-05:00",
-   "titulo_original": "Avengers: doomsday",
-   "formato": "2D",
-   "idioma": "Doblada",
-   "clasificacion": "+12 AÑOS",
-   "duracion_min": 150,
-   "url_compra": "https://www.cinemark.com.co/ciudad/bogota/gran-plaza-bosa",
-   "fuente": "cinemark"
-  },
-  {
-   "sala_id": "rf-americas",
-   "pelicula": "Avengers: doomsday",
-   "hora": "2026-12-16T16:50:00-05:00",
-   "titulo_original": "Avengers: doomsday",
-   "formato": "2D",
-   "idioma": "Doblada",
-   "clasificacion": "Para mayores de 12 años",
-   "duracion_min": 165,
-   "url_compra": "https://www.cinemasroyalfilms.com/pelicula/4097/avengers:-doomsday",
-   "fuente": "royal_films"
-  },
-  {
-   "sala_id": "rf-villa-del-rio",
-   "pelicula": "Avengers: doomsday",
-   "hora": "2026-12-16T16:50:00-05:00",
-   "titulo_original": "Avengers: doomsday",
-   "formato": "2D",
-   "idioma": "Doblada",
-   "clasificacion": "Para mayores de 12 años",
-   "duracion_min": 165,
-   "url_compra": "https://www.cinemasroyalfilms.com/pelicula/4097/avengers:-doomsday",
-   "fuente": "royal_films"
-  },
-  {
-   "sala_id": "vz-eden",
-   "pelicula": "Avengers: doomsday",
-   "hora": "2026-12-16T16:55:00-05:00",
-   "titulo_original": "Avengers: doomsday",
-   "formato": "2D General",
-   "idioma": "Doblada",
-   "clasificacion": "",
-   "duracion_min": null,
-   "url_compra": "https://vizionacines.com/",
-   "fuente": "viziona"
-  },
-  {
    "sala_id": "cine-cinemateca",
    "pelicula": "Trilogía de oslo",
    "hora": "2026-12-16T17:00:00-05:00",
@@ -858,210 +136,6 @@
    "duracion_min": null,
    "url_compra": "https://cinematecadebogota.gov.co/agenda/11",
    "fuente": "cinemateca"
-  },
-  {
-   "sala_id": "cp-hayuelos",
-   "pelicula": "Avengers: doomsday",
-   "hora": "2026-12-16T17:00:00-05:00",
-   "titulo_original": "Avengers: doomsday",
-   "formato": "2D",
-   "idioma": "Doblada",
-   "clasificacion": "A12",
-   "duracion_min": 150,
-   "url_compra": "https://cinepolis.com.co/cartelera/bogota-colombia",
-   "fuente": "cinepolis"
-  },
-  {
-   "sala_id": "cp-plaza-claro",
-   "pelicula": "Avengers: doomsday",
-   "hora": "2026-12-16T17:00:00-05:00",
-   "titulo_original": "Avengers: doomsday",
-   "formato": "3D",
-   "idioma": "Subtitulada",
-   "clasificacion": "A12",
-   "duracion_min": 150,
-   "url_compra": "https://cinepolis.com.co/cartelera/bogota-colombia",
-   "fuente": "cinepolis"
-  },
-  {
-   "sala_id": "ind-cinemania",
-   "pelicula": "El ángel guardian",
-   "hora": "2026-12-16T17:00:00-05:00",
-   "titulo_original": "The gosht soldier",
-   "formato": "",
-   "idioma": "",
-   "clasificacion": "",
-   "duracion_min": null,
-   "url_compra": "https://cinemania.com.co/",
-   "fuente": "cinemania"
-  },
-  {
-   "sala_id": "rf-milenio",
-   "pelicula": "Avengers: doomsday",
-   "hora": "2026-12-16T17:00:00-05:00",
-   "titulo_original": "Avengers: doomsday",
-   "formato": "2D",
-   "idioma": "Doblada",
-   "clasificacion": "Para mayores de 12 años",
-   "duracion_min": 165,
-   "url_compra": "https://www.cinemasroyalfilms.com/pelicula/4097/avengers:-doomsday",
-   "fuente": "royal_films"
-  },
-  {
-   "sala_id": "rf-san-rafael",
-   "pelicula": "Avengers: doomsday",
-   "hora": "2026-12-16T17:00:00-05:00",
-   "titulo_original": "Avengers: doomsday",
-   "formato": "",
-   "idioma": "",
-   "clasificacion": "Para mayores de 12 años",
-   "duracion_min": 165,
-   "url_compra": "https://www.cinemasroyalfilms.com/pelicula/4097/avengers:-doomsday",
-   "fuente": "royal_films"
-  },
-  {
-   "sala_id": "rf-villa-del-rio",
-   "pelicula": "Duna: parte tres",
-   "hora": "2026-12-16T17:00:00-05:00",
-   "titulo_original": "Dune: part three",
-   "formato": "",
-   "idioma": "",
-   "clasificacion": "Para mayores de 12 años",
-   "duracion_min": 162,
-   "url_compra": "https://www.cinemasroyalfilms.com/pelicula/3965/duna:-parte-tres",
-   "fuente": "royal_films"
-  },
-  {
-   "sala_id": "cm-colina",
-   "pelicula": "Avengers: doomsday",
-   "hora": "2026-12-16T17:10:00-05:00",
-   "titulo_original": "Avengers: doomsday",
-   "formato": "2D",
-   "idioma": "",
-   "clasificacion": "",
-   "duracion_min": 150,
-   "url_compra": "https://www.cinemark.com.co/ciudad/bogota/parque-colina",
-   "fuente": "cinemark"
-  },
-  {
-   "sala_id": "cm-ensueno",
-   "pelicula": "Avengers: doomsday",
-   "hora": "2026-12-16T17:10:00-05:00",
-   "titulo_original": "Avengers: doomsday",
-   "formato": "2D",
-   "idioma": "Doblada",
-   "clasificacion": "",
-   "duracion_min": 150,
-   "url_compra": "https://www.cinemark.com.co/ciudad/bogota/gran-plaza-el-ensueno",
-   "fuente": "cinemark"
-  },
-  {
-   "sala_id": "cm-floresta",
-   "pelicula": "Avengers: doomsday",
-   "hora": "2026-12-16T17:10:00-05:00",
-   "titulo_original": "Avengers: doomsday",
-   "formato": "2D",
-   "idioma": "Doblada",
-   "clasificacion": "",
-   "duracion_min": 150,
-   "url_compra": "https://www.cinemark.com.co/ciudad/bogota/floresta",
-   "fuente": "cinemark"
-  },
-  {
-   "sala_id": "cm-gran-plaza-bosa",
-   "pelicula": "Avengers: doomsday",
-   "hora": "2026-12-16T17:10:00-05:00",
-   "titulo_original": "Avengers: doomsday",
-   "formato": "2D",
-   "idioma": "Doblada",
-   "clasificacion": "+12 AÑOS",
-   "duracion_min": 150,
-   "url_compra": "https://www.cinemark.com.co/ciudad/bogota/gran-plaza-bosa",
-   "fuente": "cinemark"
-  },
-  {
-   "sala_id": "cm-multiplaza",
-   "pelicula": "Avengers: doomsday",
-   "hora": "2026-12-16T17:10:00-05:00",
-   "titulo_original": "Avengers: doomsday",
-   "formato": "2D",
-   "idioma": "",
-   "clasificacion": "",
-   "duracion_min": 150,
-   "url_compra": "https://www.cinemark.com.co/ciudad/bogota/multiplaza",
-   "fuente": "cinemark"
-  },
-  {
-   "sala_id": "cm-plaza-imperial",
-   "pelicula": "Avengers: doomsday",
-   "hora": "2026-12-16T17:10:00-05:00",
-   "titulo_original": "Avengers: doomsday",
-   "formato": "2D",
-   "idioma": "Doblada",
-   "clasificacion": "+12 AÑOS",
-   "duracion_min": 150,
-   "url_compra": "https://www.cinemark.com.co/ciudad/bogota/plaza-imperial",
-   "fuente": "cinemark"
-  },
-  {
-   "sala_id": "cp-mallplaza-nqs",
-   "pelicula": "Avengers: doomsday",
-   "hora": "2026-12-16T17:10:00-05:00",
-   "titulo_original": "Avengers: doomsday",
-   "formato": "2D",
-   "idioma": "Doblada",
-   "clasificacion": "A12",
-   "duracion_min": 150,
-   "url_compra": "https://cinepolis.com.co/cartelera/bogota-colombia",
-   "fuente": "cinepolis"
-  },
-  {
-   "sala_id": "rf-altavista",
-   "pelicula": "Avengers: doomsday",
-   "hora": "2026-12-16T17:10:00-05:00",
-   "titulo_original": "Avengers: doomsday",
-   "formato": "2D",
-   "idioma": "Doblada",
-   "clasificacion": "Para mayores de 12 años",
-   "duracion_min": 165,
-   "url_compra": "https://www.cinemasroyalfilms.com/pelicula/4097/avengers:-doomsday",
-   "fuente": "royal_films"
-  },
-  {
-   "sala_id": "rf-milenio",
-   "pelicula": "Hechizo: bienvenidos a hexe",
-   "hora": "2026-12-16T17:10:00-05:00",
-   "titulo_original": "Hexed",
-   "formato": "2D",
-   "idioma": "Doblada",
-   "clasificacion": "Para todo público",
-   "duracion_min": 109,
-   "url_compra": "https://www.cinemasroyalfilms.com/pelicula/4197/hechizo:-bienvenidos-a-hexe",
-   "fuente": "royal_films"
-  },
-  {
-   "sala_id": "rf-villa-del-rio",
-   "pelicula": "Avengers: doomsday",
-   "hora": "2026-12-16T17:10:00-05:00",
-   "titulo_original": "Avengers: doomsday",
-   "formato": "2D",
-   "idioma": "Doblada",
-   "clasificacion": "Para mayores de 12 años",
-   "duracion_min": 165,
-   "url_compra": "https://www.cinemasroyalfilms.com/pelicula/4097/avengers:-doomsday",
-   "fuente": "royal_films"
-  },
-  {
-   "sala_id": "cm-porvenir",
-   "pelicula": "Avengers: doomsday",
-   "hora": "2026-12-16T17:15:00-05:00",
-   "titulo_original": "Avengers: doomsday",
-   "formato": "3D",
-   "idioma": "Doblada",
-   "clasificacion": "+12 AÑOS",
-   "duracion_min": 150,
-   "url_compra": "https://www.cinemark.com.co/ciudad/bogota/micentro-el-porvenir",
-   "fuente": "cinemark"
   },
   {
    "sala_id": "cine-cinemateca",
@@ -1076,474 +150,6 @@
    "fuente": "cinemateca"
   },
   {
-   "sala_id": "cp-diverplaza",
-   "pelicula": "Avengers: doomsday",
-   "hora": "2026-12-16T17:30:00-05:00",
-   "titulo_original": "Avengers: doomsday",
-   "formato": "2D",
-   "idioma": "Doblada",
-   "clasificacion": "A12",
-   "duracion_min": 150,
-   "url_compra": "https://cinepolis.com.co/cartelera/bogota-colombia",
-   "fuente": "cinepolis"
-  },
-  {
-   "sala_id": "cp-hayuelos",
-   "pelicula": "Los juegos del hambre: amanecer en la cosecha",
-   "hora": "2026-12-16T17:30:00-05:00",
-   "titulo_original": "The hunger games: sunrise on the reaping",
-   "formato": "2D",
-   "idioma": "Doblada",
-   "clasificacion": "A12",
-   "duracion_min": 158,
-   "url_compra": "https://cinepolis.com.co/cartelera/bogota-colombia",
-   "fuente": "cinepolis"
-  },
-  {
-   "sala_id": "cp-mallplaza-nqs",
-   "pelicula": "Avengers: doomsday",
-   "hora": "2026-12-16T17:30:00-05:00",
-   "titulo_original": "Avengers: doomsday",
-   "formato": "2D",
-   "idioma": "Doblada",
-   "clasificacion": "A12",
-   "duracion_min": 150,
-   "url_compra": "https://cinepolis.com.co/cartelera/bogota-colombia",
-   "fuente": "cinepolis"
-  },
-  {
-   "sala_id": "cp-plaza-claro",
-   "pelicula": "Avengers: doomsday",
-   "hora": "2026-12-16T17:30:00-05:00",
-   "titulo_original": "Avengers: doomsday",
-   "formato": "IFV",
-   "idioma": "Subtitulada",
-   "clasificacion": "A12",
-   "duracion_min": 150,
-   "url_compra": "https://cinepolis.com.co/cartelera/bogota-colombia",
-   "fuente": "cinepolis"
-  },
-  {
-   "sala_id": "ind-cinemania",
-   "pelicula": "¡behemoth!",
-   "hora": "2026-12-16T17:30:00-05:00",
-   "titulo_original": "",
-   "formato": "",
-   "idioma": "",
-   "clasificacion": "",
-   "duracion_min": null,
-   "url_compra": "https://cinemania.com.co/",
-   "fuente": "cinemania"
-  },
-  {
-   "sala_id": "rf-americas",
-   "pelicula": "Avengers: doomsday",
-   "hora": "2026-12-16T17:30:00-05:00",
-   "titulo_original": "Avengers: doomsday",
-   "formato": "2D",
-   "idioma": "Doblada",
-   "clasificacion": "Para mayores de 12 años",
-   "duracion_min": 165,
-   "url_compra": "https://www.cinemasroyalfilms.com/pelicula/4097/avengers:-doomsday",
-   "fuente": "royal_films"
-  },
-  {
-   "sala_id": "rf-milenio",
-   "pelicula": "Avengers: doomsday",
-   "hora": "2026-12-16T17:30:00-05:00",
-   "titulo_original": "Avengers: doomsday",
-   "formato": "2D",
-   "idioma": "Doblada",
-   "clasificacion": "Para mayores de 12 años",
-   "duracion_min": 165,
-   "url_compra": "https://www.cinemasroyalfilms.com/pelicula/4097/avengers:-doomsday",
-   "fuente": "royal_films"
-  },
-  {
-   "sala_id": "vz-eden",
-   "pelicula": "Avengers: doomsday",
-   "hora": "2026-12-16T17:30:00-05:00",
-   "titulo_original": "Avengers: doomsday",
-   "formato": "2D Vmax",
-   "idioma": "Doblada",
-   "clasificacion": "",
-   "duracion_min": null,
-   "url_compra": "https://vizionacines.com/",
-   "fuente": "viziona"
-  },
-  {
-   "sala_id": "cm-ensueno",
-   "pelicula": "Avengers: doomsday",
-   "hora": "2026-12-16T17:40:00-05:00",
-   "titulo_original": "Avengers: doomsday",
-   "formato": "2D",
-   "idioma": "",
-   "clasificacion": "",
-   "duracion_min": 150,
-   "url_compra": "https://www.cinemark.com.co/ciudad/bogota/gran-plaza-el-ensueno",
-   "fuente": "cinemark"
-  },
-  {
-   "sala_id": "cm-floresta",
-   "pelicula": "Avengers: doomsday",
-   "hora": "2026-12-16T17:40:00-05:00",
-   "titulo_original": "Avengers: doomsday",
-   "formato": "2D",
-   "idioma": "Doblada",
-   "clasificacion": "",
-   "duracion_min": 150,
-   "url_compra": "https://www.cinemark.com.co/ciudad/bogota/floresta",
-   "fuente": "cinemark"
-  },
-  {
-   "sala_id": "cm-plaza-imperial",
-   "pelicula": "Avengers: doomsday",
-   "hora": "2026-12-16T17:40:00-05:00",
-   "titulo_original": "Avengers: doomsday",
-   "formato": "2D",
-   "idioma": "Doblada",
-   "clasificacion": "+12 AÑOS",
-   "duracion_min": 150,
-   "url_compra": "https://www.cinemark.com.co/ciudad/bogota/plaza-imperial",
-   "fuente": "cinemark"
-  },
-  {
-   "sala_id": "rf-milenio",
-   "pelicula": "Duna: parte tres",
-   "hora": "2026-12-16T17:40:00-05:00",
-   "titulo_original": "Dune: part three",
-   "formato": "2D",
-   "idioma": "Doblada",
-   "clasificacion": "Para mayores de 12 años",
-   "duracion_min": 162,
-   "url_compra": "https://www.cinemasroyalfilms.com/pelicula/3965/duna:-parte-tres",
-   "fuente": "royal_films"
-  },
-  {
-   "sala_id": "rf-san-rafael",
-   "pelicula": "Duna: parte tres",
-   "hora": "2026-12-16T17:40:00-05:00",
-   "titulo_original": "Dune: part three",
-   "formato": "",
-   "idioma": "",
-   "clasificacion": "Para mayores de 12 años",
-   "duracion_min": 162,
-   "url_compra": "https://www.cinemasroyalfilms.com/pelicula/3965/duna:-parte-tres",
-   "fuente": "royal_films"
-  },
-  {
-   "sala_id": "rf-villa-del-rio",
-   "pelicula": "Avengers: doomsday",
-   "hora": "2026-12-16T17:40:00-05:00",
-   "titulo_original": "Avengers: doomsday",
-   "formato": "2D",
-   "idioma": "Doblada",
-   "clasificacion": "Para mayores de 12 años",
-   "duracion_min": 165,
-   "url_compra": "https://www.cinemasroyalfilms.com/pelicula/4097/avengers:-doomsday",
-   "fuente": "royal_films"
-  },
-  {
-   "sala_id": "vz-eden",
-   "pelicula": "Duna: parte tres",
-   "hora": "2026-12-16T17:40:00-05:00",
-   "titulo_original": "Dune: part three",
-   "formato": "2D Ge Y Vip",
-   "idioma": "Doblada",
-   "clasificacion": "",
-   "duracion_min": null,
-   "url_compra": "https://vizionacines.com/",
-   "fuente": "viziona"
-  },
-  {
-   "sala_id": "cm-colina",
-   "pelicula": "Duna parte 3",
-   "hora": "2026-12-16T17:45:00-05:00",
-   "titulo_original": "",
-   "formato": "2D",
-   "idioma": "",
-   "clasificacion": "+12 AÑOS",
-   "duracion_min": 150,
-   "url_compra": "https://www.cinemark.com.co/ciudad/bogota/parque-colina",
-   "fuente": "cinemark"
-  },
-  {
-   "sala_id": "cm-gran-plaza-bosa",
-   "pelicula": "Duna parte 3",
-   "hora": "2026-12-16T17:45:00-05:00",
-   "titulo_original": "",
-   "formato": "2D",
-   "idioma": "Doblada",
-   "clasificacion": "+12 AÑOS",
-   "duracion_min": 150,
-   "url_compra": "https://www.cinemark.com.co/ciudad/bogota/gran-plaza-bosa",
-   "fuente": "cinemark"
-  },
-  {
-   "sala_id": "cm-porvenir",
-   "pelicula": "Duna parte 3",
-   "hora": "2026-12-16T17:45:00-05:00",
-   "titulo_original": "",
-   "formato": "2D",
-   "idioma": "Doblada",
-   "clasificacion": "+12 AÑOS",
-   "duracion_min": 150,
-   "url_compra": "https://www.cinemark.com.co/ciudad/bogota/micentro-el-porvenir",
-   "fuente": "cinemark"
-  },
-  {
-   "sala_id": "cp-diverplaza",
-   "pelicula": "Avengers: doomsday",
-   "hora": "2026-12-16T17:45:00-05:00",
-   "titulo_original": "Avengers: doomsday",
-   "formato": "2D",
-   "idioma": "Doblada",
-   "clasificacion": "A12",
-   "duracion_min": 150,
-   "url_compra": "https://cinepolis.com.co/cartelera/bogota-colombia",
-   "fuente": "cinepolis"
-  },
-  {
-   "sala_id": "cp-mallplaza-nqs",
-   "pelicula": "Avengers: doomsday",
-   "hora": "2026-12-16T17:50:00-05:00",
-   "titulo_original": "Avengers: doomsday",
-   "formato": "2D",
-   "idioma": "Subtitulada",
-   "clasificacion": "A12",
-   "duracion_min": 150,
-   "url_compra": "https://cinepolis.com.co/cartelera/bogota-colombia",
-   "fuente": "cinepolis"
-  },
-  {
-   "sala_id": "vz-eden",
-   "pelicula": "Agotado",
-   "hora": "2026-12-16T17:50:00-05:00",
-   "titulo_original": "",
-   "formato": "2D Vkids",
-   "idioma": "Doblada",
-   "clasificacion": "",
-   "duracion_min": null,
-   "url_compra": "https://vizionacines.com/",
-   "fuente": "viziona"
-  },
-  {
-   "sala_id": "cm-atlantis",
-   "pelicula": "Duna parte 3",
-   "hora": "2026-12-16T17:55:00-05:00",
-   "titulo_original": "",
-   "formato": "2D",
-   "idioma": "",
-   "clasificacion": "+12 AÑOS",
-   "duracion_min": 150,
-   "url_compra": "https://www.cinemark.com.co/ciudad/bogota/atlantis",
-   "fuente": "cinemark"
-  },
-  {
-   "sala_id": "cm-colina",
-   "pelicula": "Avengers: doomsday",
-   "hora": "2026-12-16T17:55:00-05:00",
-   "titulo_original": "Avengers: doomsday",
-   "formato": "2D",
-   "idioma": "Doblada",
-   "clasificacion": "",
-   "duracion_min": 150,
-   "url_compra": "https://www.cinemark.com.co/ciudad/bogota/parque-colina",
-   "fuente": "cinemark"
-  },
-  {
-   "sala_id": "cm-ensueno",
-   "pelicula": "Duna parte 3",
-   "hora": "2026-12-16T17:55:00-05:00",
-   "titulo_original": "",
-   "formato": "2D",
-   "idioma": "Doblada",
-   "clasificacion": "+12 AÑOS",
-   "duracion_min": 150,
-   "url_compra": "https://www.cinemark.com.co/ciudad/bogota/gran-plaza-el-ensueno",
-   "fuente": "cinemark"
-  },
-  {
-   "sala_id": "cm-floresta",
-   "pelicula": "Duna parte 3",
-   "hora": "2026-12-16T17:55:00-05:00",
-   "titulo_original": "",
-   "formato": "2D",
-   "idioma": "Doblada",
-   "clasificacion": "+12 AÑOS",
-   "duracion_min": 150,
-   "url_compra": "https://www.cinemark.com.co/ciudad/bogota/floresta",
-   "fuente": "cinemark"
-  },
-  {
-   "sala_id": "cm-multiplaza",
-   "pelicula": "Duna parte 3",
-   "hora": "2026-12-16T17:55:00-05:00",
-   "titulo_original": "",
-   "formato": "2D",
-   "idioma": "Doblada",
-   "clasificacion": "+12 AÑOS",
-   "duracion_min": 150,
-   "url_compra": "https://www.cinemark.com.co/ciudad/bogota/multiplaza",
-   "fuente": "cinemark"
-  },
-  {
-   "sala_id": "cm-plaza-imperial",
-   "pelicula": "Duna parte 3",
-   "hora": "2026-12-16T17:55:00-05:00",
-   "titulo_original": "",
-   "formato": "2D",
-   "idioma": "Doblada",
-   "clasificacion": "+12 AÑOS",
-   "duracion_min": 150,
-   "url_compra": "https://www.cinemark.com.co/ciudad/bogota/plaza-imperial",
-   "fuente": "cinemark"
-  },
-  {
-   "sala_id": "cp-diverplaza",
-   "pelicula": "Duna: parte tres",
-   "hora": "2026-12-16T18:00:00-05:00",
-   "titulo_original": "Dune: part three",
-   "formato": "2D",
-   "idioma": "Doblada",
-   "clasificacion": "A12",
-   "duracion_min": 150,
-   "url_compra": "https://cinepolis.com.co/cartelera/bogota-colombia",
-   "fuente": "cinepolis"
-  },
-  {
-   "sala_id": "cp-hayuelos",
-   "pelicula": "Duna: parte tres",
-   "hora": "2026-12-16T18:00:00-05:00",
-   "titulo_original": "Dune: part three",
-   "formato": "2D",
-   "idioma": "Doblada",
-   "clasificacion": "A12",
-   "duracion_min": 150,
-   "url_compra": "https://cinepolis.com.co/cartelera/bogota-colombia",
-   "fuente": "cinepolis"
-  },
-  {
-   "sala_id": "cp-plaza-claro",
-   "pelicula": "Duna: parte tres",
-   "hora": "2026-12-16T18:00:00-05:00",
-   "titulo_original": "Dune: part three",
-   "formato": "2D",
-   "idioma": "Subtitulada",
-   "clasificacion": "A12",
-   "duracion_min": 150,
-   "url_compra": "https://cinepolis.com.co/cartelera/bogota-colombia",
-   "fuente": "cinepolis"
-  },
-  {
-   "sala_id": "ind-cinemania",
-   "pelicula": "La nueva focker",
-   "hora": "2026-12-16T18:00:00-05:00",
-   "titulo_original": "Focker in law",
-   "formato": "",
-   "idioma": "",
-   "clasificacion": "",
-   "duracion_min": null,
-   "url_compra": "https://cinemania.com.co/",
-   "fuente": "cinemania"
-  },
-  {
-   "sala_id": "rf-altavista",
-   "pelicula": "Avengers: doomsday",
-   "hora": "2026-12-16T18:00:00-05:00",
-   "titulo_original": "Avengers: doomsday",
-   "formato": "2D",
-   "idioma": "Doblada",
-   "clasificacion": "Para mayores de 12 años",
-   "duracion_min": 165,
-   "url_compra": "https://www.cinemasroyalfilms.com/pelicula/4097/avengers:-doomsday",
-   "fuente": "royal_films"
-  },
-  {
-   "sala_id": "rf-americas",
-   "pelicula": "Avengers: doomsday",
-   "hora": "2026-12-16T18:00:00-05:00",
-   "titulo_original": "Avengers: doomsday",
-   "formato": "2D",
-   "idioma": "Doblada",
-   "clasificacion": "Para mayores de 12 años",
-   "duracion_min": 165,
-   "url_compra": "https://www.cinemasroyalfilms.com/pelicula/4097/avengers:-doomsday",
-   "fuente": "royal_films"
-  },
-  {
-   "sala_id": "rf-milenio",
-   "pelicula": "Avengers: doomsday",
-   "hora": "2026-12-16T18:00:00-05:00",
-   "titulo_original": "Avengers: doomsday",
-   "formato": "3D",
-   "idioma": "Doblada",
-   "clasificacion": "Para mayores de 12 años",
-   "duracion_min": 165,
-   "url_compra": "https://www.cinemasroyalfilms.com/pelicula/4097/avengers:-doomsday",
-   "fuente": "royal_films"
-  },
-  {
-   "sala_id": "rf-san-rafael",
-   "pelicula": "Avengers: doomsday",
-   "hora": "2026-12-16T18:00:00-05:00",
-   "titulo_original": "Avengers: doomsday",
-   "formato": "",
-   "idioma": "",
-   "clasificacion": "Para mayores de 12 años",
-   "duracion_min": 165,
-   "url_compra": "https://www.cinemasroyalfilms.com/pelicula/4097/avengers:-doomsday",
-   "fuente": "royal_films"
-  },
-  {
-   "sala_id": "rf-villa-del-rio",
-   "pelicula": "Duna: parte tres",
-   "hora": "2026-12-16T18:00:00-05:00",
-   "titulo_original": "Dune: part three",
-   "formato": "2D",
-   "idioma": "Doblada",
-   "clasificacion": "Para mayores de 12 años",
-   "duracion_min": 162,
-   "url_compra": "https://www.cinemasroyalfilms.com/pelicula/3965/duna:-parte-tres",
-   "fuente": "royal_films"
-  },
-  {
-   "sala_id": "vz-eden",
-   "pelicula": "Agotado",
-   "hora": "2026-12-16T18:05:00-05:00",
-   "titulo_original": "",
-   "formato": "2D Vip",
-   "idioma": "Doblada",
-   "clasificacion": "",
-   "duracion_min": null,
-   "url_compra": "https://vizionacines.com/",
-   "fuente": "viziona"
-  },
-  {
-   "sala_id": "cm-ensueno",
-   "pelicula": "Avengers: doomsday",
-   "hora": "2026-12-16T18:10:00-05:00",
-   "titulo_original": "Avengers: doomsday",
-   "formato": "3D",
-   "idioma": "Doblada",
-   "clasificacion": "",
-   "duracion_min": 150,
-   "url_compra": "https://www.cinemark.com.co/ciudad/bogota/gran-plaza-el-ensueno",
-   "fuente": "cinemark"
-  },
-  {
-   "sala_id": "cm-multiplaza",
-   "pelicula": "Avengers: doomsday",
-   "hora": "2026-12-16T18:10:00-05:00",
-   "titulo_original": "Avengers: doomsday",
-   "formato": "3D",
-   "idioma": "Doblada",
-   "clasificacion": "",
-   "duracion_min": 150,
-   "url_compra": "https://www.cinemark.com.co/ciudad/bogota/multiplaza",
-   "fuente": "cinemark"
-  },
-  {
    "sala_id": "cp-mallplaza-nqs",
    "pelicula": "Duna: parte tres",
    "hora": "2026-12-16T18:10:00-05:00",
@@ -1554,54 +160,6 @@
    "duracion_min": 150,
    "url_compra": "https://cinepolis.com.co/cartelera/bogota-colombia",
    "fuente": "cinepolis"
-  },
-  {
-   "sala_id": "rf-altavista",
-   "pelicula": "Avengers: doomsday",
-   "hora": "2026-12-16T18:10:00-05:00",
-   "titulo_original": "Avengers: doomsday",
-   "formato": "2D",
-   "idioma": "Doblada",
-   "clasificacion": "Para mayores de 12 años",
-   "duracion_min": 165,
-   "url_compra": "https://www.cinemasroyalfilms.com/pelicula/4097/avengers:-doomsday",
-   "fuente": "royal_films"
-  },
-  {
-   "sala_id": "rf-villa-del-rio",
-   "pelicula": "Avengers: doomsday",
-   "hora": "2026-12-16T18:10:00-05:00",
-   "titulo_original": "Avengers: doomsday",
-   "formato": "2D",
-   "idioma": "Doblada",
-   "clasificacion": "Para mayores de 12 años",
-   "duracion_min": 165,
-   "url_compra": "https://www.cinemasroyalfilms.com/pelicula/4097/avengers:-doomsday",
-   "fuente": "royal_films"
-  },
-  {
-   "sala_id": "cm-gran-plaza-bosa",
-   "pelicula": "Avengers: doomsday",
-   "hora": "2026-12-16T18:15:00-05:00",
-   "titulo_original": "Avengers: doomsday",
-   "formato": "3D",
-   "idioma": "Doblada",
-   "clasificacion": "+12 AÑOS",
-   "duracion_min": 150,
-   "url_compra": "https://www.cinemark.com.co/ciudad/bogota/gran-plaza-bosa",
-   "fuente": "cinemark"
-  },
-  {
-   "sala_id": "cm-porvenir",
-   "pelicula": "Avengers: doomsday",
-   "hora": "2026-12-16T18:15:00-05:00",
-   "titulo_original": "Avengers: doomsday",
-   "formato": "3D",
-   "idioma": "Doblada",
-   "clasificacion": "+12 AÑOS",
-   "duracion_min": 150,
-   "url_compra": "https://www.cinemark.com.co/ciudad/bogota/micentro-el-porvenir",
-   "fuente": "cinemark"
   },
   {
    "sala_id": "cp-diverplaza",
@@ -1626,25 +184,13 @@
    "duracion_min": 150,
    "url_compra": "https://cinepolis.com.co/cartelera/bogota-colombia",
    "fuente": "cinepolis"
-  },
-  {
-   "sala_id": "ind-cinemania",
-   "pelicula": "Tierra de mi padre",
-   "hora": "2026-12-16T18:20:00-05:00",
-   "titulo_original": "",
-   "formato": "",
-   "idioma": "",
-   "clasificacion": "",
-   "duracion_min": null,
-   "url_compra": "https://cinemania.com.co/",
-   "fuente": "cinemania"
   },
   {
    "sala_id": "cp-diverplaza",
    "pelicula": "Avengers: doomsday",
    "hora": "2026-12-16T18:30:00-05:00",
    "titulo_original": "Avengers: doomsday",
-   "formato": "2D",
+   "formato": "3D",
    "idioma": "Doblada",
    "clasificacion": "A12",
    "duracion_min": 150,
@@ -1676,78 +222,6 @@
    "fuente": "cinepolis"
   },
   {
-   "sala_id": "rf-americas",
-   "pelicula": "Avengers: doomsday",
-   "hora": "2026-12-16T18:30:00-05:00",
-   "titulo_original": "Avengers: doomsday",
-   "formato": "2D",
-   "idioma": "Doblada",
-   "clasificacion": "Para mayores de 12 años",
-   "duracion_min": 165,
-   "url_compra": "https://www.cinemasroyalfilms.com/pelicula/4097/avengers:-doomsday",
-   "fuente": "royal_films"
-  },
-  {
-   "sala_id": "rf-milenio",
-   "pelicula": "Avengers: doomsday",
-   "hora": "2026-12-16T18:30:00-05:00",
-   "titulo_original": "Avengers: doomsday",
-   "formato": "3D",
-   "idioma": "Doblada",
-   "clasificacion": "Para mayores de 12 años",
-   "duracion_min": 165,
-   "url_compra": "https://www.cinemasroyalfilms.com/pelicula/4097/avengers:-doomsday",
-   "fuente": "royal_films"
-  },
-  {
-   "sala_id": "rf-villa-del-rio",
-   "pelicula": "Avengers: doomsday",
-   "hora": "2026-12-16T18:30:00-05:00",
-   "titulo_original": "Avengers: doomsday",
-   "formato": "2D",
-   "idioma": "Doblada",
-   "clasificacion": "Para mayores de 12 años",
-   "duracion_min": 165,
-   "url_compra": "https://www.cinemasroyalfilms.com/pelicula/4097/avengers:-doomsday",
-   "fuente": "royal_films"
-  },
-  {
-   "sala_id": "cm-ensueno",
-   "pelicula": "Avengers: doomsday",
-   "hora": "2026-12-16T18:35:00-05:00",
-   "titulo_original": "Avengers: doomsday",
-   "formato": "2D",
-   "idioma": "Doblada",
-   "clasificacion": "",
-   "duracion_min": 150,
-   "url_compra": "https://www.cinemark.com.co/ciudad/bogota/gran-plaza-el-ensueno",
-   "fuente": "cinemark"
-  },
-  {
-   "sala_id": "cm-multiplaza",
-   "pelicula": "Avengers: doomsday",
-   "hora": "2026-12-16T18:35:00-05:00",
-   "titulo_original": "Avengers: doomsday",
-   "formato": "2D",
-   "idioma": "Doblada",
-   "clasificacion": "",
-   "duracion_min": 150,
-   "url_compra": "https://www.cinemark.com.co/ciudad/bogota/multiplaza",
-   "fuente": "cinemark"
-  },
-  {
-   "sala_id": "cm-colina",
-   "pelicula": "Avengers: doomsday",
-   "hora": "2026-12-16T18:40:00-05:00",
-   "titulo_original": "Avengers: doomsday",
-   "formato": "3D",
-   "idioma": "",
-   "clasificacion": "",
-   "duracion_min": 150,
-   "url_compra": "https://www.cinemark.com.co/ciudad/bogota/parque-colina",
-   "fuente": "cinemark"
-  },
-  {
    "sala_id": "cp-hayuelos",
    "pelicula": "Avengers: doomsday",
    "hora": "2026-12-16T18:40:00-05:00",
@@ -1758,37 +232,13 @@
    "duracion_min": 150,
    "url_compra": "https://cinepolis.com.co/cartelera/bogota-colombia",
    "fuente": "cinepolis"
-  },
-  {
-   "sala_id": "rf-villa-del-rio",
-   "pelicula": "Los juegos del hambre: amanecer en la cosecha",
-   "hora": "2026-12-16T18:40:00-05:00",
-   "titulo_original": "The hunger games: sunrise on the reaping",
-   "formato": "2D",
-   "idioma": "Doblada",
-   "clasificacion": "Para mayores de 12 años",
-   "duracion_min": 150,
-   "url_compra": "https://www.cinemasroyalfilms.com/pelicula/4002/los-juegos-del-hambre:-amanecer-en-la-cosecha",
-   "fuente": "royal_films"
-  },
-  {
-   "sala_id": "vz-eden",
-   "pelicula": "Avengers: doomsday",
-   "hora": "2026-12-16T18:40:00-05:00",
-   "titulo_original": "Avengers: doomsday",
-   "formato": "3D General",
-   "idioma": "Doblada",
-   "clasificacion": "",
-   "duracion_min": null,
-   "url_compra": "https://vizionacines.com/",
-   "fuente": "viziona"
   },
   {
    "sala_id": "cp-diverplaza",
    "pelicula": "Avengers: doomsday",
    "hora": "2026-12-16T18:45:00-05:00",
    "titulo_original": "Avengers: doomsday",
-   "formato": "2D",
+   "formato": "3D",
    "idioma": "Doblada",
    "clasificacion": "A12",
    "duracion_min": 150,
@@ -1800,7 +250,7 @@
    "pelicula": "Avengers: doomsday",
    "hora": "2026-12-16T18:50:00-05:00",
    "titulo_original": "Avengers: doomsday",
-   "formato": "2D",
+   "formato": "3D",
    "idioma": "Doblada",
    "clasificacion": "A12",
    "duracion_min": 150,
@@ -1808,83 +258,11 @@
    "fuente": "cinepolis"
   },
   {
-   "sala_id": "cm-ensueno",
-   "pelicula": "Avengers: doomsday",
-   "hora": "2026-12-16T18:55:00-05:00",
-   "titulo_original": "Avengers: doomsday",
-   "formato": "2D",
-   "idioma": "Doblada",
-   "clasificacion": "",
-   "duracion_min": 150,
-   "url_compra": "https://www.cinemark.com.co/ciudad/bogota/gran-plaza-el-ensueno",
-   "fuente": "cinemark"
-  },
-  {
-   "sala_id": "cm-floresta",
-   "pelicula": "Avengers: doomsday",
-   "hora": "2026-12-16T18:55:00-05:00",
-   "titulo_original": "Avengers: doomsday",
-   "formato": "2D",
-   "idioma": "",
-   "clasificacion": "",
-   "duracion_min": 150,
-   "url_compra": "https://www.cinemark.com.co/ciudad/bogota/floresta",
-   "fuente": "cinemark"
-  },
-  {
-   "sala_id": "cm-gran-plaza-bosa",
-   "pelicula": "Avengers: doomsday",
-   "hora": "2026-12-16T18:55:00-05:00",
-   "titulo_original": "Avengers: doomsday",
-   "formato": "2D",
-   "idioma": "Doblada",
-   "clasificacion": "+12 AÑOS",
-   "duracion_min": 150,
-   "url_compra": "https://www.cinemark.com.co/ciudad/bogota/gran-plaza-bosa",
-   "fuente": "cinemark"
-  },
-  {
-   "sala_id": "cm-multiplaza",
-   "pelicula": "Avengers: doomsday",
-   "hora": "2026-12-16T18:55:00-05:00",
-   "titulo_original": "Avengers: doomsday",
-   "formato": "2D",
-   "idioma": "",
-   "clasificacion": "",
-   "duracion_min": 150,
-   "url_compra": "https://www.cinemark.com.co/ciudad/bogota/multiplaza",
-   "fuente": "cinemark"
-  },
-  {
-   "sala_id": "cm-plaza-imperial",
-   "pelicula": "Avengers: doomsday",
-   "hora": "2026-12-16T18:55:00-05:00",
-   "titulo_original": "Avengers: doomsday",
-   "formato": "2D",
-   "idioma": "Doblada",
-   "clasificacion": "+12 AÑOS",
-   "duracion_min": 150,
-   "url_compra": "https://www.cinemark.com.co/ciudad/bogota/plaza-imperial",
-   "fuente": "cinemark"
-  },
-  {
-   "sala_id": "cm-porvenir",
-   "pelicula": "Avengers: doomsday",
-   "hora": "2026-12-16T18:55:00-05:00",
-   "titulo_original": "Avengers: doomsday",
-   "formato": "2D",
-   "idioma": "Doblada",
-   "clasificacion": "+12 AÑOS",
-   "duracion_min": 150,
-   "url_compra": "https://www.cinemark.com.co/ciudad/bogota/micentro-el-porvenir",
-   "fuente": "cinemark"
-  },
-  {
    "sala_id": "cp-hayuelos",
    "pelicula": "Avengers: doomsday",
    "hora": "2026-12-16T18:55:00-05:00",
    "titulo_original": "Avengers: doomsday",
-   "formato": "2D",
+   "formato": "3D",
    "idioma": "Doblada",
    "clasificacion": "A12",
    "duracion_min": 150,
@@ -1904,18 +282,6 @@
    "fuente": "cinemateca"
   },
   {
-   "sala_id": "cm-colina",
-   "pelicula": "Avengers: doomsday",
-   "hora": "2026-12-16T19:00:00-05:00",
-   "titulo_original": "Avengers: doomsday",
-   "formato": "2D",
-   "idioma": "",
-   "clasificacion": "",
-   "duracion_min": 150,
-   "url_compra": "https://www.cinemark.com.co/ciudad/bogota/parque-colina",
-   "fuente": "cinemark"
-  },
-  {
    "sala_id": "cp-diverplaza",
    "pelicula": "Avengers: doomsday",
    "hora": "2026-12-16T19:00:00-05:00",
@@ -1940,59 +306,11 @@
    "fuente": "cinepolis"
   },
   {
-   "sala_id": "rf-altavista",
-   "pelicula": "Avengers: doomsday",
-   "hora": "2026-12-16T19:00:00-05:00",
-   "titulo_original": "Avengers: doomsday",
-   "formato": "3D",
-   "idioma": "Doblada",
-   "clasificacion": "Para mayores de 12 años",
-   "duracion_min": 165,
-   "url_compra": "https://www.cinemasroyalfilms.com/pelicula/4097/avengers:-doomsday",
-   "fuente": "royal_films"
-  },
-  {
-   "sala_id": "rf-americas",
-   "pelicula": "Avengers: doomsday",
-   "hora": "2026-12-16T19:00:00-05:00",
-   "titulo_original": "Avengers: doomsday",
-   "formato": "",
-   "idioma": "",
-   "clasificacion": "Para mayores de 12 años",
-   "duracion_min": 165,
-   "url_compra": "https://www.cinemasroyalfilms.com/pelicula/4097/avengers:-doomsday",
-   "fuente": "royal_films"
-  },
-  {
-   "sala_id": "rf-americas",
-   "pelicula": "Avengers: doomsday",
-   "hora": "2026-12-16T19:00:00-05:00",
-   "titulo_original": "Avengers: doomsday",
-   "formato": "2D",
-   "idioma": "Doblada",
-   "clasificacion": "Para mayores de 12 años",
-   "duracion_min": 165,
-   "url_compra": "https://www.cinemasroyalfilms.com/pelicula/4097/avengers:-doomsday",
-   "fuente": "royal_films"
-  },
-  {
-   "sala_id": "rf-villa-del-rio",
-   "pelicula": "Avengers: doomsday",
-   "hora": "2026-12-16T19:00:00-05:00",
-   "titulo_original": "Avengers: doomsday",
-   "formato": "",
-   "idioma": "",
-   "clasificacion": "Para mayores de 12 años",
-   "duracion_min": 165,
-   "url_compra": "https://www.cinemasroyalfilms.com/pelicula/4097/avengers:-doomsday",
-   "fuente": "royal_films"
-  },
-  {
    "sala_id": "cp-hayuelos",
    "pelicula": "Avengers: doomsday",
    "hora": "2026-12-16T19:10:00-05:00",
    "titulo_original": "Avengers: doomsday",
-   "formato": "2D",
+   "formato": "3D",
    "idioma": "Doblada",
    "clasificacion": "A12",
    "duracion_min": 150,
@@ -2004,7 +322,7 @@
    "pelicula": "Avengers: doomsday",
    "hora": "2026-12-16T19:10:00-05:00",
    "titulo_original": "Avengers: doomsday",
-   "formato": "2D",
+   "formato": "3D",
    "idioma": "Doblada",
    "clasificacion": "A12",
    "duracion_min": 150,
@@ -2016,31 +334,19 @@
    "pelicula": "Avengers: doomsday",
    "hora": "2026-12-16T19:15:00-05:00",
    "titulo_original": "Avengers: doomsday",
-   "formato": "2D",
+   "formato": "3D",
    "idioma": "Doblada",
    "clasificacion": "A12",
    "duracion_min": 150,
    "url_compra": "https://cinepolis.com.co/cartelera/bogota-colombia",
    "fuente": "cinepolis"
-  },
-  {
-   "sala_id": "vz-eden",
-   "pelicula": "Avengers: doomsday",
-   "hora": "2026-12-16T19:15:00-05:00",
-   "titulo_original": "Avengers: doomsday",
-   "formato": "2D General",
-   "idioma": "Doblada",
-   "clasificacion": "",
-   "duracion_min": null,
-   "url_compra": "https://vizionacines.com/",
-   "fuente": "viziona"
   },
   {
    "sala_id": "cp-hayuelos",
    "pelicula": "Avengers: doomsday",
    "hora": "2026-12-16T19:25:00-05:00",
    "titulo_original": "Avengers: doomsday",
-   "formato": "2D",
+   "formato": "3D",
    "idioma": "Doblada",
    "clasificacion": "A12",
    "duracion_min": 150,
@@ -2049,9 +355,9 @@
   },
   {
    "sala_id": "vz-eden",
-   "pelicula": "Agotado",
+   "pelicula": "Avengers: doomsday",
    "hora": "2026-12-16T19:25:00-05:00",
-   "titulo_original": "",
+   "titulo_original": "Avengers: doomsday",
    "formato": "2D Ge Y Vip",
    "idioma": "Doblada",
    "clasificacion": "",
@@ -2076,7 +382,19 @@
    "pelicula": "Avengers: doomsday",
    "hora": "2026-12-16T19:30:00-05:00",
    "titulo_original": "Avengers: doomsday",
-   "formato": "2D",
+   "formato": "3D",
+   "idioma": "Doblada",
+   "clasificacion": "A12",
+   "duracion_min": 150,
+   "url_compra": "https://cinepolis.com.co/cartelera/bogota-colombia",
+   "fuente": "cinepolis"
+  },
+  {
+   "sala_id": "cp-plaza-claro",
+   "pelicula": "Avengers: doomsday",
+   "hora": "2026-12-16T19:30:00-05:00",
+   "titulo_original": "Avengers: doomsday",
+   "formato": "IFV",
    "idioma": "Doblada",
    "clasificacion": "A12",
    "duracion_min": 150,
@@ -2130,18 +448,6 @@
    "duracion_min": 165,
    "url_compra": "https://www.cinemasroyalfilms.com/pelicula/4097/avengers:-doomsday",
    "fuente": "royal_films"
-  },
-  {
-   "sala_id": "cm-ensueno",
-   "pelicula": "Avengers: doomsday",
-   "hora": "2026-12-16T19:40:00-05:00",
-   "titulo_original": "Avengers: doomsday",
-   "formato": "2D",
-   "idioma": "Doblada",
-   "clasificacion": "",
-   "duracion_min": 150,
-   "url_compra": "https://www.cinemark.com.co/ciudad/bogota/gran-plaza-el-ensueno",
-   "fuente": "cinemark"
   },
   {
    "sala_id": "cp-diverplaza",
@@ -2288,20 +594,8 @@
    "fuente": "cinemark"
   },
   {
-   "sala_id": "cm-multiplaza",
-   "pelicula": "Avengers: doomsday",
-   "hora": "2026-12-16T20:15:00-05:00",
-   "titulo_original": "Avengers: doomsday",
-   "formato": "2D",
-   "idioma": "Doblada",
-   "clasificacion": "",
-   "duracion_min": 150,
-   "url_compra": "https://www.cinemark.com.co/ciudad/bogota/multiplaza",
-   "fuente": "cinemark"
-  },
-  {
    "sala_id": "cp-hayuelos",
-   "pelicula": "Hechizo: bienvenidos a hexe",
+   "pelicula": "Bienvenidos a hexe",
    "hora": "2026-12-16T20:15:00-05:00",
    "titulo_original": "Hexed",
    "formato": "2D",
@@ -2349,9 +643,9 @@
   },
   {
    "sala_id": "vz-eden",
-   "pelicula": "Agotado",
+   "pelicula": "Avengers: doomsday",
    "hora": "2026-12-16T20:25:00-05:00",
-   "titulo_original": "",
+   "titulo_original": "Avengers: doomsday",
    "formato": "2D General",
    "idioma": "Subtitulada",
    "clasificacion": "",
@@ -2364,7 +658,7 @@
    "pelicula": "Avengers: doomsday",
    "hora": "2026-12-16T20:30:00-05:00",
    "titulo_original": "Avengers: doomsday",
-   "formato": "2D",
+   "formato": "3D",
    "idioma": "Doblada",
    "clasificacion": "A12",
    "duracion_min": 150,
@@ -2424,7 +718,7 @@
    "pelicula": "Avengers: doomsday",
    "hora": "2026-12-16T20:40:00-05:00",
    "titulo_original": "Avengers: doomsday",
-   "formato": "2D",
+   "formato": "3D",
    "idioma": "Doblada",
    "clasificacion": "A12",
    "duracion_min": 150,
@@ -2465,6 +759,18 @@
    "clasificacion": "",
    "duracion_min": 150,
    "url_compra": "https://www.cinemark.com.co/ciudad/bogota/parque-colina",
+   "fuente": "cinemark"
+  },
+  {
+   "sala_id": "cm-ensueno",
+   "pelicula": "Avengers: doomsday",
+   "hora": "2026-12-16T20:45:00-05:00",
+   "titulo_original": "Avengers: doomsday",
+   "formato": "3D",
+   "idioma": "Doblada",
+   "clasificacion": "",
+   "duracion_min": 150,
+   "url_compra": "https://www.cinemark.com.co/ciudad/bogota/gran-plaza-el-ensueno",
    "fuente": "cinemark"
   },
   {
@@ -2532,7 +838,7 @@
    "pelicula": "Avengers: doomsday",
    "hora": "2026-12-16T21:00:00-05:00",
    "titulo_original": "Avengers: doomsday",
-   "formato": "2D",
+   "formato": "3D",
    "idioma": "Doblada",
    "clasificacion": "A12",
    "duracion_min": 150,
@@ -2544,7 +850,7 @@
    "pelicula": "Avengers: doomsday",
    "hora": "2026-12-16T21:00:00-05:00",
    "titulo_original": "Avengers: doomsday",
-   "formato": "2D",
+   "formato": "3D",
    "idioma": "Doblada",
    "clasificacion": "A12",
    "duracion_min": 150,
@@ -2660,30 +966,6 @@
    "fuente": "viziona"
   },
   {
-   "sala_id": "cm-ensueno",
-   "pelicula": "Avengers: doomsday",
-   "hora": "2026-12-16T21:15:00-05:00",
-   "titulo_original": "Avengers: doomsday",
-   "formato": "2D",
-   "idioma": "Doblada",
-   "clasificacion": "",
-   "duracion_min": 150,
-   "url_compra": "https://www.cinemark.com.co/ciudad/bogota/gran-plaza-el-ensueno",
-   "fuente": "cinemark"
-  },
-  {
-   "sala_id": "cm-floresta",
-   "pelicula": "Avengers: doomsday",
-   "hora": "2026-12-16T21:15:00-05:00",
-   "titulo_original": "Avengers: doomsday",
-   "formato": "2D",
-   "idioma": "",
-   "clasificacion": "",
-   "duracion_min": 150,
-   "url_compra": "https://www.cinemark.com.co/ciudad/bogota/floresta",
-   "fuente": "cinemark"
-  },
-  {
    "sala_id": "cm-multiplaza",
    "pelicula": "Avengers: doomsday",
    "hora": "2026-12-16T21:15:00-05:00",
@@ -2700,7 +982,7 @@
    "pelicula": "Avengers: doomsday",
    "hora": "2026-12-16T21:15:00-05:00",
    "titulo_original": "Avengers: doomsday",
-   "formato": "2D",
+   "formato": "3D",
    "idioma": "Doblada",
    "clasificacion": "A12",
    "duracion_min": 150,
@@ -2720,6 +1002,18 @@
    "fuente": "cinepolis"
   },
   {
+   "sala_id": "cm-gran-plaza-bosa",
+   "pelicula": "Avengers: doomsday",
+   "hora": "2026-12-16T21:20:00-05:00",
+   "titulo_original": "Avengers: doomsday",
+   "formato": "2D",
+   "idioma": "Doblada",
+   "clasificacion": "+12 AÑOS",
+   "duracion_min": 150,
+   "url_compra": "https://www.cinemark.com.co/ciudad/bogota/gran-plaza-bosa",
+   "fuente": "cinemark"
+  },
+  {
    "sala_id": "cm-porvenir",
    "pelicula": "Duna parte 3",
    "hora": "2026-12-16T21:20:00-05:00",
@@ -2736,7 +1030,7 @@
    "pelicula": "Avengers: doomsday",
    "hora": "2026-12-16T21:20:00-05:00",
    "titulo_original": "Avengers: doomsday",
-   "formato": "2D",
+   "formato": "3D",
    "idioma": "Doblada",
    "clasificacion": "A12",
    "duracion_min": 150,
@@ -2996,18 +1290,6 @@
    "fuente": "cinemark"
   },
   {
-   "sala_id": "cm-floresta",
-   "pelicula": "Avengers: doomsday",
-   "hora": "2026-12-16T21:45:00-05:00",
-   "titulo_original": "Avengers: doomsday",
-   "formato": "2D",
-   "idioma": "Doblada",
-   "clasificacion": "",
-   "duracion_min": 150,
-   "url_compra": "https://www.cinemark.com.co/ciudad/bogota/floresta",
-   "fuente": "cinemark"
-  },
-  {
    "sala_id": "cm-multiplaza",
    "pelicula": "Avengers: doomsday",
    "hora": "2026-12-16T21:45:00-05:00",
@@ -3060,7 +1342,7 @@
    "pelicula": "Avengers: doomsday",
    "hora": "2026-12-16T21:50:00-05:00",
    "titulo_original": "Avengers: doomsday",
-   "formato": "2D",
+   "formato": "3D",
    "idioma": "Doblada",
    "clasificacion": "A12",
    "duracion_min": 150,
@@ -3084,7 +1366,7 @@
    "pelicula": "Avengers: doomsday",
    "hora": "2026-12-16T22:00:00-05:00",
    "titulo_original": "Avengers: doomsday",
-   "formato": "2D",
+   "formato": "3D",
    "idioma": "Doblada",
    "clasificacion": "A12",
    "duracion_min": 150,
@@ -3225,9 +1507,9 @@
   },
   {
    "sala_id": "vz-eden",
-   "pelicula": "Avengers: doomsday",
+   "pelicula": "Agotado",
    "hora": "2026-12-16T22:10:00-05:00",
-   "titulo_original": "Avengers: doomsday",
+   "titulo_original": "",
    "formato": "3D General",
    "idioma": "Doblada",
    "clasificacion": "",
@@ -3240,7 +1522,7 @@
    "pelicula": "Avengers: doomsday",
    "hora": "2026-12-16T22:15:00-05:00",
    "titulo_original": "Avengers: doomsday",
-   "formato": "2D",
+   "formato": "3D",
    "idioma": "Doblada",
    "clasificacion": "A12",
    "duracion_min": 150,
@@ -3264,7 +1546,7 @@
    "pelicula": "Avengers: doomsday",
    "hora": "2026-12-16T22:20:00-05:00",
    "titulo_original": "Avengers: doomsday",
-   "formato": "2D",
+   "formato": "3D",
    "idioma": "Doblada",
    "clasificacion": "A12",
    "duracion_min": 150,
@@ -3276,7 +1558,7 @@
    "pelicula": "Avengers: doomsday",
    "hora": "2026-12-16T22:25:00-05:00",
    "titulo_original": "Avengers: doomsday",
-   "formato": "2D",
+   "formato": "3D",
    "idioma": "Doblada",
    "clasificacion": "A12",
    "duracion_min": 150,
@@ -3305,18 +1587,6 @@
    "clasificacion": "",
    "duracion_min": 150,
    "url_compra": "https://www.cinemark.com.co/ciudad/bogota/gran-plaza-el-ensueno",
-   "fuente": "cinemark"
-  },
-  {
-   "sala_id": "cm-floresta",
-   "pelicula": "Avengers: doomsday",
-   "hora": "2026-12-16T22:30:00-05:00",
-   "titulo_original": "Avengers: doomsday",
-   "formato": "2D",
-   "idioma": "Doblada",
-   "clasificacion": "",
-   "duracion_min": 150,
-   "url_compra": "https://www.cinemark.com.co/ciudad/bogota/floresta",
    "fuente": "cinemark"
   },
   {
@@ -3420,7 +1690,7 @@
    "pelicula": "Avengers: doomsday",
    "hora": "2026-12-16T22:40:00-05:00",
    "titulo_original": "Avengers: doomsday",
-   "formato": "2D",
+   "formato": "3D",
    "idioma": "Doblada",
    "clasificacion": "A12",
    "duracion_min": 150,
@@ -3432,7 +1702,7 @@
    "pelicula": "Avengers: doomsday",
    "hora": "2026-12-16T22:40:00-05:00",
    "titulo_original": "Avengers: doomsday",
-   "formato": "2D",
+   "formato": "3D",
    "idioma": "Doblada",
    "clasificacion": "A12",
    "duracion_min": 150,
@@ -3440,23 +1710,11 @@
    "fuente": "cinepolis"
   },
   {
-   "sala_id": "cm-colina",
-   "pelicula": "Avengers: doomsday",
-   "hora": "2026-12-16T22:45:00-05:00",
-   "titulo_original": "Avengers: doomsday",
-   "formato": "2D",
-   "idioma": "",
-   "clasificacion": "",
-   "duracion_min": 150,
-   "url_compra": "https://www.cinemark.com.co/ciudad/bogota/parque-colina",
-   "fuente": "cinemark"
-  },
-  {
    "sala_id": "cp-diverplaza",
    "pelicula": "Avengers: doomsday",
    "hora": "2026-12-16T22:45:00-05:00",
    "titulo_original": "Avengers: doomsday",
-   "formato": "2D",
+   "formato": "3D",
    "idioma": "Doblada",
    "clasificacion": "A12",
    "duracion_min": 150,
@@ -3465,9 +1723,9 @@
   },
   {
    "sala_id": "vz-eden",
-   "pelicula": "Avengers: doomsday",
+   "pelicula": "Agotado",
    "hora": "2026-12-16T22:45:00-05:00",
-   "titulo_original": "Avengers: doomsday",
+   "titulo_original": "",
    "formato": "2D General",
    "idioma": "Doblada",
    "clasificacion": "",
@@ -3492,7 +1750,7 @@
    "pelicula": "Avengers: doomsday",
    "hora": "2026-12-16T22:50:00-05:00",
    "titulo_original": "Avengers: doomsday",
-   "formato": "2D",
+   "formato": "3D",
    "idioma": "Doblada",
    "clasificacion": "A12",
    "duracion_min": 150,
@@ -3501,9 +1759,9 @@
   },
   {
    "sala_id": "vz-eden",
-   "pelicula": "Agotado",
+   "pelicula": "Avengers: doomsday",
    "hora": "2026-12-16T22:55:00-05:00",
-   "titulo_original": "",
+   "titulo_original": "Avengers: doomsday",
    "formato": "2D Ge Y Vip",
    "idioma": "Doblada",
    "clasificacion": "",
@@ -3512,11 +1770,23 @@
    "fuente": "viziona"
   },
   {
-   "sala_id": "cp-hayuelos",
+   "sala_id": "cm-ensueno",
    "pelicula": "Avengers: doomsday",
    "hora": "2026-12-16T23:00:00-05:00",
    "titulo_original": "Avengers: doomsday",
    "formato": "2D",
+   "idioma": "Doblada",
+   "clasificacion": "",
+   "duracion_min": 150,
+   "url_compra": "https://www.cinemark.com.co/ciudad/bogota/gran-plaza-el-ensueno",
+   "fuente": "cinemark"
+  },
+  {
+   "sala_id": "cp-hayuelos",
+   "pelicula": "Avengers: doomsday",
+   "hora": "2026-12-16T23:00:00-05:00",
+   "titulo_original": "Avengers: doomsday",
+   "formato": "3D",
    "idioma": "Doblada",
    "clasificacion": "A12",
    "duracion_min": 150,
@@ -3584,6 +1854,18 @@
    "fuente": "viziona"
   },
   {
+   "sala_id": "cm-ensueno",
+   "pelicula": "Avengers: doomsday",
+   "hora": "2026-12-16T23:20:00-05:00",
+   "titulo_original": "Avengers: doomsday",
+   "formato": "2D",
+   "idioma": "Doblada",
+   "clasificacion": "",
+   "duracion_min": 150,
+   "url_compra": "https://www.cinemark.com.co/ciudad/bogota/gran-plaza-el-ensueno",
+   "fuente": "cinemark"
+  },
+  {
    "sala_id": "cm-colina",
    "pelicula": "Avengers: doomsday",
    "hora": "2026-12-16T23:25:00-05:00",
@@ -3593,6 +1875,18 @@
    "clasificacion": "",
    "duracion_min": 150,
    "url_compra": "https://www.cinemark.com.co/ciudad/bogota/parque-colina",
+   "fuente": "cinemark"
+  },
+  {
+   "sala_id": "cm-gran-plaza-bosa",
+   "pelicula": "Avengers: doomsday",
+   "hora": "2026-12-16T23:35:00-05:00",
+   "titulo_original": "Avengers: doomsday",
+   "formato": "2D",
+   "idioma": "Doblada",
+   "clasificacion": "+12 AÑOS",
+   "duracion_min": 150,
+   "url_compra": "https://www.cinemark.com.co/ciudad/bogota/gran-plaza-bosa",
    "fuente": "cinemark"
   },
   {
@@ -3608,16 +1902,64 @@
    "fuente": "cinemark"
   },
   {
-   "sala_id": "vz-eden",
+   "sala_id": "cm-plaza-imperial",
    "pelicula": "Avengers: doomsday",
-   "hora": "2026-12-16T23:50:00-05:00",
+   "hora": "2026-12-16T23:35:00-05:00",
    "titulo_original": "Avengers: doomsday",
+   "formato": "2D",
+   "idioma": "Doblada",
+   "clasificacion": "+12 AÑOS",
+   "duracion_min": 150,
+   "url_compra": "https://www.cinemark.com.co/ciudad/bogota/plaza-imperial",
+   "fuente": "cinemark"
+  },
+  {
+   "sala_id": "cm-floresta",
+   "pelicula": "Avengers: doomsday",
+   "hora": "2026-12-16T23:40:00-05:00",
+   "titulo_original": "Avengers: doomsday",
+   "formato": "2D",
+   "idioma": "Doblada",
+   "clasificacion": "",
+   "duracion_min": 150,
+   "url_compra": "https://www.cinemark.com.co/ciudad/bogota/floresta",
+   "fuente": "cinemark"
+  },
+  {
+   "sala_id": "cp-mallplaza-nqs",
+   "pelicula": "Avengers: doomsday",
+   "hora": "2026-12-16T23:45:00-05:00",
+   "titulo_original": "Avengers: doomsday",
+   "formato": "3D",
+   "idioma": "Doblada",
+   "clasificacion": "A12",
+   "duracion_min": 150,
+   "url_compra": "https://cinepolis.com.co/cartelera/bogota-colombia",
+   "fuente": "cinepolis"
+  },
+  {
+   "sala_id": "vz-eden",
+   "pelicula": "Agotado",
+   "hora": "2026-12-16T23:50:00-05:00",
+   "titulo_original": "",
    "formato": "2D General",
    "idioma": "Doblada",
    "clasificacion": "",
    "duracion_min": null,
    "url_compra": "https://vizionacines.com/",
    "fuente": "viziona"
+  },
+  {
+   "sala_id": "cm-atlantis",
+   "pelicula": "Avengers: doomsday",
+   "hora": "2026-12-17T08:25:00-05:00",
+   "titulo_original": "Avengers: doomsday",
+   "formato": "2D",
+   "idioma": "",
+   "clasificacion": "",
+   "duracion_min": 150,
+   "url_compra": "https://www.cinemark.com.co/ciudad/bogota/atlantis",
+   "fuente": "cinemark"
   },
   {
    "sala_id": "cm-colina",
@@ -3632,8 +1974,20 @@
    "fuente": "cinemark"
   },
   {
+   "sala_id": "cm-plaza-imperial",
+   "pelicula": "Avengers: doomsday",
+   "hora": "2026-12-17T08:25:00-05:00",
+   "titulo_original": "Avengers: doomsday",
+   "formato": "2D",
+   "idioma": "Doblada",
+   "clasificacion": "+12 AÑOS",
+   "duracion_min": 150,
+   "url_compra": "https://www.cinemark.com.co/ciudad/bogota/plaza-imperial",
+   "fuente": "cinemark"
+  },
+  {
    "sala_id": "cm-atlantis",
-   "pelicula": "Hechizo: bienvenidos a hexe",
+   "pelicula": "Bienvenidos a hexe",
    "hora": "2026-12-17T08:45:00-05:00",
    "titulo_original": "Hexed",
    "formato": "2D",
@@ -3653,6 +2007,42 @@
    "clasificacion": "",
    "duracion_min": 150,
    "url_compra": "https://www.cinemark.com.co/ciudad/bogota/parque-colina",
+   "fuente": "cinemark"
+  },
+  {
+   "sala_id": "cm-atlantis",
+   "pelicula": "Avengers: doomsday",
+   "hora": "2026-12-17T09:20:00-05:00",
+   "titulo_original": "Avengers: doomsday",
+   "formato": "2D",
+   "idioma": "",
+   "clasificacion": "",
+   "duracion_min": 150,
+   "url_compra": "https://www.cinemark.com.co/ciudad/bogota/atlantis",
+   "fuente": "cinemark"
+  },
+  {
+   "sala_id": "cm-multiplaza",
+   "pelicula": "Bienvenidos a hexe",
+   "hora": "2026-12-17T09:20:00-05:00",
+   "titulo_original": "Hexed",
+   "formato": "2D",
+   "idioma": "Doblada",
+   "clasificacion": "TODOS",
+   "duracion_min": 105,
+   "url_compra": "https://www.cinemark.com.co/ciudad/bogota/multiplaza",
+   "fuente": "cinemark"
+  },
+  {
+   "sala_id": "cm-multiplaza",
+   "pelicula": "Avengers: doomsday",
+   "hora": "2026-12-17T09:40:00-05:00",
+   "titulo_original": "Avengers: doomsday",
+   "formato": "2D",
+   "idioma": "Doblada",
+   "clasificacion": "",
+   "duracion_min": 150,
+   "url_compra": "https://www.cinemark.com.co/ciudad/bogota/multiplaza",
    "fuente": "cinemark"
   },
   {
@@ -3741,7 +2131,7 @@
   },
   {
    "sala_id": "cm-colina",
-   "pelicula": "Hechizo: bienvenidos a hexe",
+   "pelicula": "Bienvenidos a hexe",
    "hora": "2026-12-17T10:10:00-05:00",
    "titulo_original": "Hexed",
    "formato": "2D",
@@ -3753,7 +2143,7 @@
   },
   {
    "sala_id": "cm-ensueno",
-   "pelicula": "Hechizo: bienvenidos a hexe",
+   "pelicula": "Bienvenidos a hexe",
    "hora": "2026-12-17T10:10:00-05:00",
    "titulo_original": "Hexed",
    "formato": "2D",
@@ -3765,7 +2155,7 @@
   },
   {
    "sala_id": "cm-floresta",
-   "pelicula": "Hechizo: bienvenidos a hexe",
+   "pelicula": "Bienvenidos a hexe",
    "hora": "2026-12-17T10:15:00-05:00",
    "titulo_original": "Hexed",
    "formato": "2D",
@@ -3777,7 +2167,7 @@
   },
   {
    "sala_id": "cm-gran-plaza-bosa",
-   "pelicula": "Hechizo: bienvenidos a hexe",
+   "pelicula": "Bienvenidos a hexe",
    "hora": "2026-12-17T10:15:00-05:00",
    "titulo_original": "Hexed",
    "formato": "2D",
@@ -3789,7 +2179,7 @@
   },
   {
    "sala_id": "cm-plaza-imperial",
-   "pelicula": "Hechizo: bienvenidos a hexe",
+   "pelicula": "Bienvenidos a hexe",
    "hora": "2026-12-17T10:15:00-05:00",
    "titulo_original": "Hexed",
    "formato": "2D",
@@ -3801,7 +2191,7 @@
   },
   {
    "sala_id": "cm-porvenir",
-   "pelicula": "Hechizo: bienvenidos a hexe",
+   "pelicula": "Bienvenidos a hexe",
    "hora": "2026-12-17T10:15:00-05:00",
    "titulo_original": "Hexed",
    "formato": "2D",
@@ -3833,18 +2223,6 @@
    "clasificacion": "",
    "duracion_min": 150,
    "url_compra": "https://www.cinemark.com.co/ciudad/bogota/parque-colina",
-   "fuente": "cinemark"
-  },
-  {
-   "sala_id": "cm-multiplaza",
-   "pelicula": "Hechizo: bienvenidos a hexe",
-   "hora": "2026-12-17T10:20:00-05:00",
-   "titulo_original": "Hexed",
-   "formato": "2D",
-   "idioma": "Doblada",
-   "clasificacion": "TODOS",
-   "duracion_min": 105,
-   "url_compra": "https://www.cinemark.com.co/ciudad/bogota/multiplaza",
    "fuente": "cinemark"
   },
   {
@@ -3932,6 +2310,18 @@
    "fuente": "cinemark"
   },
   {
+   "sala_id": "cm-porvenir",
+   "pelicula": "Avengers: doomsday",
+   "hora": "2026-12-17T10:35:00-05:00",
+   "titulo_original": "Avengers: doomsday",
+   "formato": "2D",
+   "idioma": "Doblada",
+   "clasificacion": "+12 AÑOS",
+   "duracion_min": 150,
+   "url_compra": "https://www.cinemark.com.co/ciudad/bogota/micentro-el-porvenir",
+   "fuente": "cinemark"
+  },
+  {
    "sala_id": "vz-eden",
    "pelicula": "Duna: parte tres",
    "hora": "2026-12-17T10:40:00-05:00",
@@ -3942,6 +2332,18 @@
    "duracion_min": null,
    "url_compra": "https://vizionacines.com/",
    "fuente": "viziona"
+  },
+  {
+   "sala_id": "cm-ensueno",
+   "pelicula": "Avengers: doomsday",
+   "hora": "2026-12-17T10:45:00-05:00",
+   "titulo_original": "Avengers: doomsday",
+   "formato": "2D",
+   "idioma": "Doblada",
+   "clasificacion": "",
+   "duracion_min": 150,
+   "url_compra": "https://www.cinemark.com.co/ciudad/bogota/gran-plaza-el-ensueno",
+   "fuente": "cinemark"
   },
   {
    "sala_id": "cm-floresta",
@@ -4533,7 +2935,7 @@
   },
   {
    "sala_id": "rf-milenio",
-   "pelicula": "Hechizo: bienvenidos a hexe",
+   "pelicula": "Bienvenidos a hexe",
    "hora": "2026-12-17T12:10:00-05:00",
    "titulo_original": "Hexed",
    "formato": "2D",
@@ -4545,7 +2947,7 @@
   },
   {
    "sala_id": "rf-san-rafael",
-   "pelicula": "Hechizo: bienvenidos a hexe",
+   "pelicula": "Bienvenidos a hexe",
    "hora": "2026-12-17T12:10:00-05:00",
    "titulo_original": "Hexed",
    "formato": "",
@@ -4701,7 +3103,7 @@
   },
   {
    "sala_id": "rf-americas",
-   "pelicula": "Hechizo: bienvenidos a hexe",
+   "pelicula": "Bienvenidos a hexe",
    "hora": "2026-12-17T12:40:00-05:00",
    "titulo_original": "Hexed",
    "formato": "",
@@ -4749,7 +3151,7 @@
   },
   {
    "sala_id": "cm-porvenir",
-   "pelicula": "Hechizo: bienvenidos a hexe",
+   "pelicula": "Bienvenidos a hexe",
    "hora": "2026-12-17T12:50:00-05:00",
    "titulo_original": "Hexed",
    "formato": "2D",
@@ -5217,7 +3619,7 @@
   },
   {
    "sala_id": "rf-altavista",
-   "pelicula": "Hechizo: bienvenidos a hexe",
+   "pelicula": "Bienvenidos a hexe",
    "hora": "2026-12-17T14:00:00-05:00",
    "titulo_original": "Hexed",
    "formato": "2D",
@@ -5253,7 +3655,7 @@
   },
   {
    "sala_id": "rf-villa-del-rio",
-   "pelicula": "Hechizo: bienvenidos a hexe",
+   "pelicula": "Bienvenidos a hexe",
    "hora": "2026-12-17T14:00:00-05:00",
    "titulo_original": "Hexed",
    "formato": "",
@@ -5733,7 +4135,7 @@
   },
   {
    "sala_id": "rf-milenio",
-   "pelicula": "Hechizo: bienvenidos a hexe",
+   "pelicula": "Bienvenidos a hexe",
    "hora": "2026-12-17T14:40:00-05:00",
    "titulo_original": "Hexed",
    "formato": "2D",
@@ -5745,7 +4147,7 @@
   },
   {
    "sala_id": "rf-san-rafael",
-   "pelicula": "Hechizo: bienvenidos a hexe",
+   "pelicula": "Bienvenidos a hexe",
    "hora": "2026-12-17T14:40:00-05:00",
    "titulo_original": "Hexed",
    "formato": "",
@@ -5937,7 +4339,7 @@
   },
   {
    "sala_id": "rf-americas",
-   "pelicula": "Hechizo: bienvenidos a hexe",
+   "pelicula": "Bienvenidos a hexe",
    "hora": "2026-12-17T15:10:00-05:00",
    "titulo_original": "Hexed",
    "formato": "",
@@ -6097,6 +4499,18 @@
    "hora": "2026-12-17T15:30:00-05:00",
    "titulo_original": "Avengers: doomsday",
    "formato": "3D",
+   "idioma": "Doblada",
+   "clasificacion": "A12",
+   "duracion_min": 150,
+   "url_compra": "https://cinepolis.com.co/cartelera/bogota-colombia",
+   "fuente": "cinepolis"
+  },
+  {
+   "sala_id": "cp-plaza-claro",
+   "pelicula": "Avengers: doomsday",
+   "hora": "2026-12-17T15:30:00-05:00",
+   "titulo_original": "Avengers: doomsday",
+   "formato": "IFV",
    "idioma": "Doblada",
    "clasificacion": "A12",
    "duracion_min": 150,
@@ -6465,7 +4879,7 @@
   },
   {
    "sala_id": "cm-floresta",
-   "pelicula": "Hechizo: bienvenidos a hexe",
+   "pelicula": "Bienvenidos a hexe",
    "hora": "2026-12-17T16:45:00-05:00",
    "titulo_original": "Hexed",
    "formato": "2D",
@@ -6741,7 +5155,7 @@
   },
   {
    "sala_id": "rf-milenio",
-   "pelicula": "Hechizo: bienvenidos a hexe",
+   "pelicula": "Bienvenidos a hexe",
    "hora": "2026-12-17T17:10:00-05:00",
    "titulo_original": "Hexed",
    "formato": "2D",
@@ -7825,6 +6239,18 @@
    "hora": "2026-12-17T19:30:00-05:00",
    "titulo_original": "Avengers: doomsday",
    "formato": "2D",
+   "idioma": "Doblada",
+   "clasificacion": "A12",
+   "duracion_min": 150,
+   "url_compra": "https://cinepolis.com.co/cartelera/bogota-colombia",
+   "fuente": "cinepolis"
+  },
+  {
+   "sala_id": "cp-plaza-claro",
+   "pelicula": "Avengers: doomsday",
+   "hora": "2026-12-17T19:30:00-05:00",
+   "titulo_original": "Avengers: doomsday",
+   "formato": "IFV",
    "idioma": "Doblada",
    "clasificacion": "A12",
    "duracion_min": 150,
@@ -9296,6 +7722,30 @@
    "fuente": "cinepolis"
   },
   {
+   "sala_id": "cm-ensueno",
+   "pelicula": "Avengers: doomsday",
+   "hora": "2026-12-17T22:55:00-05:00",
+   "titulo_original": "Avengers: doomsday",
+   "formato": "2D",
+   "idioma": "Doblada",
+   "clasificacion": "",
+   "duracion_min": 150,
+   "url_compra": "https://www.cinemark.com.co/ciudad/bogota/gran-plaza-el-ensueno",
+   "fuente": "cinemark"
+  },
+  {
+   "sala_id": "cm-floresta",
+   "pelicula": "Avengers: doomsday",
+   "hora": "2026-12-17T23:00:00-05:00",
+   "titulo_original": "Avengers: doomsday",
+   "formato": "2D",
+   "idioma": "Doblada",
+   "clasificacion": "",
+   "duracion_min": 150,
+   "url_compra": "https://www.cinemark.com.co/ciudad/bogota/floresta",
+   "fuente": "cinemark"
+  },
+  {
    "sala_id": "cp-hayuelos",
    "pelicula": "Avengers: doomsday",
    "hora": "2026-12-17T23:00:00-05:00",
@@ -9392,6 +7842,54 @@
    "fuente": "cinemark"
   },
   {
+   "sala_id": "cm-floresta",
+   "pelicula": "Avengers: doomsday",
+   "hora": "2026-12-17T23:35:00-05:00",
+   "titulo_original": "Avengers: doomsday",
+   "formato": "2D",
+   "idioma": "Doblada",
+   "clasificacion": "",
+   "duracion_min": 150,
+   "url_compra": "https://www.cinemark.com.co/ciudad/bogota/floresta",
+   "fuente": "cinemark"
+  },
+  {
+   "sala_id": "cm-gran-plaza-bosa",
+   "pelicula": "Avengers: doomsday",
+   "hora": "2026-12-17T23:35:00-05:00",
+   "titulo_original": "Avengers: doomsday",
+   "formato": "2D",
+   "idioma": "Doblada",
+   "clasificacion": "+12 AÑOS",
+   "duracion_min": 150,
+   "url_compra": "https://www.cinemark.com.co/ciudad/bogota/gran-plaza-bosa",
+   "fuente": "cinemark"
+  },
+  {
+   "sala_id": "cm-plaza-imperial",
+   "pelicula": "Avengers: doomsday",
+   "hora": "2026-12-17T23:35:00-05:00",
+   "titulo_original": "Avengers: doomsday",
+   "formato": "2D",
+   "idioma": "Doblada",
+   "clasificacion": "+12 AÑOS",
+   "duracion_min": 150,
+   "url_compra": "https://www.cinemark.com.co/ciudad/bogota/plaza-imperial",
+   "fuente": "cinemark"
+  },
+  {
+   "sala_id": "cm-multiplaza",
+   "pelicula": "Avengers: doomsday",
+   "hora": "2026-12-17T23:40:00-05:00",
+   "titulo_original": "Avengers: doomsday",
+   "formato": "2D",
+   "idioma": "Doblada",
+   "clasificacion": "",
+   "duracion_min": 150,
+   "url_compra": "https://www.cinemark.com.co/ciudad/bogota/multiplaza",
+   "fuente": "cinemark"
+  },
+  {
    "sala_id": "cm-colina",
    "pelicula": "Avengers: doomsday",
    "hora": "2026-12-18T08:00:00-05:00",
@@ -9401,6 +7899,18 @@
    "clasificacion": "",
    "duracion_min": 150,
    "url_compra": "https://www.cinemark.com.co/ciudad/bogota/parque-colina",
+   "fuente": "cinemark"
+  },
+  {
+   "sala_id": "cm-atlantis",
+   "pelicula": "Avengers: doomsday",
+   "hora": "2026-12-18T08:25:00-05:00",
+   "titulo_original": "Avengers: doomsday",
+   "formato": "2D",
+   "idioma": "",
+   "clasificacion": "",
+   "duracion_min": 150,
+   "url_compra": "https://www.cinemark.com.co/ciudad/bogota/atlantis",
    "fuente": "cinemark"
   },
   {
@@ -9476,6 +7986,18 @@
    "fuente": "cinemark"
   },
   {
+   "sala_id": "cm-plaza-imperial",
+   "pelicula": "Avengers: doomsday",
+   "hora": "2026-12-18T10:00:00-05:00",
+   "titulo_original": "Avengers: doomsday",
+   "formato": "2D",
+   "idioma": "Doblada",
+   "clasificacion": "+12 AÑOS",
+   "duracion_min": 150,
+   "url_compra": "https://www.cinemark.com.co/ciudad/bogota/plaza-imperial",
+   "fuente": "cinemark"
+  },
+  {
    "sala_id": "cm-porvenir",
    "pelicula": "Avengers: doomsday",
    "hora": "2026-12-18T10:00:00-05:00",
@@ -9489,7 +8011,7 @@
   },
   {
    "sala_id": "cm-colina",
-   "pelicula": "Hechizo: bienvenidos a hexe",
+   "pelicula": "Bienvenidos a hexe",
    "hora": "2026-12-18T10:10:00-05:00",
    "titulo_original": "Hexed",
    "formato": "2D",
@@ -9501,7 +8023,7 @@
   },
   {
    "sala_id": "cm-ensueno",
-   "pelicula": "Hechizo: bienvenidos a hexe",
+   "pelicula": "Bienvenidos a hexe",
    "hora": "2026-12-18T10:10:00-05:00",
    "titulo_original": "Hexed",
    "formato": "2D",
@@ -9513,7 +8035,7 @@
   },
   {
    "sala_id": "cm-floresta",
-   "pelicula": "Hechizo: bienvenidos a hexe",
+   "pelicula": "Bienvenidos a hexe",
    "hora": "2026-12-18T10:15:00-05:00",
    "titulo_original": "Hexed",
    "formato": "2D",
@@ -9524,8 +8046,20 @@
    "fuente": "cinemark"
   },
   {
+   "sala_id": "cm-plaza-imperial",
+   "pelicula": "Bienvenidos a hexe",
+   "hora": "2026-12-18T10:15:00-05:00",
+   "titulo_original": "Hexed",
+   "formato": "2D",
+   "idioma": "Doblada",
+   "clasificacion": "TODOS",
+   "duracion_min": 105,
+   "url_compra": "https://www.cinemark.com.co/ciudad/bogota/plaza-imperial",
+   "fuente": "cinemark"
+  },
+  {
    "sala_id": "cm-porvenir",
-   "pelicula": "Hechizo: bienvenidos a hexe",
+   "pelicula": "Bienvenidos a hexe",
    "hora": "2026-12-18T10:15:00-05:00",
    "titulo_original": "Hexed",
    "formato": "2D",
@@ -9561,7 +8095,7 @@
   },
   {
    "sala_id": "cm-multiplaza",
-   "pelicula": "Hechizo: bienvenidos a hexe",
+   "pelicula": "Bienvenidos a hexe",
    "hora": "2026-12-18T10:20:00-05:00",
    "titulo_original": "Hexed",
    "formato": "2D",
@@ -9617,6 +8151,18 @@
    "clasificacion": "",
    "duracion_min": 150,
    "url_compra": "https://www.cinemark.com.co/ciudad/bogota/multiplaza",
+   "fuente": "cinemark"
+  },
+  {
+   "sala_id": "cm-plaza-imperial",
+   "pelicula": "Avengers: doomsday",
+   "hora": "2026-12-18T10:30:00-05:00",
+   "titulo_original": "Avengers: doomsday",
+   "formato": "2D",
+   "idioma": "Doblada",
+   "clasificacion": "+12 AÑOS",
+   "duracion_min": 150,
+   "url_compra": "https://www.cinemark.com.co/ciudad/bogota/plaza-imperial",
    "fuente": "cinemark"
   },
   {
@@ -9680,15 +8226,27 @@
    "fuente": "cinemark"
   },
   {
-   "sala_id": "cm-atlantis",
+   "sala_id": "cm-multiplaza",
    "pelicula": "Avengers: doomsday",
-   "hora": "2026-12-18T10:50:00-05:00",
+   "hora": "2026-12-18T10:45:00-05:00",
    "titulo_original": "Avengers: doomsday",
-   "formato": "3D",
-   "idioma": "",
+   "formato": "2D",
+   "idioma": "Doblada",
    "clasificacion": "",
    "duracion_min": 150,
-   "url_compra": "https://www.cinemark.com.co/ciudad/bogota/atlantis",
+   "url_compra": "https://www.cinemark.com.co/ciudad/bogota/multiplaza",
+   "fuente": "cinemark"
+  },
+  {
+   "sala_id": "cm-plaza-imperial",
+   "pelicula": "Duna parte 3",
+   "hora": "2026-12-18T10:45:00-05:00",
+   "titulo_original": "",
+   "formato": "2D",
+   "idioma": "Doblada",
+   "clasificacion": "+12 AÑOS",
+   "duracion_min": 150,
+   "url_compra": "https://www.cinemark.com.co/ciudad/bogota/plaza-imperial",
    "fuente": "cinemark"
   },
   {
@@ -9761,6 +8319,18 @@
    "clasificacion": "",
    "duracion_min": 150,
    "url_compra": "https://www.cinemark.com.co/ciudad/bogota/multiplaza",
+   "fuente": "cinemark"
+  },
+  {
+   "sala_id": "cm-plaza-imperial",
+   "pelicula": "Avengers: doomsday",
+   "hora": "2026-12-18T11:00:00-05:00",
+   "titulo_original": "Avengers: doomsday",
+   "formato": "3D",
+   "idioma": "Doblada",
+   "clasificacion": "+12 AÑOS",
+   "duracion_min": 150,
+   "url_compra": "https://www.cinemark.com.co/ciudad/bogota/plaza-imperial",
    "fuente": "cinemark"
   },
   {
@@ -10052,6 +8622,18 @@
    "fuente": "viziona"
   },
   {
+   "sala_id": "cm-atlantis",
+   "pelicula": "Avengers: doomsday",
+   "hora": "2026-12-18T11:45:00-05:00",
+   "titulo_original": "Avengers: doomsday",
+   "formato": "2D",
+   "idioma": "",
+   "clasificacion": "",
+   "duracion_min": 150,
+   "url_compra": "https://www.cinemark.com.co/ciudad/bogota/atlantis",
+   "fuente": "cinemark"
+  },
+  {
    "sala_id": "cm-colina",
    "pelicula": "Avengers: doomsday",
    "hora": "2026-12-18T11:45:00-05:00",
@@ -10097,6 +8679,18 @@
    "clasificacion": "",
    "duracion_min": 150,
    "url_compra": "https://www.cinemark.com.co/ciudad/bogota/multiplaza",
+   "fuente": "cinemark"
+  },
+  {
+   "sala_id": "cm-plaza-imperial",
+   "pelicula": "Avengers: doomsday",
+   "hora": "2026-12-18T11:45:00-05:00",
+   "titulo_original": "Avengers: doomsday",
+   "formato": "2D",
+   "idioma": "Doblada",
+   "clasificacion": "+12 AÑOS",
+   "duracion_min": 150,
+   "url_compra": "https://www.cinemark.com.co/ciudad/bogota/plaza-imperial",
    "fuente": "cinemark"
   },
   {
@@ -10185,7 +8779,7 @@
   },
   {
    "sala_id": "rf-milenio",
-   "pelicula": "Hechizo: bienvenidos a hexe",
+   "pelicula": "Bienvenidos a hexe",
    "hora": "2026-12-18T12:10:00-05:00",
    "titulo_original": "Hexed",
    "formato": "2D",
@@ -10197,7 +8791,7 @@
   },
   {
    "sala_id": "rf-san-rafael",
-   "pelicula": "Hechizo: bienvenidos a hexe",
+   "pelicula": "Bienvenidos a hexe",
    "hora": "2026-12-18T12:10:00-05:00",
    "titulo_original": "Hexed",
    "formato": "",
@@ -10233,7 +8827,7 @@
   },
   {
    "sala_id": "cm-atlantis",
-   "pelicula": "Hechizo: bienvenidos a hexe",
+   "pelicula": "Bienvenidos a hexe",
    "hora": "2026-12-18T12:20:00-05:00",
    "titulo_original": "Hexed",
    "formato": "2D",
@@ -10341,7 +8935,7 @@
   },
   {
    "sala_id": "rf-americas",
-   "pelicula": "Hechizo: bienvenidos a hexe",
+   "pelicula": "Bienvenidos a hexe",
    "hora": "2026-12-18T12:40:00-05:00",
    "titulo_original": "Hexed",
    "formato": "",
@@ -10389,7 +8983,7 @@
   },
   {
    "sala_id": "cm-porvenir",
-   "pelicula": "Hechizo: bienvenidos a hexe",
+   "pelicula": "Bienvenidos a hexe",
    "hora": "2026-12-18T12:50:00-05:00",
    "titulo_original": "Hexed",
    "formato": "2D",
@@ -10482,6 +9076,18 @@
    "duracion_min": 165,
    "url_compra": "https://www.cinemasroyalfilms.com/pelicula/4097/avengers:-doomsday",
    "fuente": "royal_films"
+  },
+  {
+   "sala_id": "cm-plaza-imperial",
+   "pelicula": "Avengers: doomsday",
+   "hora": "2026-12-18T13:05:00-05:00",
+   "titulo_original": "Avengers: doomsday",
+   "formato": "2D",
+   "idioma": "Doblada",
+   "clasificacion": "+12 AÑOS",
+   "duracion_min": 150,
+   "url_compra": "https://www.cinemark.com.co/ciudad/bogota/plaza-imperial",
+   "fuente": "cinemark"
   },
   {
    "sala_id": "cp-mallplaza-nqs",
@@ -10700,6 +9306,18 @@
    "fuente": "cinemark"
   },
   {
+   "sala_id": "cm-plaza-imperial",
+   "pelicula": "Avengers: doomsday",
+   "hora": "2026-12-18T13:35:00-05:00",
+   "titulo_original": "Avengers: doomsday",
+   "formato": "2D",
+   "idioma": "Doblada",
+   "clasificacion": "+12 AÑOS",
+   "duracion_min": 150,
+   "url_compra": "https://www.cinemark.com.co/ciudad/bogota/plaza-imperial",
+   "fuente": "cinemark"
+  },
+  {
    "sala_id": "cm-porvenir",
    "pelicula": "Avengers: doomsday",
    "hora": "2026-12-18T13:35:00-05:00",
@@ -10845,7 +9463,7 @@
   },
   {
    "sala_id": "rf-altavista",
-   "pelicula": "Hechizo: bienvenidos a hexe",
+   "pelicula": "Bienvenidos a hexe",
    "hora": "2026-12-18T14:00:00-05:00",
    "titulo_original": "Hexed",
    "formato": "2D",
@@ -10881,7 +9499,7 @@
   },
   {
    "sala_id": "rf-villa-del-rio",
-   "pelicula": "Hechizo: bienvenidos a hexe",
+   "pelicula": "Bienvenidos a hexe",
    "hora": "2026-12-18T14:00:00-05:00",
    "titulo_original": "Hexed",
    "formato": "",
@@ -10949,6 +9567,18 @@
    "clasificacion": "",
    "duracion_min": 150,
    "url_compra": "https://www.cinemark.com.co/ciudad/bogota/multiplaza",
+   "fuente": "cinemark"
+  },
+  {
+   "sala_id": "cm-plaza-imperial",
+   "pelicula": "Avengers: doomsday",
+   "hora": "2026-12-18T14:05:00-05:00",
+   "titulo_original": "Avengers: doomsday",
+   "formato": "2D",
+   "idioma": "Doblada",
+   "clasificacion": "+12 AÑOS",
+   "duracion_min": 150,
+   "url_compra": "https://www.cinemark.com.co/ciudad/bogota/plaza-imperial",
    "fuente": "cinemark"
   },
   {
@@ -11069,6 +9699,18 @@
    "clasificacion": "+12 AÑOS",
    "duracion_min": 150,
    "url_compra": "https://www.cinemark.com.co/ciudad/bogota/multiplaza",
+   "fuente": "cinemark"
+  },
+  {
+   "sala_id": "cm-plaza-imperial",
+   "pelicula": "Duna parte 3",
+   "hora": "2026-12-18T14:20:00-05:00",
+   "titulo_original": "",
+   "formato": "2D",
+   "idioma": "Doblada",
+   "clasificacion": "+12 AÑOS",
+   "duracion_min": 150,
+   "url_compra": "https://www.cinemark.com.co/ciudad/bogota/plaza-imperial",
    "fuente": "cinemark"
   },
   {
@@ -11240,6 +9882,18 @@
    "fuente": "cinemark"
   },
   {
+   "sala_id": "cm-plaza-imperial",
+   "pelicula": "Avengers: doomsday",
+   "hora": "2026-12-18T14:35:00-05:00",
+   "titulo_original": "Avengers: doomsday",
+   "formato": "3D",
+   "idioma": "Doblada",
+   "clasificacion": "+12 AÑOS",
+   "duracion_min": 150,
+   "url_compra": "https://www.cinemark.com.co/ciudad/bogota/plaza-imperial",
+   "fuente": "cinemark"
+  },
+  {
    "sala_id": "vz-eden",
    "pelicula": "Avengers: doomsday",
    "hora": "2026-12-18T14:35:00-05:00",
@@ -11301,7 +9955,7 @@
   },
   {
    "sala_id": "rf-milenio",
-   "pelicula": "Hechizo: bienvenidos a hexe",
+   "pelicula": "Bienvenidos a hexe",
    "hora": "2026-12-18T14:40:00-05:00",
    "titulo_original": "Hexed",
    "formato": "2D",
@@ -11313,7 +9967,7 @@
   },
   {
    "sala_id": "rf-san-rafael",
-   "pelicula": "Hechizo: bienvenidos a hexe",
+   "pelicula": "Bienvenidos a hexe",
    "hora": "2026-12-18T14:40:00-05:00",
    "titulo_original": "Hexed",
    "formato": "",
@@ -11588,6 +10242,18 @@
    "fuente": "cinemark"
   },
   {
+   "sala_id": "cm-plaza-imperial",
+   "pelicula": "Avengers: doomsday",
+   "hora": "2026-12-18T15:20:00-05:00",
+   "titulo_original": "Avengers: doomsday",
+   "formato": "2D",
+   "idioma": "Doblada",
+   "clasificacion": "+12 AÑOS",
+   "duracion_min": 150,
+   "url_compra": "https://www.cinemark.com.co/ciudad/bogota/plaza-imperial",
+   "fuente": "cinemark"
+  },
+  {
    "sala_id": "cp-mallplaza-nqs",
    "pelicula": "Avengers: doomsday",
    "hora": "2026-12-18T15:20:00-05:00",
@@ -11629,6 +10295,18 @@
    "hora": "2026-12-18T15:30:00-05:00",
    "titulo_original": "Avengers: doomsday",
    "formato": "3D",
+   "idioma": "Doblada",
+   "clasificacion": "A12",
+   "duracion_min": 150,
+   "url_compra": "https://cinepolis.com.co/cartelera/bogota-colombia",
+   "fuente": "cinepolis"
+  },
+  {
+   "sala_id": "cp-plaza-claro",
+   "pelicula": "Avengers: doomsday",
+   "hora": "2026-12-18T15:30:00-05:00",
+   "titulo_original": "Avengers: doomsday",
+   "formato": "IFV",
    "idioma": "Doblada",
    "clasificacion": "A12",
    "duracion_min": 150,
@@ -11960,6 +10638,18 @@
    "fuente": "royal_films"
   },
   {
+   "sala_id": "cm-plaza-imperial",
+   "pelicula": "Avengers: doomsday",
+   "hora": "2026-12-18T16:40:00-05:00",
+   "titulo_original": "Avengers: doomsday",
+   "formato": "2D",
+   "idioma": "Doblada",
+   "clasificacion": "+12 AÑOS",
+   "duracion_min": 150,
+   "url_compra": "https://www.cinemark.com.co/ciudad/bogota/plaza-imperial",
+   "fuente": "cinemark"
+  },
+  {
    "sala_id": "cm-ensueno",
    "pelicula": "Avengers: doomsday",
    "hora": "2026-12-18T16:45:00-05:00",
@@ -12176,6 +10866,18 @@
    "fuente": "cinemark"
   },
   {
+   "sala_id": "cm-plaza-imperial",
+   "pelicula": "Avengers: doomsday",
+   "hora": "2026-12-18T17:10:00-05:00",
+   "titulo_original": "Avengers: doomsday",
+   "formato": "2D",
+   "idioma": "Doblada",
+   "clasificacion": "+12 AÑOS",
+   "duracion_min": 150,
+   "url_compra": "https://www.cinemark.com.co/ciudad/bogota/plaza-imperial",
+   "fuente": "cinemark"
+  },
+  {
    "sala_id": "cm-porvenir",
    "pelicula": "Avengers: doomsday",
    "hora": "2026-12-18T17:10:00-05:00",
@@ -12225,7 +10927,7 @@
   },
   {
    "sala_id": "rf-milenio",
-   "pelicula": "Hechizo: bienvenidos a hexe",
+   "pelicula": "Bienvenidos a hexe",
    "hora": "2026-12-18T17:10:00-05:00",
    "titulo_original": "Hexed",
    "formato": "2D",
@@ -12404,6 +11106,18 @@
    "fuente": "cinemark"
   },
   {
+   "sala_id": "cm-plaza-imperial",
+   "pelicula": "Avengers: doomsday",
+   "hora": "2026-12-18T17:40:00-05:00",
+   "titulo_original": "Avengers: doomsday",
+   "formato": "2D",
+   "idioma": "Doblada",
+   "clasificacion": "+12 AÑOS",
+   "duracion_min": 150,
+   "url_compra": "https://www.cinemark.com.co/ciudad/bogota/plaza-imperial",
+   "fuente": "cinemark"
+  },
+  {
    "sala_id": "rf-milenio",
    "pelicula": "Duna: parte tres",
    "hora": "2026-12-18T17:40:00-05:00",
@@ -12545,6 +11259,18 @@
    "clasificacion": "+12 AÑOS",
    "duracion_min": 150,
    "url_compra": "https://www.cinemark.com.co/ciudad/bogota/multiplaza",
+   "fuente": "cinemark"
+  },
+  {
+   "sala_id": "cm-plaza-imperial",
+   "pelicula": "Duna parte 3",
+   "hora": "2026-12-18T17:55:00-05:00",
+   "titulo_original": "",
+   "formato": "2D",
+   "idioma": "Doblada",
+   "clasificacion": "+12 AÑOS",
+   "duracion_min": 150,
+   "url_compra": "https://www.cinemark.com.co/ciudad/bogota/plaza-imperial",
    "fuente": "cinemark"
   },
   {
@@ -12725,6 +11451,18 @@
    "clasificacion": "",
    "duracion_min": 150,
    "url_compra": "https://www.cinemark.com.co/ciudad/bogota/multiplaza",
+   "fuente": "cinemark"
+  },
+  {
+   "sala_id": "cm-plaza-imperial",
+   "pelicula": "Avengers: doomsday",
+   "hora": "2026-12-18T18:10:00-05:00",
+   "titulo_original": "Avengers: doomsday",
+   "formato": "3D",
+   "idioma": "Doblada",
+   "clasificacion": "+12 AÑOS",
+   "duracion_min": 150,
+   "url_compra": "https://www.cinemark.com.co/ciudad/bogota/plaza-imperial",
    "fuente": "cinemark"
   },
   {
@@ -13016,6 +11754,18 @@
    "fuente": "cinepolis"
   },
   {
+   "sala_id": "cm-atlantis",
+   "pelicula": "Avengers: doomsday",
+   "hora": "2026-12-18T18:55:00-05:00",
+   "titulo_original": "Avengers: doomsday",
+   "formato": "2D",
+   "idioma": "",
+   "clasificacion": "",
+   "duracion_min": 150,
+   "url_compra": "https://www.cinemark.com.co/ciudad/bogota/atlantis",
+   "fuente": "cinemark"
+  },
+  {
    "sala_id": "cm-ensueno",
    "pelicula": "Avengers: doomsday",
    "hora": "2026-12-18T18:55:00-05:00",
@@ -13049,6 +11799,18 @@
    "clasificacion": "",
    "duracion_min": 150,
    "url_compra": "https://www.cinemark.com.co/ciudad/bogota/multiplaza",
+   "fuente": "cinemark"
+  },
+  {
+   "sala_id": "cm-plaza-imperial",
+   "pelicula": "Avengers: doomsday",
+   "hora": "2026-12-18T18:55:00-05:00",
+   "titulo_original": "Avengers: doomsday",
+   "formato": "2D",
+   "idioma": "Doblada",
+   "clasificacion": "+12 AÑOS",
+   "duracion_min": 150,
+   "url_compra": "https://www.cinemark.com.co/ciudad/bogota/plaza-imperial",
    "fuente": "cinemark"
   },
   {
@@ -13256,6 +12018,18 @@
    "fuente": "cinepolis"
   },
   {
+   "sala_id": "cp-plaza-claro",
+   "pelicula": "Avengers: doomsday",
+   "hora": "2026-12-18T19:30:00-05:00",
+   "titulo_original": "Avengers: doomsday",
+   "formato": "IFV",
+   "idioma": "Doblada",
+   "clasificacion": "A12",
+   "duracion_min": 150,
+   "url_compra": "https://cinepolis.com.co/cartelera/bogota-colombia",
+   "fuente": "cinepolis"
+  },
+  {
    "sala_id": "rf-altavista",
    "pelicula": "Avengers: doomsday",
    "hora": "2026-12-18T19:30:00-05:00",
@@ -13445,6 +12219,18 @@
    "clasificacion": "",
    "duracion_min": 150,
    "url_compra": "https://www.cinemark.com.co/ciudad/bogota/floresta",
+   "fuente": "cinemark"
+  },
+  {
+   "sala_id": "cm-plaza-imperial",
+   "pelicula": "Avengers: doomsday",
+   "hora": "2026-12-18T20:15:00-05:00",
+   "titulo_original": "Avengers: doomsday",
+   "formato": "2D",
+   "idioma": "Doblada",
+   "clasificacion": "+12 AÑOS",
+   "duracion_min": 150,
+   "url_compra": "https://www.cinemark.com.co/ciudad/bogota/plaza-imperial",
    "fuente": "cinemark"
   },
   {
@@ -13688,6 +12474,18 @@
    "fuente": "cinemark"
   },
   {
+   "sala_id": "cm-plaza-imperial",
+   "pelicula": "Avengers: doomsday",
+   "hora": "2026-12-18T20:45:00-05:00",
+   "titulo_original": "Avengers: doomsday",
+   "formato": "2D",
+   "idioma": "Doblada",
+   "clasificacion": "+12 AÑOS",
+   "duracion_min": 150,
+   "url_compra": "https://www.cinemark.com.co/ciudad/bogota/plaza-imperial",
+   "fuente": "cinemark"
+  },
+  {
    "sala_id": "cm-porvenir",
    "pelicula": "Avengers: doomsday",
    "hora": "2026-12-18T20:45:00-05:00",
@@ -13904,6 +12702,18 @@
    "fuente": "cinemark"
   },
   {
+   "sala_id": "cm-plaza-imperial",
+   "pelicula": "Avengers: doomsday",
+   "hora": "2026-12-18T21:15:00-05:00",
+   "titulo_original": "Avengers: doomsday",
+   "formato": "2D",
+   "idioma": "Doblada",
+   "clasificacion": "+12 AÑOS",
+   "duracion_min": 150,
+   "url_compra": "https://www.cinemark.com.co/ciudad/bogota/plaza-imperial",
+   "fuente": "cinemark"
+  },
+  {
    "sala_id": "cp-diverplaza",
    "pelicula": "Duna: parte tres",
    "hora": "2026-12-18T21:15:00-05:00",
@@ -13925,6 +12735,18 @@
    "clasificacion": "+12 AÑOS",
    "duracion_min": 150,
    "url_compra": "https://www.cinemark.com.co/ciudad/bogota/parque-colina",
+   "fuente": "cinemark"
+  },
+  {
+   "sala_id": "cm-porvenir",
+   "pelicula": "Avengers: doomsday",
+   "hora": "2026-12-18T21:20:00-05:00",
+   "titulo_original": "Avengers: doomsday",
+   "formato": "2D",
+   "idioma": "Doblada",
+   "clasificacion": "+12 AÑOS",
+   "duracion_min": 150,
+   "url_compra": "https://www.cinemark.com.co/ciudad/bogota/micentro-el-porvenir",
    "fuente": "cinemark"
   },
   {
@@ -13985,6 +12807,18 @@
    "clasificacion": "+12 AÑOS",
    "duracion_min": 150,
    "url_compra": "https://www.cinemark.com.co/ciudad/bogota/multiplaza",
+   "fuente": "cinemark"
+  },
+  {
+   "sala_id": "cm-plaza-imperial",
+   "pelicula": "Duna parte 3",
+   "hora": "2026-12-18T21:30:00-05:00",
+   "titulo_original": "",
+   "formato": "2D",
+   "idioma": "Doblada",
+   "clasificacion": "+12 AÑOS",
+   "duracion_min": 150,
+   "url_compra": "https://www.cinemark.com.co/ciudad/bogota/plaza-imperial",
    "fuente": "cinemark"
   },
   {
@@ -14189,6 +13023,18 @@
    "clasificacion": "",
    "duracion_min": 150,
    "url_compra": "https://www.cinemark.com.co/ciudad/bogota/multiplaza",
+   "fuente": "cinemark"
+  },
+  {
+   "sala_id": "cm-plaza-imperial",
+   "pelicula": "Avengers: doomsday",
+   "hora": "2026-12-18T21:45:00-05:00",
+   "titulo_original": "Avengers: doomsday",
+   "formato": "3D",
+   "idioma": "Doblada",
+   "clasificacion": "+12 AÑOS",
+   "duracion_min": 150,
+   "url_compra": "https://www.cinemark.com.co/ciudad/bogota/plaza-imperial",
    "fuente": "cinemark"
   },
   {
@@ -14408,18 +13254,6 @@
    "fuente": "cinepolis"
   },
   {
-   "sala_id": "cm-colina",
-   "pelicula": "Avengers: doomsday",
-   "hora": "2026-12-18T22:20:00-05:00",
-   "titulo_original": "Avengers: doomsday",
-   "formato": "2D",
-   "idioma": "",
-   "clasificacion": "",
-   "duracion_min": 150,
-   "url_compra": "https://www.cinemark.com.co/ciudad/bogota/parque-colina",
-   "fuente": "cinemark"
-  },
-  {
    "sala_id": "cp-mallplaza-nqs",
    "pelicula": "Avengers: doomsday",
    "hora": "2026-12-18T22:20:00-05:00",
@@ -14489,6 +13323,18 @@
    "clasificacion": "",
    "duracion_min": 150,
    "url_compra": "https://www.cinemark.com.co/ciudad/bogota/multiplaza",
+   "fuente": "cinemark"
+  },
+  {
+   "sala_id": "cm-plaza-imperial",
+   "pelicula": "Avengers: doomsday",
+   "hora": "2026-12-18T22:30:00-05:00",
+   "titulo_original": "Avengers: doomsday",
+   "formato": "2D",
+   "idioma": "Doblada",
+   "clasificacion": "+12 AÑOS",
+   "duracion_min": 150,
+   "url_compra": "https://www.cinemark.com.co/ciudad/bogota/plaza-imperial",
    "fuente": "cinemark"
   },
   {
@@ -14648,6 +13494,18 @@
    "fuente": "cinepolis"
   },
   {
+   "sala_id": "cm-ensueno",
+   "pelicula": "Avengers: doomsday",
+   "hora": "2026-12-18T22:55:00-05:00",
+   "titulo_original": "Avengers: doomsday",
+   "formato": "2D",
+   "idioma": "Doblada",
+   "clasificacion": "",
+   "duracion_min": 150,
+   "url_compra": "https://www.cinemark.com.co/ciudad/bogota/gran-plaza-el-ensueno",
+   "fuente": "cinemark"
+  },
+  {
    "sala_id": "cp-hayuelos",
    "pelicula": "Avengers: doomsday",
    "hora": "2026-12-18T23:00:00-05:00",
@@ -14741,6 +13599,42 @@
    "clasificacion": "",
    "duracion_min": 150,
    "url_compra": "https://www.cinemark.com.co/ciudad/bogota/parque-colina",
+   "fuente": "cinemark"
+  },
+  {
+   "sala_id": "cm-floresta",
+   "pelicula": "Avengers: doomsday",
+   "hora": "2026-12-18T23:35:00-05:00",
+   "titulo_original": "Avengers: doomsday",
+   "formato": "2D",
+   "idioma": "Doblada",
+   "clasificacion": "",
+   "duracion_min": 150,
+   "url_compra": "https://www.cinemark.com.co/ciudad/bogota/floresta",
+   "fuente": "cinemark"
+  },
+  {
+   "sala_id": "cm-plaza-imperial",
+   "pelicula": "Avengers: doomsday",
+   "hora": "2026-12-18T23:35:00-05:00",
+   "titulo_original": "Avengers: doomsday",
+   "formato": "2D",
+   "idioma": "Doblada",
+   "clasificacion": "+12 AÑOS",
+   "duracion_min": 150,
+   "url_compra": "https://www.cinemark.com.co/ciudad/bogota/plaza-imperial",
+   "fuente": "cinemark"
+  },
+  {
+   "sala_id": "cm-multiplaza",
+   "pelicula": "Avengers: doomsday",
+   "hora": "2026-12-18T23:40:00-05:00",
+   "titulo_original": "Avengers: doomsday",
+   "formato": "2D",
+   "idioma": "Doblada",
+   "clasificacion": "",
+   "duracion_min": 150,
+   "url_compra": "https://www.cinemark.com.co/ciudad/bogota/multiplaza",
    "fuente": "cinemark"
   },
   {
