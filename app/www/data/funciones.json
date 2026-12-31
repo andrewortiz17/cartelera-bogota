@@ -1,8 +1,8 @@
 {
- "generado": "2026-12-30T18:20:36-05:00",
+ "generado": "2026-12-30T19:15:45-05:00",
  "estado": {
   "cinemark": {
-   "funciones": 284,
+   "funciones": 292,
    "error": null
   },
   "procinal": {
@@ -10,15 +10,15 @@
    "error": "0 funciones: revisar"
   },
   "royal_films": {
-   "funciones": 156,
+   "funciones": 177,
    "error": null
   },
   "cinepolis": {
-   "funciones": 158,
+   "funciones": 189,
    "error": null
   },
   "viziona": {
-   "funciones": 49,
+   "funciones": 48,
    "error": null
   },
   "cinemateca": {
@@ -40,17 +40,18 @@
  },
  "posters": {
   "Tiempos de ilusión": "https://cinemania.com.co/wp-content/uploads/2026/12/tiempos.jpg",
-  "Duna: Parte tres": "https://d11w3vv8f1cdqg.cloudfront.net/movies-poster/1795470212449-Poster_2.webp",
+  "Duna: parte tres": "https://d1lxfqluvpfp4v.cloudfront.net/movies-poster/1795470212449-Poster_2.webp",
   "La nueva focker": "https://cinemania.com.co/wp-content/uploads/2026/11/FOCKER.jpg",
   "¡behemoth!": "https://cinemania.com.co/wp-content/uploads/2026/11/BEHEMOTH.jpg",
-  "Avengers: doomsday": "https://d1lxfqluvpfp4v.cloudfront.net/movies-poster/1793734585929-3_ALTA_APPLEPIE_4DX_1Sht_DigiPrint_.webp",
-  "Jumanji: En el mundo real": "https://d26kspurjdvkkz.cloudfront.net/movies-poster/1793990160731-Poster_.webp",
-  "Duna parte 3": "https://score.vizionacines.com/scoreimg/imgpel/310.jpg",
+  "Avengers: doomsday": "https://d2qmmm9349r4ss.cloudfront.net/movies-poster/1793734585929-3_ALTA_APPLEPIE_4DX_1Sht_DigiPrint_.webp",
+  "Jumanji: En el mundo real": "https://d1lxfqluvpfp4v.cloudfront.net/movies-poster/1793990160731-Poster_.webp",
   "Jumanji 3": "https://assets.cinemark-core.com/5db771be04daec00076df3f5/vista/movies/6b0046aa0924cd44a7ccc05b/common/jumanji-3-114135-1795185131978",
   "Josephine": "https://cinematecadebogota.gov.co/sites/default/files/styles/poster/public/2026-11/Josephine.JPG?itok=Euahrm9_",
+  "Duna parte 3": "https://score.vizionacines.com/scoreimg/imgpel/310.jpg",
   "Submarinitos: viaje": "https://assets.cinemark-core.com/5db771be04daec00076df3f5/vista/movies/6b086b6a4350d4856fbf2c04/common/submarinitos-viaje-114440-1795716128472",
-  "Hechizo: bienvenidos a hexe": "https://d11w3vv8f1cdqg.cloudfront.net/movies-poster/1792605972076-HECHIZO BIENVENIDOS A HEXE_.webp",
+  "Hechizo: bienvenidos a hexe": "https://d2qmmm9349r4ss.cloudfront.net/movies-poster/1792605972076-HECHIZO BIENVENIDOS A HEXE_.webp",
   "Maestros del crimen": "https://static.cinepolis.com/img/peliculas/54551/1/1/54551.jpg",
+  "Cobarde": "https://d1lxfqluvpfp4v.cloudfront.net/movies-poster/1795543703559-COWARD_KEY-ART_DIGI_TROOP_ES-LAT_GRID_Proximamente-Cineplex_.webp",
   "If i had legs, i'd kick you": "https://cinematecadebogota.gov.co/sites/default/files/styles/poster/public/2026-02/Poster%20SPTP%20100x70%20ESP%20low.jpg?itok=cIgNO5PC",
   "Pícaros: la vida o el dinero": "https://cinematecadebogota.gov.co/sites/default/files/styles/poster/public/2026-11/Picaros.jpg?itok=OxhfDKNW",
   "Tierra de mi padre": "https://cinematecadebogota.gov.co/sites/default/files/styles/poster/public/2026-10/Tierra-de-mi-padre_webp.JPG?itok=8VqnmKwX",
@@ -59,7 +60,6 @@
   "Llueve sobre babel": "https://cinematecadebogota.gov.co/sites/default/files/styles/poster/public/2026-04/Copy%20of%20USODIGITAL_0.jpg?itok=dU5UAnft",
   "Ayuno y cenizas": "https://cinematecadebogota.gov.co/sites/default/files/styles/poster/public/2026-07/afiche%20ayuno%20y%20cenizas%20WEB_.jpg?itok=CT-aIAUq",
   "Minotauro": "https://cinematecadebogota.gov.co/sites/default/files/styles/poster/public/2026-10/Poster_Minotauro_PaginaWeb.JPG?itok=KsKQKxxZ",
-  "Cobarde": "https://cinematecadebogota.gov.co/sites/default/files/styles/poster/public/2026-12/Cobarde-Poster.jpg?itok=FzGAwlyC",
   "Les digo \"almas\"": "https://cinematecadebogota.gov.co/sites/default/files/styles/poster/public/2026-08/LES%20DIGO%20ALMAS-l-POSTER-MKT-1344x1994.jpg?itok=p5ZYqjEQ",
   "Donde comienza el río": "https://cinematecadebogota.gov.co/sites/default/files/styles/poster/public/2026-09/DCR_POSTER.JPG?itok=By1VeUHt",
   "La grazia: la belleza de la duda": "https://cinematecadebogota.gov.co/sites/default/files/styles/poster/public/2026-03/WP_LA-GRAZIA_KEY-ARTWORK_DIGITAL-ONE-SHEET_2700x4000_CINEPLEX_Pronto-768x1138.jpg?itok=6-C4sCT1",
@@ -118,7 +118,7 @@
   },
   {
    "sala_id": "ind-cinemania",
-   "pelicula": "Duna: Parte tres",
+   "pelicula": "Duna: parte tres",
    "hora": "2026-12-30T14:30:00-05:00",
    "titulo_original": "Dune: part three",
    "formato": "",
@@ -154,7 +154,7 @@
   },
   {
    "sala_id": "ind-cinemania",
-   "pelicula": "Duna: Parte tres",
+   "pelicula": "Duna: parte tres",
    "hora": "2026-12-30T16:35:00-05:00",
    "titulo_original": "Dune: part three",
    "formato": "",
@@ -163,18 +163,6 @@
    "duracion_min": null,
    "url_compra": "https://cinemania.com.co/",
    "fuente": "cinemania"
-  },
-  {
-   "sala_id": "cp-mallplaza-nqs",
-   "pelicula": "Avengers: doomsday",
-   "hora": "2026-12-30T16:50:00-05:00",
-   "titulo_original": "Avengers: doomsday",
-   "formato": "2D",
-   "idioma": "Subtitulada",
-   "clasificacion": "A12",
-   "duracion_min": 150,
-   "url_compra": "https://cinepolis.com.co/cartelera/bogota-colombia",
-   "fuente": "cinepolis"
   },
   {
    "sala_id": "ind-cinemania",
@@ -187,66 +175,6 @@
    "duracion_min": null,
    "url_compra": "https://cinemania.com.co/",
    "fuente": "cinemania"
-  },
-  {
-   "sala_id": "cp-diverplaza",
-   "pelicula": "Jumanji: En el mundo real",
-   "hora": "2026-12-30T17:00:00-05:00",
-   "titulo_original": "Jumanji: open world",
-   "formato": "2D",
-   "idioma": "Doblada",
-   "clasificacion": "A12",
-   "duracion_min": 126,
-   "url_compra": "https://cinepolis.com.co/cartelera/bogota-colombia",
-   "fuente": "cinepolis"
-  },
-  {
-   "sala_id": "cp-plaza-claro",
-   "pelicula": "Jumanji: En el mundo real",
-   "hora": "2026-12-30T17:00:00-05:00",
-   "titulo_original": "Jumanji: open world",
-   "formato": "2D",
-   "idioma": "Doblada",
-   "clasificacion": "A12",
-   "duracion_min": 126,
-   "url_compra": "https://cinepolis.com.co/cartelera/bogota-colombia",
-   "fuente": "cinepolis"
-  },
-  {
-   "sala_id": "cp-hayuelos",
-   "pelicula": "Avengers: doomsday",
-   "hora": "2026-12-30T17:15:00-05:00",
-   "titulo_original": "Avengers: doomsday",
-   "formato": "2D",
-   "idioma": "Subtitulada",
-   "clasificacion": "A12",
-   "duracion_min": 150,
-   "url_compra": "https://cinepolis.com.co/cartelera/bogota-colombia",
-   "fuente": "cinepolis"
-  },
-  {
-   "sala_id": "cp-mallplaza-nqs",
-   "pelicula": "Avengers: doomsday",
-   "hora": "2026-12-30T17:15:00-05:00",
-   "titulo_original": "Avengers: doomsday",
-   "formato": "2D",
-   "idioma": "Doblada",
-   "clasificacion": "A12",
-   "duracion_min": 150,
-   "url_compra": "https://cinepolis.com.co/cartelera/bogota-colombia",
-   "fuente": "cinepolis"
-  },
-  {
-   "sala_id": "cp-diverplaza",
-   "pelicula": "Avengers: doomsday",
-   "hora": "2026-12-30T17:20:00-05:00",
-   "titulo_original": "Avengers: doomsday",
-   "formato": "2D",
-   "idioma": "Doblada",
-   "clasificacion": "A12",
-   "duracion_min": 150,
-   "url_compra": "https://cinepolis.com.co/cartelera/bogota-colombia",
-   "fuente": "cinepolis"
   },
   {
    "sala_id": "ind-cinemania",
@@ -261,18 +189,6 @@
    "fuente": "cinemania"
   },
   {
-   "sala_id": "cp-plaza-claro",
-   "pelicula": "Avengers: doomsday",
-   "hora": "2026-12-30T17:30:00-05:00",
-   "titulo_original": "Avengers: doomsday",
-   "formato": "2D",
-   "idioma": "Subtitulada",
-   "clasificacion": "A12",
-   "duracion_min": 150,
-   "url_compra": "https://cinepolis.com.co/cartelera/bogota-colombia",
-   "fuente": "cinepolis"
-  },
-  {
    "sala_id": "ind-cinemania",
    "pelicula": "La nueva focker",
    "hora": "2026-12-30T17:30:00-05:00",
@@ -283,54 +199,6 @@
    "duracion_min": null,
    "url_compra": "https://cinemania.com.co/",
    "fuente": "cinemania"
-  },
-  {
-   "sala_id": "cp-diverplaza",
-   "pelicula": "Avengers: doomsday",
-   "hora": "2026-12-30T17:40:00-05:00",
-   "titulo_original": "Avengers: doomsday",
-   "formato": "2D",
-   "idioma": "Doblada",
-   "clasificacion": "A12",
-   "duracion_min": 150,
-   "url_compra": "https://cinepolis.com.co/cartelera/bogota-colombia",
-   "fuente": "cinepolis"
-  },
-  {
-   "sala_id": "cp-mallplaza-nqs",
-   "pelicula": "Avengers: doomsday",
-   "hora": "2026-12-30T17:40:00-05:00",
-   "titulo_original": "Avengers: doomsday",
-   "formato": "2D",
-   "idioma": "Doblada",
-   "clasificacion": "A12",
-   "duracion_min": 150,
-   "url_compra": "https://cinepolis.com.co/cartelera/bogota-colombia",
-   "fuente": "cinepolis"
-  },
-  {
-   "sala_id": "cm-plaza-imperial",
-   "pelicula": "Duna parte 3",
-   "hora": "2026-12-30T17:45:00-05:00",
-   "titulo_original": "",
-   "formato": "2D",
-   "idioma": "Doblada",
-   "clasificacion": "+12 AÑOS",
-   "duracion_min": 150,
-   "url_compra": "https://www.cinemark.com.co/ciudad/bogota/plaza-imperial",
-   "fuente": "cinemark"
-  },
-  {
-   "sala_id": "cm-multiplaza",
-   "pelicula": "Jumanji 3",
-   "hora": "2026-12-30T17:50:00-05:00",
-   "titulo_original": "",
-   "formato": "2D",
-   "idioma": "Doblada",
-   "clasificacion": "+7 AÑOS",
-   "duracion_min": 125,
-   "url_compra": "https://www.cinemark.com.co/ciudad/bogota/multiplaza",
-   "fuente": "cinemark"
   },
   {
    "sala_id": "cp-diverplaza",
@@ -381,102 +249,6 @@
    "fuente": "cinepolis"
   },
   {
-   "sala_id": "cm-atlantis",
-   "pelicula": "Avengers: doomsday",
-   "hora": "2026-12-30T18:10:00-05:00",
-   "titulo_original": "Avengers: doomsday",
-   "formato": "3D",
-   "idioma": "",
-   "clasificacion": "+12 AÑOS",
-   "duracion_min": 150,
-   "url_compra": "https://www.cinemark.com.co/ciudad/bogota/atlantis",
-   "fuente": "cinemark"
-  },
-  {
-   "sala_id": "cm-colina",
-   "pelicula": "Avengers: doomsday",
-   "hora": "2026-12-30T18:10:00-05:00",
-   "titulo_original": "Avengers: doomsday",
-   "formato": "2D",
-   "idioma": "",
-   "clasificacion": "+12 AÑOS",
-   "duracion_min": 150,
-   "url_compra": "https://www.cinemark.com.co/ciudad/bogota/parque-colina",
-   "fuente": "cinemark"
-  },
-  {
-   "sala_id": "cm-ensueno",
-   "pelicula": "Avengers: doomsday",
-   "hora": "2026-12-30T18:10:00-05:00",
-   "titulo_original": "Avengers: doomsday",
-   "formato": "3D",
-   "idioma": "Doblada",
-   "clasificacion": "+12 AÑOS",
-   "duracion_min": 150,
-   "url_compra": "https://www.cinemark.com.co/ciudad/bogota/gran-plaza-el-ensueno",
-   "fuente": "cinemark"
-  },
-  {
-   "sala_id": "cm-floresta",
-   "pelicula": "Avengers: doomsday",
-   "hora": "2026-12-30T18:10:00-05:00",
-   "titulo_original": "Avengers: doomsday",
-   "formato": "3D",
-   "idioma": "Doblada",
-   "clasificacion": "+12 AÑOS",
-   "duracion_min": 150,
-   "url_compra": "https://www.cinemark.com.co/ciudad/bogota/floresta",
-   "fuente": "cinemark"
-  },
-  {
-   "sala_id": "cm-multiplaza",
-   "pelicula": "Avengers: doomsday",
-   "hora": "2026-12-30T18:10:00-05:00",
-   "titulo_original": "Avengers: doomsday",
-   "formato": "3D",
-   "idioma": "Doblada",
-   "clasificacion": "+12 AÑOS",
-   "duracion_min": 150,
-   "url_compra": "https://www.cinemark.com.co/ciudad/bogota/multiplaza",
-   "fuente": "cinemark"
-  },
-  {
-   "sala_id": "cm-plaza-imperial",
-   "pelicula": "Avengers: doomsday",
-   "hora": "2026-12-30T18:10:00-05:00",
-   "titulo_original": "Avengers: doomsday",
-   "formato": "3D",
-   "idioma": "Doblada",
-   "clasificacion": "+12 AÑOS",
-   "duracion_min": 150,
-   "url_compra": "https://www.cinemark.com.co/ciudad/bogota/plaza-imperial",
-   "fuente": "cinemark"
-  },
-  {
-   "sala_id": "cm-gran-plaza-bosa",
-   "pelicula": "Avengers: doomsday",
-   "hora": "2026-12-30T18:15:00-05:00",
-   "titulo_original": "Avengers: doomsday",
-   "formato": "3D",
-   "idioma": "Doblada",
-   "clasificacion": "+12 AÑOS",
-   "duracion_min": 150,
-   "url_compra": "https://www.cinemark.com.co/ciudad/bogota/gran-plaza-bosa",
-   "fuente": "cinemark"
-  },
-  {
-   "sala_id": "cm-porvenir",
-   "pelicula": "Avengers: doomsday",
-   "hora": "2026-12-30T18:15:00-05:00",
-   "titulo_original": "Avengers: doomsday",
-   "formato": "3D",
-   "idioma": "Doblada",
-   "clasificacion": "+12 AÑOS",
-   "duracion_min": 150,
-   "url_compra": "https://www.cinemark.com.co/ciudad/bogota/micentro-el-porvenir",
-   "fuente": "cinemark"
-  },
-  {
    "sala_id": "cp-hayuelos",
    "pelicula": "Avengers: doomsday",
    "hora": "2026-12-30T18:15:00-05:00",
@@ -487,66 +259,6 @@
    "duracion_min": 150,
    "url_compra": "https://cinepolis.com.co/cartelera/bogota-colombia",
    "fuente": "cinepolis"
-  },
-  {
-   "sala_id": "cm-ensueno",
-   "pelicula": "Duna parte 3",
-   "hora": "2026-12-30T18:20:00-05:00",
-   "titulo_original": "",
-   "formato": "2D",
-   "idioma": "Doblada",
-   "clasificacion": "+12 AÑOS",
-   "duracion_min": 150,
-   "url_compra": "https://www.cinemark.com.co/ciudad/bogota/gran-plaza-el-ensueno",
-   "fuente": "cinemark"
-  },
-  {
-   "sala_id": "rf-altavista",
-   "pelicula": "Avengers: doomsday",
-   "hora": "2026-12-30T18:20:00-05:00",
-   "titulo_original": "Avengers: doomsday",
-   "formato": "3D",
-   "idioma": "Doblada",
-   "clasificacion": "Para mayores de 12 años",
-   "duracion_min": 150,
-   "url_compra": "https://www.cinemasroyalfilms.com/pelicula/4097/avengers:-doomsday",
-   "fuente": "royal_films"
-  },
-  {
-   "sala_id": "cm-multiplaza",
-   "pelicula": "Duna parte 3",
-   "hora": "2026-12-30T18:25:00-05:00",
-   "titulo_original": "",
-   "formato": "2D",
-   "idioma": "Doblada",
-   "clasificacion": "+12 AÑOS",
-   "duracion_min": 150,
-   "url_compra": "https://www.cinemark.com.co/ciudad/bogota/multiplaza",
-   "fuente": "cinemark"
-  },
-  {
-   "sala_id": "cm-plaza-imperial",
-   "pelicula": "Jumanji 3",
-   "hora": "2026-12-30T18:25:00-05:00",
-   "titulo_original": "",
-   "formato": "2D",
-   "idioma": "Doblada",
-   "clasificacion": "+7 AÑOS",
-   "duracion_min": 125,
-   "url_compra": "https://www.cinemark.com.co/ciudad/bogota/plaza-imperial",
-   "fuente": "cinemark"
-  },
-  {
-   "sala_id": "cm-atlantis",
-   "pelicula": "Jumanji 3",
-   "hora": "2026-12-30T18:30:00-05:00",
-   "titulo_original": "",
-   "formato": "2D",
-   "idioma": "",
-   "clasificacion": "+7 AÑOS",
-   "duracion_min": 125,
-   "url_compra": "https://www.cinemark.com.co/ciudad/bogota/atlantis",
-   "fuente": "cinemark"
   },
   {
    "sala_id": "cp-diverplaza",
@@ -597,78 +309,6 @@
    "fuente": "cinepolis"
   },
   {
-   "sala_id": "rf-americas",
-   "pelicula": "Avengers: doomsday",
-   "hora": "2026-12-30T18:30:00-05:00",
-   "titulo_original": "Avengers: doomsday",
-   "formato": "",
-   "idioma": "",
-   "clasificacion": "Para mayores de 12 años",
-   "duracion_min": 150,
-   "url_compra": "https://www.cinemasroyalfilms.com/pelicula/4097/avengers:-doomsday",
-   "fuente": "royal_films"
-  },
-  {
-   "sala_id": "rf-milenio",
-   "pelicula": "Avengers: doomsday",
-   "hora": "2026-12-30T18:30:00-05:00",
-   "titulo_original": "Avengers: doomsday",
-   "formato": "",
-   "idioma": "",
-   "clasificacion": "Para mayores de 12 años",
-   "duracion_min": 150,
-   "url_compra": "https://www.cinemasroyalfilms.com/pelicula/4097/avengers:-doomsday",
-   "fuente": "royal_films"
-  },
-  {
-   "sala_id": "rf-villa-del-rio",
-   "pelicula": "Avengers: doomsday",
-   "hora": "2026-12-30T18:30:00-05:00",
-   "titulo_original": "Avengers: doomsday",
-   "formato": "",
-   "idioma": "",
-   "clasificacion": "Para mayores de 12 años",
-   "duracion_min": 150,
-   "url_compra": "https://www.cinemasroyalfilms.com/pelicula/4097/avengers:-doomsday",
-   "fuente": "royal_films"
-  },
-  {
-   "sala_id": "cm-colina",
-   "pelicula": "Duna parte 3",
-   "hora": "2026-12-30T18:35:00-05:00",
-   "titulo_original": "",
-   "formato": "2D",
-   "idioma": "Doblada",
-   "clasificacion": "+12 AÑOS",
-   "duracion_min": 150,
-   "url_compra": "https://www.cinemark.com.co/ciudad/bogota/parque-colina",
-   "fuente": "cinemark"
-  },
-  {
-   "sala_id": "cm-porvenir",
-   "pelicula": "Duna parte 3",
-   "hora": "2026-12-30T18:35:00-05:00",
-   "titulo_original": "",
-   "formato": "2D",
-   "idioma": "Doblada",
-   "clasificacion": "+12 AÑOS",
-   "duracion_min": 150,
-   "url_compra": "https://www.cinemark.com.co/ciudad/bogota/micentro-el-porvenir",
-   "fuente": "cinemark"
-  },
-  {
-   "sala_id": "vz-eden",
-   "pelicula": "Avengers: doomsday",
-   "hora": "2026-12-30T18:35:00-05:00",
-   "titulo_original": "Avengers: doomsday",
-   "formato": "3D Vip",
-   "idioma": "Doblada",
-   "clasificacion": "",
-   "duracion_min": null,
-   "url_compra": "https://vizionacines.com/",
-   "fuente": "viziona"
-  },
-  {
    "sala_id": "cm-ensueno",
    "pelicula": "Jumanji 3",
    "hora": "2026-12-30T18:40:00-05:00",
@@ -681,42 +321,6 @@
    "fuente": "cinemark"
   },
   {
-   "sala_id": "cm-floresta",
-   "pelicula": "Duna parte 3",
-   "hora": "2026-12-30T18:40:00-05:00",
-   "titulo_original": "",
-   "formato": "2D",
-   "idioma": "Doblada",
-   "clasificacion": "+12 AÑOS",
-   "duracion_min": 150,
-   "url_compra": "https://www.cinemark.com.co/ciudad/bogota/floresta",
-   "fuente": "cinemark"
-  },
-  {
-   "sala_id": "rf-milenio",
-   "pelicula": "Jumanji: En el mundo real",
-   "hora": "2026-12-30T18:40:00-05:00",
-   "titulo_original": "Jumanji: open world",
-   "formato": "2D",
-   "idioma": "Doblada",
-   "clasificacion": "Para mayores de 7 años",
-   "duracion_min": 126,
-   "url_compra": "https://www.cinemasroyalfilms.com/pelicula/4130/jumanji:-en-el-mundo-real",
-   "fuente": "royal_films"
-  },
-  {
-   "sala_id": "rf-san-rafael",
-   "pelicula": "Jumanji: En el mundo real",
-   "hora": "2026-12-30T18:40:00-05:00",
-   "titulo_original": "Jumanji: open world",
-   "formato": "2D",
-   "idioma": "Doblada",
-   "clasificacion": "Para mayores de 7 años",
-   "duracion_min": 126,
-   "url_compra": "https://www.cinemasroyalfilms.com/pelicula/4130/jumanji:-en-el-mundo-real",
-   "fuente": "royal_films"
-  },
-  {
    "sala_id": "cp-diverplaza",
    "pelicula": "Avengers: doomsday",
    "hora": "2026-12-30T18:45:00-05:00",
@@ -727,30 +331,6 @@
    "duracion_min": 150,
    "url_compra": "https://cinepolis.com.co/cartelera/bogota-colombia",
    "fuente": "cinepolis"
-  },
-  {
-   "sala_id": "rf-altavista",
-   "pelicula": "Jumanji: En el mundo real",
-   "hora": "2026-12-30T18:50:00-05:00",
-   "titulo_original": "Jumanji: open world",
-   "formato": "2D",
-   "idioma": "Doblada",
-   "clasificacion": "Para mayores de 7 años",
-   "duracion_min": 126,
-   "url_compra": "https://www.cinemasroyalfilms.com/pelicula/4130/jumanji:-en-el-mundo-real",
-   "fuente": "royal_films"
-  },
-  {
-   "sala_id": "rf-san-rafael",
-   "pelicula": "Avengers: doomsday",
-   "hora": "2026-12-30T18:50:00-05:00",
-   "titulo_original": "Avengers: doomsday",
-   "formato": "",
-   "idioma": "",
-   "clasificacion": "Para mayores de 12 años",
-   "duracion_min": 150,
-   "url_compra": "https://www.cinemasroyalfilms.com/pelicula/4097/avengers:-doomsday",
-   "fuente": "royal_films"
   },
   {
    "sala_id": "cm-atlantis",
@@ -826,7 +406,7 @@
   },
   {
    "sala_id": "cp-mallplaza-nqs",
-   "pelicula": "Duna: Parte tres",
+   "pelicula": "Duna: parte tres",
    "hora": "2026-12-30T18:55:00-05:00",
    "titulo_original": "Dune: part three",
    "formato": "2D",
@@ -873,42 +453,6 @@
    "fuente": "cinepolis"
   },
   {
-   "sala_id": "rf-altavista",
-   "pelicula": "Avengers: doomsday",
-   "hora": "2026-12-30T19:00:00-05:00",
-   "titulo_original": "Avengers: doomsday",
-   "formato": "2D",
-   "idioma": "Doblada",
-   "clasificacion": "Para mayores de 12 años",
-   "duracion_min": 150,
-   "url_compra": "https://www.cinemasroyalfilms.com/pelicula/4097/avengers:-doomsday",
-   "fuente": "royal_films"
-  },
-  {
-   "sala_id": "rf-americas",
-   "pelicula": "Jumanji: En el mundo real",
-   "hora": "2026-12-30T19:00:00-05:00",
-   "titulo_original": "Jumanji: open world",
-   "formato": "2D",
-   "idioma": "Doblada",
-   "clasificacion": "Para mayores de 7 años",
-   "duracion_min": 126,
-   "url_compra": "https://www.cinemasroyalfilms.com/pelicula/4130/jumanji:-en-el-mundo-real",
-   "fuente": "royal_films"
-  },
-  {
-   "sala_id": "rf-villa-del-rio",
-   "pelicula": "Jumanji: En el mundo real",
-   "hora": "2026-12-30T19:00:00-05:00",
-   "titulo_original": "Jumanji: open world",
-   "formato": "2D",
-   "idioma": "Doblada",
-   "clasificacion": "Para mayores de 7 años",
-   "duracion_min": 126,
-   "url_compra": "https://www.cinemasroyalfilms.com/pelicula/4130/jumanji:-en-el-mundo-real",
-   "fuente": "royal_films"
-  },
-  {
    "sala_id": "cm-multiplaza",
    "pelicula": "Avengers: doomsday",
    "hora": "2026-12-30T19:05:00-05:00",
@@ -943,30 +487,6 @@
    "duracion_min": 125,
    "url_compra": "https://www.cinemark.com.co/ciudad/bogota/gran-plaza-el-ensueno",
    "fuente": "cinemark"
-  },
-  {
-   "sala_id": "rf-americas",
-   "pelicula": "Avengers: doomsday",
-   "hora": "2026-12-30T19:10:00-05:00",
-   "titulo_original": "Avengers: doomsday",
-   "formato": "",
-   "idioma": "",
-   "clasificacion": "Para mayores de 12 años",
-   "duracion_min": 150,
-   "url_compra": "https://www.cinemasroyalfilms.com/pelicula/4097/avengers:-doomsday",
-   "fuente": "royal_films"
-  },
-  {
-   "sala_id": "rf-villa-del-rio",
-   "pelicula": "Avengers: doomsday",
-   "hora": "2026-12-30T19:10:00-05:00",
-   "titulo_original": "Avengers: doomsday",
-   "formato": "2D",
-   "idioma": "Doblada",
-   "clasificacion": "Para mayores de 12 años",
-   "duracion_min": 150,
-   "url_compra": "https://www.cinemasroyalfilms.com/pelicula/4097/avengers:-doomsday",
-   "fuente": "royal_films"
   },
   {
    "sala_id": "cm-atlantis",
@@ -1138,7 +658,7 @@
   },
   {
    "sala_id": "cp-plaza-claro",
-   "pelicula": "Duna: Parte tres",
+   "pelicula": "Duna: parte tres",
    "hora": "2026-12-30T19:30:00-05:00",
    "titulo_original": "Dune: part three",
    "formato": "2D",
@@ -1150,7 +670,7 @@
   },
   {
    "sala_id": "ind-cinemania",
-   "pelicula": "Duna: Parte tres",
+   "pelicula": "Duna: parte tres",
    "hora": "2026-12-30T19:30:00-05:00",
    "titulo_original": "Dune: part three",
    "formato": "",
@@ -1165,8 +685,8 @@
    "pelicula": "Avengers: doomsday",
    "hora": "2026-12-30T19:30:00-05:00",
    "titulo_original": "Avengers: doomsday",
-   "formato": "2D",
-   "idioma": "Doblada",
+   "formato": "",
+   "idioma": "",
    "clasificacion": "Para mayores de 12 años",
    "duracion_min": 150,
    "url_compra": "https://www.cinemasroyalfilms.com/pelicula/4097/avengers:-doomsday",
@@ -1234,7 +754,7 @@
   },
   {
    "sala_id": "cp-hayuelos",
-   "pelicula": "Duna: Parte tres",
+   "pelicula": "Duna: parte tres",
    "hora": "2026-12-30T19:45:00-05:00",
    "titulo_original": "Dune: part three",
    "formato": "2D",
@@ -1249,7 +769,7 @@
    "pelicula": "Avengers: doomsday",
    "hora": "2026-12-30T19:45:00-05:00",
    "titulo_original": "Avengers: doomsday",
-   "formato": "2D",
+   "formato": "3D",
    "idioma": "Doblada",
    "clasificacion": "A12",
    "duracion_min": 150,
@@ -1285,8 +805,8 @@
    "pelicula": "Avengers: doomsday",
    "hora": "2026-12-30T19:50:00-05:00",
    "titulo_original": "Avengers: doomsday",
-   "formato": "2D",
-   "idioma": "Doblada",
+   "formato": "",
+   "idioma": "",
    "clasificacion": "Para mayores de 12 años",
    "duracion_min": 150,
    "url_compra": "https://www.cinemasroyalfilms.com/pelicula/4097/avengers:-doomsday",
@@ -1333,7 +853,7 @@
    "pelicula": "Avengers: doomsday",
    "hora": "2026-12-30T20:00:00-05:00",
    "titulo_original": "Avengers: doomsday",
-   "formato": "IFV",
+   "formato": "3D",
    "idioma": "Doblada",
    "clasificacion": "A12",
    "duracion_min": 150,
@@ -1369,7 +889,7 @@
    "pelicula": "Avengers: doomsday",
    "hora": "2026-12-30T20:10:00-05:00",
    "titulo_original": "Avengers: doomsday",
-   "formato": "2D",
+   "formato": "3D",
    "idioma": "Doblada",
    "clasificacion": "A12",
    "duracion_min": 150,
@@ -1405,8 +925,8 @@
    "pelicula": "Jumanji: En el mundo real",
    "hora": "2026-12-30T20:10:00-05:00",
    "titulo_original": "Jumanji: open world",
-   "formato": "2D",
-   "idioma": "Doblada",
+   "formato": "",
+   "idioma": "",
    "clasificacion": "Para mayores de 7 años",
    "duracion_min": 126,
    "url_compra": "https://www.cinemasroyalfilms.com/pelicula/4130/jumanji:-en-el-mundo-real",
@@ -1498,7 +1018,7 @@
   },
   {
    "sala_id": "rf-americas",
-   "pelicula": "Duna: Parte tres",
+   "pelicula": "Duna: parte tres",
    "hora": "2026-12-30T20:30:00-05:00",
    "titulo_original": "Dune: part three",
    "formato": "",
@@ -1549,7 +1069,7 @@
    "pelicula": "Avengers: doomsday",
    "hora": "2026-12-30T20:35:00-05:00",
    "titulo_original": "Avengers: doomsday",
-   "formato": "2D",
+   "formato": "3D",
    "idioma": "Doblada",
    "clasificacion": "A12",
    "duracion_min": 150,
@@ -1933,7 +1453,7 @@
    "pelicula": "Avengers: doomsday",
    "hora": "2026-12-30T21:20:00-05:00",
    "titulo_original": "Avengers: doomsday",
-   "formato": "2D",
+   "formato": "3D",
    "idioma": "Doblada",
    "clasificacion": "A12",
    "duracion_min": 150,
@@ -2101,8 +1621,8 @@
    "pelicula": "Avengers: doomsday",
    "hora": "2026-12-30T21:40:00-05:00",
    "titulo_original": "Avengers: doomsday",
-   "formato": "",
-   "idioma": "",
+   "formato": "2D",
+   "idioma": "Doblada",
    "clasificacion": "Para mayores de 12 años",
    "duracion_min": 150,
    "url_compra": "https://www.cinemasroyalfilms.com/pelicula/4097/avengers:-doomsday",
@@ -2113,8 +1633,8 @@
    "pelicula": "Avengers: doomsday",
    "hora": "2026-12-30T21:40:00-05:00",
    "titulo_original": "Avengers: doomsday",
-   "formato": "",
-   "idioma": "",
+   "formato": "2D",
+   "idioma": "Doblada",
    "clasificacion": "Para mayores de 12 años",
    "duracion_min": 150,
    "url_compra": "https://www.cinemasroyalfilms.com/pelicula/4097/avengers:-doomsday",
@@ -2125,8 +1645,8 @@
    "pelicula": "Avengers: doomsday",
    "hora": "2026-12-30T21:40:00-05:00",
    "titulo_original": "Avengers: doomsday",
-   "formato": "",
-   "idioma": "",
+   "formato": "2D",
+   "idioma": "Doblada",
    "clasificacion": "Para mayores de 12 años",
    "duracion_min": 150,
    "url_compra": "https://www.cinemasroyalfilms.com/pelicula/4097/avengers:-doomsday",
@@ -2545,8 +2065,8 @@
    "pelicula": "Avengers: doomsday",
    "hora": "2026-12-30T22:20:00-05:00",
    "titulo_original": "Avengers: doomsday",
-   "formato": "",
-   "idioma": "",
+   "formato": "2D",
+   "idioma": "Doblada",
    "clasificacion": "Para mayores de 12 años",
    "duracion_min": 150,
    "url_compra": "https://www.cinemasroyalfilms.com/pelicula/4097/avengers:-doomsday",
@@ -2638,7 +2158,7 @@
   },
   {
    "sala_id": "cp-diverplaza",
-   "pelicula": "Duna: Parte tres",
+   "pelicula": "Duna: parte tres",
    "hora": "2026-12-30T22:30:00-05:00",
    "titulo_original": "Dune: part three",
    "formato": "2D",
@@ -2773,7 +2293,7 @@
    "pelicula": "Avengers: doomsday",
    "hora": "2026-12-30T22:45:00-05:00",
    "titulo_original": "Avengers: doomsday",
-   "formato": "2D",
+   "formato": "3D",
    "idioma": "Doblada",
    "clasificacion": "A12",
    "duracion_min": 150,
@@ -2821,17 +2341,89 @@
    "pelicula": "Avengers: doomsday",
    "hora": "2026-12-30T23:00:00-05:00",
    "titulo_original": "Avengers: doomsday",
-   "formato": "2D",
-   "idioma": "Doblada",
+   "formato": "",
+   "idioma": "",
    "clasificacion": "Para mayores de 12 años",
    "duracion_min": 150,
    "url_compra": "https://www.cinemasroyalfilms.com/pelicula/4097/avengers:-doomsday",
    "fuente": "royal_films"
   },
   {
+   "sala_id": "cp-hayuelos",
+   "pelicula": "Avengers: doomsday",
+   "hora": "2026-12-31T11:00:00-05:00",
+   "titulo_original": "Avengers: doomsday",
+   "formato": "2D",
+   "idioma": "Doblada",
+   "clasificacion": "A12",
+   "duracion_min": 150,
+   "url_compra": "https://cinepolis.com.co/cartelera/bogota-colombia",
+   "fuente": "cinepolis"
+  },
+  {
+   "sala_id": "cp-hayuelos",
+   "pelicula": "Jumanji: En el mundo real",
+   "hora": "2026-12-31T11:15:00-05:00",
+   "titulo_original": "Jumanji: open world",
+   "formato": "2D",
+   "idioma": "Doblada",
+   "clasificacion": "A12",
+   "duracion_min": 126,
+   "url_compra": "https://cinepolis.com.co/cartelera/bogota-colombia",
+   "fuente": "cinepolis"
+  },
+  {
+   "sala_id": "cp-hayuelos",
+   "pelicula": "Avengers: doomsday",
+   "hora": "2026-12-31T11:30:00-05:00",
+   "titulo_original": "Avengers: doomsday",
+   "formato": "3D",
+   "idioma": "Doblada",
+   "clasificacion": "A12",
+   "duracion_min": 150,
+   "url_compra": "https://cinepolis.com.co/cartelera/bogota-colombia",
+   "fuente": "cinepolis"
+  },
+  {
+   "sala_id": "cp-hayuelos",
+   "pelicula": "Submarinitos: viaje",
+   "hora": "2026-12-31T11:45:00-05:00",
+   "titulo_original": "",
+   "formato": "2D",
+   "idioma": "Doblada",
+   "clasificacion": "A7",
+   "duracion_min": 86,
+   "url_compra": "https://cinepolis.com.co/cartelera/bogota-colombia",
+   "fuente": "cinepolis"
+  },
+  {
+   "sala_id": "cp-hayuelos",
+   "pelicula": "Avengers: doomsday",
+   "hora": "2026-12-31T12:00:00-05:00",
+   "titulo_original": "Avengers: doomsday",
+   "formato": "2D",
+   "idioma": "Doblada",
+   "clasificacion": "A12",
+   "duracion_min": 150,
+   "url_compra": "https://cinepolis.com.co/cartelera/bogota-colombia",
+   "fuente": "cinepolis"
+  },
+  {
    "sala_id": "cp-mallplaza-nqs",
    "pelicula": "Avengers: doomsday",
    "hora": "2026-12-31T12:00:00-05:00",
+   "titulo_original": "Avengers: doomsday",
+   "formato": "2D",
+   "idioma": "Doblada",
+   "clasificacion": "A12",
+   "duracion_min": 150,
+   "url_compra": "https://cinepolis.com.co/cartelera/bogota-colombia",
+   "fuente": "cinepolis"
+  },
+  {
+   "sala_id": "cp-hayuelos",
+   "pelicula": "Avengers: doomsday",
+   "hora": "2026-12-31T12:15:00-05:00",
    "titulo_original": "Avengers: doomsday",
    "formato": "2D",
    "idioma": "Doblada",
@@ -2849,6 +2441,18 @@
    "idioma": "Doblada",
    "clasificacion": "A12",
    "duracion_min": 126,
+   "url_compra": "https://cinepolis.com.co/cartelera/bogota-colombia",
+   "fuente": "cinepolis"
+  },
+  {
+   "sala_id": "cp-hayuelos",
+   "pelicula": "Avengers: doomsday",
+   "hora": "2026-12-31T12:30:00-05:00",
+   "titulo_original": "Avengers: doomsday",
+   "formato": "2D",
+   "idioma": "Doblada",
+   "clasificacion": "A12",
+   "duracion_min": 150,
    "url_compra": "https://cinepolis.com.co/cartelera/bogota-colombia",
    "fuente": "cinepolis"
   },
@@ -2873,6 +2477,18 @@
    "idioma": "Doblada",
    "clasificacion": "A12",
    "duracion_min": 150,
+   "url_compra": "https://cinepolis.com.co/cartelera/bogota-colombia",
+   "fuente": "cinepolis"
+  },
+  {
+   "sala_id": "cp-hayuelos",
+   "pelicula": "Jumanji: En el mundo real",
+   "hora": "2026-12-31T12:45:00-05:00",
+   "titulo_original": "Jumanji: open world",
+   "formato": "2D",
+   "idioma": "Doblada",
+   "clasificacion": "A12",
+   "duracion_min": 126,
    "url_compra": "https://cinepolis.com.co/cartelera/bogota-colombia",
    "fuente": "cinepolis"
   },
@@ -2925,6 +2541,18 @@
    "fuente": "cinepolis"
   },
   {
+   "sala_id": "cp-hayuelos",
+   "pelicula": "Jumanji: En el mundo real",
+   "hora": "2026-12-31T13:30:00-05:00",
+   "titulo_original": "Jumanji: open world",
+   "formato": "2D",
+   "idioma": "Doblada",
+   "clasificacion": "A12",
+   "duracion_min": 126,
+   "url_compra": "https://cinepolis.com.co/cartelera/bogota-colombia",
+   "fuente": "cinepolis"
+  },
+  {
    "sala_id": "cp-mallplaza-nqs",
    "pelicula": "Jumanji: En el mundo real",
    "hora": "2026-12-31T13:30:00-05:00",
@@ -2945,6 +2573,18 @@
    "idioma": "Doblada",
    "clasificacion": "A12",
    "duracion_min": 126,
+   "url_compra": "https://cinepolis.com.co/cartelera/bogota-colombia",
+   "fuente": "cinepolis"
+  },
+  {
+   "sala_id": "cp-hayuelos",
+   "pelicula": "Submarinitos: viaje",
+   "hora": "2026-12-31T13:45:00-05:00",
+   "titulo_original": "",
+   "formato": "2D",
+   "idioma": "Doblada",
+   "clasificacion": "A7",
+   "duracion_min": 86,
    "url_compra": "https://cinepolis.com.co/cartelera/bogota-colombia",
    "fuente": "cinepolis"
   },
@@ -2973,6 +2613,18 @@
    "fuente": "cinepolis"
   },
   {
+   "sala_id": "cp-hayuelos",
+   "pelicula": "Jumanji: En el mundo real",
+   "hora": "2026-12-31T14:00:00-05:00",
+   "titulo_original": "Jumanji: open world",
+   "formato": "2D",
+   "idioma": "Doblada",
+   "clasificacion": "A12",
+   "duracion_min": 126,
+   "url_compra": "https://cinepolis.com.co/cartelera/bogota-colombia",
+   "fuente": "cinepolis"
+  },
+  {
    "sala_id": "cp-mallplaza-nqs",
    "pelicula": "Jumanji: En el mundo real",
    "hora": "2026-12-31T14:00:00-05:00",
@@ -2988,6 +2640,18 @@
    "sala_id": "cp-diverplaza",
    "pelicula": "Avengers: doomsday",
    "hora": "2026-12-31T14:20:00-05:00",
+   "titulo_original": "Avengers: doomsday",
+   "formato": "2D",
+   "idioma": "Doblada",
+   "clasificacion": "A12",
+   "duracion_min": 150,
+   "url_compra": "https://cinepolis.com.co/cartelera/bogota-colombia",
+   "fuente": "cinepolis"
+  },
+  {
+   "sala_id": "cp-hayuelos",
+   "pelicula": "Avengers: doomsday",
+   "hora": "2026-12-31T14:30:00-05:00",
    "titulo_original": "Avengers: doomsday",
    "formato": "2D",
    "idioma": "Doblada",
@@ -3026,6 +2690,18 @@
    "hora": "2026-12-31T15:00:00-05:00",
    "titulo_original": "Avengers: doomsday",
    "formato": "2D",
+   "idioma": "Doblada",
+   "clasificacion": "A12",
+   "duracion_min": 150,
+   "url_compra": "https://cinepolis.com.co/cartelera/bogota-colombia",
+   "fuente": "cinepolis"
+  },
+  {
+   "sala_id": "cp-hayuelos",
+   "pelicula": "Avengers: doomsday",
+   "hora": "2026-12-31T15:00:00-05:00",
+   "titulo_original": "Avengers: doomsday",
+   "formato": "3D",
    "idioma": "Doblada",
    "clasificacion": "A12",
    "duracion_min": 150,
@@ -3105,8 +2781,20 @@
    "fuente": "cinepolis"
   },
   {
+   "sala_id": "cp-hayuelos",
+   "pelicula": "Avengers: doomsday",
+   "hora": "2026-12-31T15:30:00-05:00",
+   "titulo_original": "Avengers: doomsday",
+   "formato": "2D",
+   "idioma": "Doblada",
+   "clasificacion": "A12",
+   "duracion_min": 150,
+   "url_compra": "https://cinepolis.com.co/cartelera/bogota-colombia",
+   "fuente": "cinepolis"
+  },
+  {
    "sala_id": "cp-mallplaza-nqs",
-   "pelicula": "Duna: Parte tres",
+   "pelicula": "Duna: parte tres",
    "hora": "2026-12-31T15:40:00-05:00",
    "titulo_original": "Dune: part three",
    "formato": "2D",
@@ -3129,11 +2817,35 @@
    "fuente": "cinepolis"
   },
   {
+   "sala_id": "cp-hayuelos",
+   "pelicula": "Avengers: doomsday",
+   "hora": "2026-12-31T15:45:00-05:00",
+   "titulo_original": "Avengers: doomsday",
+   "formato": "2D",
+   "idioma": "Doblada",
+   "clasificacion": "A12",
+   "duracion_min": 150,
+   "url_compra": "https://cinepolis.com.co/cartelera/bogota-colombia",
+   "fuente": "cinepolis"
+  },
+  {
    "sala_id": "cp-diverplaza",
    "pelicula": "Avengers: doomsday",
    "hora": "2026-12-31T16:00:00-05:00",
    "titulo_original": "Avengers: doomsday",
    "formato": "3D",
+   "idioma": "Doblada",
+   "clasificacion": "A12",
+   "duracion_min": 150,
+   "url_compra": "https://cinepolis.com.co/cartelera/bogota-colombia",
+   "fuente": "cinepolis"
+  },
+  {
+   "sala_id": "cp-hayuelos",
+   "pelicula": "Avengers: doomsday",
+   "hora": "2026-12-31T16:00:00-05:00",
+   "titulo_original": "Avengers: doomsday",
+   "formato": "2D",
    "idioma": "Doblada",
    "clasificacion": "A12",
    "duracion_min": 150,
@@ -3165,6 +2877,18 @@
    "fuente": "cinepolis"
   },
   {
+   "sala_id": "cp-hayuelos",
+   "pelicula": "Duna: parte tres",
+   "hora": "2026-12-31T16:15:00-05:00",
+   "titulo_original": "Dune: part three",
+   "formato": "2D",
+   "idioma": "Doblada",
+   "clasificacion": "A12",
+   "duracion_min": 150,
+   "url_compra": "https://cinepolis.com.co/cartelera/bogota-colombia",
+   "fuente": "cinepolis"
+  },
+  {
    "sala_id": "cp-diverplaza",
    "pelicula": "Jumanji: En el mundo real",
    "hora": "2026-12-31T16:20:00-05:00",
@@ -3185,6 +2909,18 @@
    "idioma": "Doblada",
    "clasificacion": "A12",
    "duracion_min": 150,
+   "url_compra": "https://cinepolis.com.co/cartelera/bogota-colombia",
+   "fuente": "cinepolis"
+  },
+  {
+   "sala_id": "cp-hayuelos",
+   "pelicula": "Jumanji: En el mundo real",
+   "hora": "2026-12-31T16:30:00-05:00",
+   "titulo_original": "Jumanji: open world",
+   "formato": "2D",
+   "idioma": "Doblada",
+   "clasificacion": "A12",
+   "duracion_min": 126,
    "url_compra": "https://cinepolis.com.co/cartelera/bogota-colombia",
    "fuente": "cinepolis"
   },
@@ -3213,7 +2949,31 @@
    "fuente": "cinepolis"
   },
   {
+   "sala_id": "cp-hayuelos",
+   "pelicula": "Jumanji: En el mundo real",
+   "hora": "2026-12-31T16:45:00-05:00",
+   "titulo_original": "Jumanji: open world",
+   "formato": "2D",
+   "idioma": "Doblada",
+   "clasificacion": "A12",
+   "duracion_min": 126,
+   "url_compra": "https://cinepolis.com.co/cartelera/bogota-colombia",
+   "fuente": "cinepolis"
+  },
+  {
    "sala_id": "cp-diverplaza",
+   "pelicula": "Jumanji: En el mundo real",
+   "hora": "2026-12-31T17:00:00-05:00",
+   "titulo_original": "Jumanji: open world",
+   "formato": "2D",
+   "idioma": "Doblada",
+   "clasificacion": "A12",
+   "duracion_min": 126,
+   "url_compra": "https://cinepolis.com.co/cartelera/bogota-colombia",
+   "fuente": "cinepolis"
+  },
+  {
+   "sala_id": "cp-hayuelos",
    "pelicula": "Jumanji: En el mundo real",
    "hora": "2026-12-31T17:00:00-05:00",
    "titulo_original": "Jumanji: open world",
@@ -3321,6 +3081,18 @@
    "fuente": "cinemark"
   },
   {
+   "sala_id": "cm-plaza-imperial",
+   "pelicula": "Jumanji 3",
+   "hora": "2027-01-01T10:00:00-05:00",
+   "titulo_original": "",
+   "formato": "2D",
+   "idioma": "Doblada",
+   "clasificacion": "+7 AÑOS",
+   "duracion_min": 125,
+   "url_compra": "https://www.cinemark.com.co/ciudad/bogota/plaza-imperial",
+   "fuente": "cinemark"
+  },
+  {
    "sala_id": "cm-porvenir",
    "pelicula": "Avengers: doomsday",
    "hora": "2027-01-01T10:00:00-05:00",
@@ -3390,6 +3162,18 @@
    "clasificacion": "+7 AÑOS",
    "duracion_min": 125,
    "url_compra": "https://www.cinemark.com.co/ciudad/bogota/floresta",
+   "fuente": "cinemark"
+  },
+  {
+   "sala_id": "cm-plaza-imperial",
+   "pelicula": "Avengers: doomsday",
+   "hora": "2027-01-01T10:15:00-05:00",
+   "titulo_original": "Avengers: doomsday",
+   "formato": "3D",
+   "idioma": "Doblada",
+   "clasificacion": "+12 AÑOS",
+   "duracion_min": 150,
+   "url_compra": "https://www.cinemark.com.co/ciudad/bogota/plaza-imperial",
    "fuente": "cinemark"
   },
   {
@@ -3549,6 +3333,18 @@
    "fuente": "viziona"
   },
   {
+   "sala_id": "cm-plaza-imperial",
+   "pelicula": "Avengers: doomsday",
+   "hora": "2027-01-01T10:45:00-05:00",
+   "titulo_original": "Avengers: doomsday",
+   "formato": "2D",
+   "idioma": "Doblada",
+   "clasificacion": "+12 AÑOS",
+   "duracion_min": 150,
+   "url_compra": "https://www.cinemark.com.co/ciudad/bogota/plaza-imperial",
+   "fuente": "cinemark"
+  },
+  {
    "sala_id": "cm-gran-plaza-bosa",
    "pelicula": "Jumanji 3",
    "hora": "2027-01-01T10:50:00-05:00",
@@ -3705,6 +3501,18 @@
    "fuente": "royal_films"
   },
   {
+   "sala_id": "rf-villa-del-rio",
+   "pelicula": "Avengers: doomsday",
+   "hora": "2027-01-01T11:10:00-05:00",
+   "titulo_original": "Avengers: doomsday",
+   "formato": "2D",
+   "idioma": "Doblada",
+   "clasificacion": "Para mayores de 12 años",
+   "duracion_min": 150,
+   "url_compra": "https://www.cinemasroyalfilms.com/pelicula/4097/avengers:-doomsday",
+   "fuente": "royal_films"
+  },
+  {
    "sala_id": "vz-eden",
    "pelicula": "Avengers: doomsday",
    "hora": "2027-01-01T11:10:00-05:00",
@@ -3726,6 +3534,18 @@
    "clasificacion": "+7 AÑOS",
    "duracion_min": 125,
    "url_compra": "https://www.cinemark.com.co/ciudad/bogota/floresta",
+   "fuente": "cinemark"
+  },
+  {
+   "sala_id": "cm-plaza-imperial",
+   "pelicula": "Avengers: doomsday",
+   "hora": "2027-01-01T11:15:00-05:00",
+   "titulo_original": "Avengers: doomsday",
+   "formato": "3D",
+   "idioma": "Doblada",
+   "clasificacion": "+12 AÑOS",
+   "duracion_min": 150,
+   "url_compra": "https://www.cinemark.com.co/ciudad/bogota/plaza-imperial",
    "fuente": "cinemark"
   },
   {
@@ -3786,6 +3606,18 @@
    "clasificacion": "+12 AÑOS",
    "duracion_min": 150,
    "url_compra": "https://www.cinemark.com.co/ciudad/bogota/floresta",
+   "fuente": "cinemark"
+  },
+  {
+   "sala_id": "cm-plaza-imperial",
+   "pelicula": "Jumanji 3",
+   "hora": "2027-01-01T11:30:00-05:00",
+   "titulo_original": "",
+   "formato": "2D",
+   "idioma": "Doblada",
+   "clasificacion": "+7 AÑOS",
+   "duracion_min": 125,
+   "url_compra": "https://www.cinemark.com.co/ciudad/bogota/plaza-imperial",
    "fuente": "cinemark"
   },
   {
@@ -3885,6 +3717,30 @@
    "fuente": "royal_films"
   },
   {
+   "sala_id": "rf-villa-del-rio",
+   "pelicula": "Jumanji: En el mundo real",
+   "hora": "2027-01-01T11:40:00-05:00",
+   "titulo_original": "Jumanji: open world",
+   "formato": "2D",
+   "idioma": "Doblada",
+   "clasificacion": "Para mayores de 7 años",
+   "duracion_min": 126,
+   "url_compra": "https://www.cinemasroyalfilms.com/pelicula/4130/jumanji:-en-el-mundo-real",
+   "fuente": "royal_films"
+  },
+  {
+   "sala_id": "cm-plaza-imperial",
+   "pelicula": "Avengers: doomsday",
+   "hora": "2027-01-01T11:45:00-05:00",
+   "titulo_original": "Avengers: doomsday",
+   "formato": "2D",
+   "idioma": "Doblada",
+   "clasificacion": "+12 AÑOS",
+   "duracion_min": 150,
+   "url_compra": "https://www.cinemark.com.co/ciudad/bogota/plaza-imperial",
+   "fuente": "cinemark"
+  },
+  {
    "sala_id": "vz-eden",
    "pelicula": "Jumanji: En el mundo real",
    "hora": "2027-01-01T11:45:00-05:00",
@@ -3903,6 +3759,18 @@
    "titulo_original": "Avengers: doomsday",
    "formato": "",
    "idioma": "",
+   "clasificacion": "Para mayores de 12 años",
+   "duracion_min": 150,
+   "url_compra": "https://www.cinemasroyalfilms.com/pelicula/4097/avengers:-doomsday",
+   "fuente": "royal_films"
+  },
+  {
+   "sala_id": "rf-villa-del-rio",
+   "pelicula": "Avengers: doomsday",
+   "hora": "2027-01-01T11:50:00-05:00",
+   "titulo_original": "Avengers: doomsday",
+   "formato": "2D",
+   "idioma": "Doblada",
    "clasificacion": "Para mayores de 12 años",
    "duracion_min": 150,
    "url_compra": "https://www.cinemasroyalfilms.com/pelicula/4097/avengers:-doomsday",
@@ -3973,11 +3841,23 @@
    "pelicula": "Avengers: doomsday",
    "hora": "2027-01-01T12:00:00-05:00",
    "titulo_original": "Avengers: doomsday",
-   "formato": "",
-   "idioma": "",
+   "formato": "2D",
+   "idioma": "Doblada",
    "clasificacion": "Para mayores de 12 años",
    "duracion_min": 150,
    "url_compra": "https://www.cinemasroyalfilms.com/pelicula/4097/avengers:-doomsday",
+   "fuente": "royal_films"
+  },
+  {
+   "sala_id": "rf-villa-del-rio",
+   "pelicula": "Duna: parte tres",
+   "hora": "2027-01-01T12:00:00-05:00",
+   "titulo_original": "Dune: part three",
+   "formato": "2D",
+   "idioma": "Doblada",
+   "clasificacion": "Para mayores de 12 años",
+   "duracion_min": 150,
+   "url_compra": "https://www.cinemasroyalfilms.com/pelicula/3965/duna:-parte-tres",
    "fuente": "royal_films"
   },
   {
@@ -3997,8 +3877,8 @@
    "pelicula": "Avengers: doomsday",
    "hora": "2027-01-01T12:10:00-05:00",
    "titulo_original": "Avengers: doomsday",
-   "formato": "",
-   "idioma": "",
+   "formato": "2D",
+   "idioma": "Doblada",
    "clasificacion": "Para mayores de 12 años",
    "duracion_min": 150,
    "url_compra": "https://www.cinemasroyalfilms.com/pelicula/4097/avengers:-doomsday",
@@ -4089,6 +3969,30 @@
    "fuente": "royal_films"
   },
   {
+   "sala_id": "rf-villa-del-rio",
+   "pelicula": "Jumanji: En el mundo real",
+   "hora": "2027-01-01T12:20:00-05:00",
+   "titulo_original": "Jumanji: open world",
+   "formato": "2D",
+   "idioma": "Doblada",
+   "clasificacion": "Para mayores de 7 años",
+   "duracion_min": 126,
+   "url_compra": "https://www.cinemasroyalfilms.com/pelicula/4130/jumanji:-en-el-mundo-real",
+   "fuente": "royal_films"
+  },
+  {
+   "sala_id": "rf-villa-del-rio",
+   "pelicula": "Avengers: doomsday",
+   "hora": "2027-01-01T12:20:00-05:00",
+   "titulo_original": "Avengers: doomsday",
+   "formato": "2D",
+   "idioma": "Doblada",
+   "clasificacion": "Para mayores de 12 años",
+   "duracion_min": 150,
+   "url_compra": "https://www.cinemasroyalfilms.com/pelicula/4097/avengers:-doomsday",
+   "fuente": "royal_films"
+  },
+  {
    "sala_id": "cm-multiplaza",
    "pelicula": "Avengers: doomsday",
    "hora": "2027-01-01T12:25:00-05:00",
@@ -4125,12 +4029,24 @@
    "fuente": "cinepolis"
   },
   {
+   "sala_id": "cp-plaza-claro",
+   "pelicula": "Avengers: doomsday",
+   "hora": "2027-01-01T12:30:00-05:00",
+   "titulo_original": "Avengers: doomsday",
+   "formato": "2D",
+   "idioma": "Doblada",
+   "clasificacion": "A12",
+   "duracion_min": 150,
+   "url_compra": "https://cinepolis.com.co/cartelera/bogota-colombia",
+   "fuente": "cinepolis"
+  },
+  {
    "sala_id": "rf-americas",
    "pelicula": "Avengers: doomsday",
    "hora": "2027-01-01T12:30:00-05:00",
    "titulo_original": "Avengers: doomsday",
-   "formato": "",
-   "idioma": "",
+   "formato": "2D",
+   "idioma": "Doblada",
    "clasificacion": "Para mayores de 12 años",
    "duracion_min": 150,
    "url_compra": "https://www.cinemasroyalfilms.com/pelicula/4097/avengers:-doomsday",
@@ -4206,6 +4122,18 @@
    "clasificacion": "Para mayores de 7 años",
    "duracion_min": 126,
    "url_compra": "https://www.cinemasroyalfilms.com/pelicula/4130/jumanji:-en-el-mundo-real",
+   "fuente": "royal_films"
+  },
+  {
+   "sala_id": "rf-villa-del-rio",
+   "pelicula": "Avengers: doomsday",
+   "hora": "2027-01-01T12:40:00-05:00",
+   "titulo_original": "Avengers: doomsday",
+   "formato": "",
+   "idioma": "",
+   "clasificacion": "Para mayores de 12 años",
+   "duracion_min": 150,
+   "url_compra": "https://www.cinemasroyalfilms.com/pelicula/4097/avengers:-doomsday",
    "fuente": "royal_films"
   },
   {
@@ -4293,6 +4221,18 @@
    "fuente": "royal_films"
   },
   {
+   "sala_id": "rf-villa-del-rio",
+   "pelicula": "Avengers: doomsday",
+   "hora": "2027-01-01T13:00:00-05:00",
+   "titulo_original": "Avengers: doomsday",
+   "formato": "",
+   "idioma": "",
+   "clasificacion": "Para mayores de 12 años",
+   "duracion_min": 150,
+   "url_compra": "https://www.cinemasroyalfilms.com/pelicula/4097/avengers:-doomsday",
+   "fuente": "royal_films"
+  },
+  {
    "sala_id": "cm-colina",
    "pelicula": "Jumanji 3",
    "hora": "2027-01-01T13:05:00-05:00",
@@ -4302,6 +4242,18 @@
    "clasificacion": "+7 AÑOS",
    "duracion_min": 125,
    "url_compra": "https://www.cinemark.com.co/ciudad/bogota/parque-colina",
+   "fuente": "cinemark"
+  },
+  {
+   "sala_id": "cm-plaza-imperial",
+   "pelicula": "Jumanji 3",
+   "hora": "2027-01-01T13:05:00-05:00",
+   "titulo_original": "",
+   "formato": "3D",
+   "idioma": "Doblada",
+   "clasificacion": "+7 AÑOS",
+   "duracion_min": 125,
+   "url_compra": "https://www.cinemark.com.co/ciudad/bogota/plaza-imperial",
    "fuente": "cinemark"
   },
   {
@@ -4437,6 +4389,18 @@
    "fuente": "cinepolis"
   },
   {
+   "sala_id": "cp-plaza-claro",
+   "pelicula": "Avengers: doomsday",
+   "hora": "2027-01-01T13:20:00-05:00",
+   "titulo_original": "Avengers: doomsday",
+   "formato": "2D",
+   "idioma": "Subtitulada",
+   "clasificacion": "A12",
+   "duracion_min": 150,
+   "url_compra": "https://cinepolis.com.co/cartelera/bogota-colombia",
+   "fuente": "cinepolis"
+  },
+  {
    "sala_id": "rf-americas",
    "pelicula": "Jumanji: En el mundo real",
    "hora": "2027-01-01T13:20:00-05:00",
@@ -4533,6 +4497,18 @@
    "fuente": "cinepolis"
   },
   {
+   "sala_id": "cp-plaza-claro",
+   "pelicula": "Jumanji: En el mundo real",
+   "hora": "2027-01-01T13:40:00-05:00",
+   "titulo_original": "Jumanji: open world",
+   "formato": "2D",
+   "idioma": "Doblada",
+   "clasificacion": "A12",
+   "duracion_min": 126,
+   "url_compra": "https://cinepolis.com.co/cartelera/bogota-colombia",
+   "fuente": "cinepolis"
+  },
+  {
    "sala_id": "cm-colina",
    "pelicula": "Avengers: doomsday",
    "hora": "2027-01-01T13:45:00-05:00",
@@ -4554,6 +4530,18 @@
    "clasificacion": "+12 AÑOS",
    "duracion_min": 150,
    "url_compra": "https://www.cinemark.com.co/ciudad/bogota/floresta",
+   "fuente": "cinemark"
+  },
+  {
+   "sala_id": "cm-plaza-imperial",
+   "pelicula": "Avengers: doomsday",
+   "hora": "2027-01-01T13:45:00-05:00",
+   "titulo_original": "Avengers: doomsday",
+   "formato": "2D",
+   "idioma": "Doblada",
+   "clasificacion": "+12 AÑOS",
+   "duracion_min": 150,
+   "url_compra": "https://www.cinemark.com.co/ciudad/bogota/plaza-imperial",
    "fuente": "cinemark"
   },
   {
@@ -4618,7 +4606,7 @@
   },
   {
    "sala_id": "cp-diverplaza",
-   "pelicula": "Duna: Parte tres",
+   "pelicula": "Duna: parte tres",
    "hora": "2027-01-01T13:55:00-05:00",
    "titulo_original": "Dune: part three",
    "formato": "2D",
@@ -4773,6 +4761,18 @@
    "fuente": "cinemark"
   },
   {
+   "sala_id": "cm-plaza-imperial",
+   "pelicula": "Avengers: doomsday",
+   "hora": "2027-01-01T14:15:00-05:00",
+   "titulo_original": "Avengers: doomsday",
+   "formato": "2D",
+   "idioma": "Doblada",
+   "clasificacion": "+12 AÑOS",
+   "duracion_min": 150,
+   "url_compra": "https://www.cinemark.com.co/ciudad/bogota/plaza-imperial",
+   "fuente": "cinemark"
+  },
+  {
    "sala_id": "cm-multiplaza",
    "pelicula": "Jumanji 3",
    "hora": "2027-01-01T14:20:00-05:00",
@@ -4786,6 +4786,18 @@
   },
   {
    "sala_id": "rf-americas",
+   "pelicula": "Avengers: doomsday",
+   "hora": "2027-01-01T14:20:00-05:00",
+   "titulo_original": "Avengers: doomsday",
+   "formato": "2D",
+   "idioma": "Doblada",
+   "clasificacion": "Para mayores de 12 años",
+   "duracion_min": 150,
+   "url_compra": "https://www.cinemasroyalfilms.com/pelicula/4097/avengers:-doomsday",
+   "fuente": "royal_films"
+  },
+  {
+   "sala_id": "rf-villa-del-rio",
    "pelicula": "Avengers: doomsday",
    "hora": "2027-01-01T14:20:00-05:00",
    "titulo_original": "Avengers: doomsday",
@@ -4869,6 +4881,18 @@
    "fuente": "cinemark"
   },
   {
+   "sala_id": "cp-plaza-claro",
+   "pelicula": "Avengers: doomsday",
+   "hora": "2027-01-01T14:30:00-05:00",
+   "titulo_original": "Avengers: doomsday",
+   "formato": "IFV",
+   "idioma": "Doblada",
+   "clasificacion": "A12",
+   "duracion_min": 150,
+   "url_compra": "https://cinepolis.com.co/cartelera/bogota-colombia",
+   "fuente": "cinepolis"
+  },
+  {
    "sala_id": "rf-altavista",
    "pelicula": "Avengers: doomsday",
    "hora": "2027-01-01T14:30:00-05:00",
@@ -4878,6 +4902,18 @@
    "clasificacion": "Para mayores de 12 años",
    "duracion_min": 150,
    "url_compra": "https://www.cinemasroyalfilms.com/pelicula/4097/avengers:-doomsday",
+   "fuente": "royal_films"
+  },
+  {
+   "sala_id": "rf-villa-del-rio",
+   "pelicula": "Jumanji: En el mundo real",
+   "hora": "2027-01-01T14:30:00-05:00",
+   "titulo_original": "Jumanji: open world",
+   "formato": "2D",
+   "idioma": "Doblada",
+   "clasificacion": "Para mayores de 7 años",
+   "duracion_min": 126,
+   "url_compra": "https://www.cinemasroyalfilms.com/pelicula/4130/jumanji:-en-el-mundo-real",
    "fuente": "royal_films"
   },
   {
@@ -4989,6 +5025,18 @@
    "fuente": "cinemark"
   },
   {
+   "sala_id": "cm-plaza-imperial",
+   "pelicula": "Avengers: doomsday",
+   "hora": "2027-01-01T14:45:00-05:00",
+   "titulo_original": "Avengers: doomsday",
+   "formato": "3D",
+   "idioma": "Doblada",
+   "clasificacion": "+12 AÑOS",
+   "duracion_min": 150,
+   "url_compra": "https://www.cinemark.com.co/ciudad/bogota/plaza-imperial",
+   "fuente": "cinemark"
+  },
+  {
    "sala_id": "cm-multiplaza",
    "pelicula": "Duna parte 3",
    "hora": "2027-01-01T14:50:00-05:00",
@@ -5061,6 +5109,18 @@
    "fuente": "cinepolis"
   },
   {
+   "sala_id": "cm-plaza-imperial",
+   "pelicula": "Jumanji 3",
+   "hora": "2027-01-01T15:00:00-05:00",
+   "titulo_original": "",
+   "formato": "2D",
+   "idioma": "Doblada",
+   "clasificacion": "+7 AÑOS",
+   "duracion_min": 125,
+   "url_compra": "https://www.cinemark.com.co/ciudad/bogota/plaza-imperial",
+   "fuente": "cinemark"
+  },
+  {
    "sala_id": "cp-mallplaza-nqs",
    "pelicula": "Avengers: doomsday",
    "hora": "2027-01-01T15:00:00-05:00",
@@ -5073,8 +5133,20 @@
    "fuente": "cinepolis"
   },
   {
+   "sala_id": "cp-plaza-claro",
+   "pelicula": "Jumanji: En el mundo real",
+   "hora": "2027-01-01T15:00:00-05:00",
+   "titulo_original": "Jumanji: open world",
+   "formato": "2D",
+   "idioma": "Doblada",
+   "clasificacion": "A12",
+   "duracion_min": 126,
+   "url_compra": "https://cinepolis.com.co/cartelera/bogota-colombia",
+   "fuente": "cinepolis"
+  },
+  {
    "sala_id": "rf-americas",
-   "pelicula": "Duna: Parte tres",
+   "pelicula": "Duna: parte tres",
    "hora": "2027-01-01T15:00:00-05:00",
    "titulo_original": "Dune: part three",
    "formato": "2D",
@@ -5091,6 +5163,18 @@
    "titulo_original": "Avengers: doomsday",
    "formato": "",
    "idioma": "",
+   "clasificacion": "Para mayores de 12 años",
+   "duracion_min": 150,
+   "url_compra": "https://www.cinemasroyalfilms.com/pelicula/4097/avengers:-doomsday",
+   "fuente": "royal_films"
+  },
+  {
+   "sala_id": "rf-villa-del-rio",
+   "pelicula": "Avengers: doomsday",
+   "hora": "2027-01-01T15:00:00-05:00",
+   "titulo_original": "Avengers: doomsday",
+   "formato": "2D",
+   "idioma": "Doblada",
    "clasificacion": "Para mayores de 12 años",
    "duracion_min": 150,
    "url_compra": "https://www.cinemasroyalfilms.com/pelicula/4097/avengers:-doomsday",
@@ -5173,11 +5257,35 @@
    "pelicula": "Avengers: doomsday",
    "hora": "2027-01-01T15:10:00-05:00",
    "titulo_original": "Avengers: doomsday",
-   "formato": "",
-   "idioma": "",
+   "formato": "2D",
+   "idioma": "Doblada",
    "clasificacion": "Para mayores de 12 años",
    "duracion_min": 150,
    "url_compra": "https://www.cinemasroyalfilms.com/pelicula/4097/avengers:-doomsday",
+   "fuente": "royal_films"
+  },
+  {
+   "sala_id": "rf-villa-del-rio",
+   "pelicula": "Jumanji: En el mundo real",
+   "hora": "2027-01-01T15:10:00-05:00",
+   "titulo_original": "Jumanji: open world",
+   "formato": "2D",
+   "idioma": "Doblada",
+   "clasificacion": "Para mayores de 7 años",
+   "duracion_min": 126,
+   "url_compra": "https://www.cinemasroyalfilms.com/pelicula/4130/jumanji:-en-el-mundo-real",
+   "fuente": "royal_films"
+  },
+  {
+   "sala_id": "rf-villa-del-rio",
+   "pelicula": "Duna: parte tres",
+   "hora": "2027-01-01T15:10:00-05:00",
+   "titulo_original": "Dune: part three",
+   "formato": "2D",
+   "idioma": "Doblada",
+   "clasificacion": "Para mayores de 12 años",
+   "duracion_min": 150,
+   "url_compra": "https://www.cinemasroyalfilms.com/pelicula/3965/duna:-parte-tres",
    "fuente": "royal_films"
   },
   {
@@ -5190,6 +5298,18 @@
    "clasificacion": "+12 AÑOS",
    "duracion_min": 150,
    "url_compra": "https://www.cinemark.com.co/ciudad/bogota/parque-colina",
+   "fuente": "cinemark"
+  },
+  {
+   "sala_id": "cm-plaza-imperial",
+   "pelicula": "Avengers: doomsday",
+   "hora": "2027-01-01T15:15:00-05:00",
+   "titulo_original": "Avengers: doomsday",
+   "formato": "2D",
+   "idioma": "Doblada",
+   "clasificacion": "+12 AÑOS",
+   "duracion_min": 150,
+   "url_compra": "https://www.cinemark.com.co/ciudad/bogota/plaza-imperial",
    "fuente": "cinemark"
   },
   {
@@ -5241,12 +5361,24 @@
    "fuente": "cinepolis"
   },
   {
+   "sala_id": "cp-plaza-claro",
+   "pelicula": "Avengers: doomsday",
+   "hora": "2027-01-01T15:20:00-05:00",
+   "titulo_original": "Avengers: doomsday",
+   "formato": "2D",
+   "idioma": "Doblada",
+   "clasificacion": "A12",
+   "duracion_min": 150,
+   "url_compra": "https://cinepolis.com.co/cartelera/bogota-colombia",
+   "fuente": "cinepolis"
+  },
+  {
    "sala_id": "rf-americas",
    "pelicula": "Avengers: doomsday",
    "hora": "2027-01-01T15:20:00-05:00",
    "titulo_original": "Avengers: doomsday",
-   "formato": "",
-   "idioma": "",
+   "formato": "2D",
+   "idioma": "Doblada",
    "clasificacion": "Para mayores de 12 años",
    "duracion_min": 150,
    "url_compra": "https://www.cinemasroyalfilms.com/pelicula/4097/avengers:-doomsday",
@@ -5301,6 +5433,18 @@
    "fuente": "royal_films"
   },
   {
+   "sala_id": "rf-villa-del-rio",
+   "pelicula": "Avengers: doomsday",
+   "hora": "2027-01-01T15:30:00-05:00",
+   "titulo_original": "Avengers: doomsday",
+   "formato": "2D",
+   "idioma": "Doblada",
+   "clasificacion": "Para mayores de 12 años",
+   "duracion_min": 150,
+   "url_compra": "https://www.cinemasroyalfilms.com/pelicula/4097/avengers:-doomsday",
+   "fuente": "royal_films"
+  },
+  {
    "sala_id": "cm-colina",
    "pelicula": "Avengers: doomsday",
    "hora": "2027-01-01T15:35:00-05:00",
@@ -5337,12 +5481,24 @@
    "fuente": "cinepolis"
   },
   {
+   "sala_id": "cp-plaza-claro",
+   "pelicula": "Avengers: doomsday",
+   "hora": "2027-01-01T15:40:00-05:00",
+   "titulo_original": "Avengers: doomsday",
+   "formato": "2D",
+   "idioma": "Doblada",
+   "clasificacion": "A12",
+   "duracion_min": 150,
+   "url_compra": "https://cinepolis.com.co/cartelera/bogota-colombia",
+   "fuente": "cinepolis"
+  },
+  {
    "sala_id": "rf-americas",
    "pelicula": "Avengers: doomsday",
    "hora": "2027-01-01T15:40:00-05:00",
    "titulo_original": "Avengers: doomsday",
-   "formato": "",
-   "idioma": "",
+   "formato": "2D",
+   "idioma": "Doblada",
    "clasificacion": "Para mayores de 12 años",
    "duracion_min": 150,
    "url_compra": "https://www.cinemasroyalfilms.com/pelicula/4097/avengers:-doomsday",
@@ -5421,6 +5577,18 @@
    "fuente": "royal_films"
   },
   {
+   "sala_id": "rf-villa-del-rio",
+   "pelicula": "Avengers: doomsday",
+   "hora": "2027-01-01T15:50:00-05:00",
+   "titulo_original": "Avengers: doomsday",
+   "formato": "2D",
+   "idioma": "Doblada",
+   "clasificacion": "Para mayores de 12 años",
+   "duracion_min": 150,
+   "url_compra": "https://www.cinemasroyalfilms.com/pelicula/4097/avengers:-doomsday",
+   "fuente": "royal_films"
+  },
+  {
    "sala_id": "cp-diverplaza",
    "pelicula": "Jumanji: En el mundo real",
    "hora": "2027-01-01T15:55:00-05:00",
@@ -5445,6 +5613,30 @@
    "fuente": "cinemark"
   },
   {
+   "sala_id": "cm-plaza-imperial",
+   "pelicula": "Jumanji 3",
+   "hora": "2027-01-01T16:00:00-05:00",
+   "titulo_original": "",
+   "formato": "2D",
+   "idioma": "Doblada",
+   "clasificacion": "+7 AÑOS",
+   "duracion_min": 125,
+   "url_compra": "https://www.cinemark.com.co/ciudad/bogota/plaza-imperial",
+   "fuente": "cinemark"
+  },
+  {
+   "sala_id": "cp-plaza-claro",
+   "pelicula": "Avengers: doomsday",
+   "hora": "2027-01-01T16:00:00-05:00",
+   "titulo_original": "Avengers: doomsday",
+   "formato": "2D",
+   "idioma": "Doblada",
+   "clasificacion": "A12",
+   "duracion_min": 150,
+   "url_compra": "https://cinepolis.com.co/cartelera/bogota-colombia",
+   "fuente": "cinepolis"
+  },
+  {
    "sala_id": "rf-altavista",
    "pelicula": "Jumanji: En el mundo real",
    "hora": "2027-01-01T16:00:00-05:00",
@@ -5458,6 +5650,18 @@
   },
   {
    "sala_id": "rf-milenio",
+   "pelicula": "Jumanji: En el mundo real",
+   "hora": "2027-01-01T16:00:00-05:00",
+   "titulo_original": "Jumanji: open world",
+   "formato": "2D",
+   "idioma": "Doblada",
+   "clasificacion": "Para mayores de 7 años",
+   "duracion_min": 126,
+   "url_compra": "https://www.cinemasroyalfilms.com/pelicula/4130/jumanji:-en-el-mundo-real",
+   "fuente": "royal_films"
+  },
+  {
+   "sala_id": "rf-villa-del-rio",
    "pelicula": "Jumanji: En el mundo real",
    "hora": "2027-01-01T16:00:00-05:00",
    "titulo_original": "Jumanji: open world",
@@ -5559,6 +5763,18 @@
    "titulo_original": "Avengers: doomsday",
    "formato": "2D",
    "idioma": "Doblada",
+   "clasificacion": "Para mayores de 12 años",
+   "duracion_min": 150,
+   "url_compra": "https://www.cinemasroyalfilms.com/pelicula/4097/avengers:-doomsday",
+   "fuente": "royal_films"
+  },
+  {
+   "sala_id": "rf-villa-del-rio",
+   "pelicula": "Avengers: doomsday",
+   "hora": "2027-01-01T16:10:00-05:00",
+   "titulo_original": "Avengers: doomsday",
+   "formato": "",
+   "idioma": "",
    "clasificacion": "Para mayores de 12 años",
    "duracion_min": 150,
    "url_compra": "https://www.cinemasroyalfilms.com/pelicula/4097/avengers:-doomsday",
@@ -5745,6 +5961,18 @@
    "fuente": "cinemark"
   },
   {
+   "sala_id": "cp-plaza-claro",
+   "pelicula": "Jumanji: En el mundo real",
+   "hora": "2027-01-01T17:00:00-05:00",
+   "titulo_original": "Jumanji: open world",
+   "formato": "2D",
+   "idioma": "Doblada",
+   "clasificacion": "A12",
+   "duracion_min": 126,
+   "url_compra": "https://cinepolis.com.co/cartelera/bogota-colombia",
+   "fuente": "cinepolis"
+  },
+  {
    "sala_id": "rf-americas",
    "pelicula": "Avengers: doomsday",
    "hora": "2027-01-01T17:00:00-05:00",
@@ -5865,6 +6093,30 @@
    "fuente": "royal_films"
   },
   {
+   "sala_id": "rf-villa-del-rio",
+   "pelicula": "Jumanji: En el mundo real",
+   "hora": "2027-01-01T17:20:00-05:00",
+   "titulo_original": "Jumanji: open world",
+   "formato": "2D",
+   "idioma": "Doblada",
+   "clasificacion": "Para mayores de 7 años",
+   "duracion_min": 126,
+   "url_compra": "https://www.cinemasroyalfilms.com/pelicula/4130/jumanji:-en-el-mundo-real",
+   "fuente": "royal_films"
+  },
+  {
+   "sala_id": "cm-plaza-imperial",
+   "pelicula": "Avengers: doomsday",
+   "hora": "2027-01-01T17:25:00-05:00",
+   "titulo_original": "Avengers: doomsday",
+   "formato": "3D",
+   "idioma": "Doblada",
+   "clasificacion": "+12 AÑOS",
+   "duracion_min": 150,
+   "url_compra": "https://www.cinemark.com.co/ciudad/bogota/plaza-imperial",
+   "fuente": "cinemark"
+  },
+  {
    "sala_id": "cm-atlantis",
    "pelicula": "Duna parte 3",
    "hora": "2027-01-01T17:30:00-05:00",
@@ -5913,6 +6165,18 @@
    "fuente": "cinemark"
   },
   {
+   "sala_id": "cp-plaza-claro",
+   "pelicula": "Avengers: doomsday",
+   "hora": "2027-01-01T17:30:00-05:00",
+   "titulo_original": "Avengers: doomsday",
+   "formato": "2D",
+   "idioma": "Subtitulada",
+   "clasificacion": "A12",
+   "duracion_min": 150,
+   "url_compra": "https://cinepolis.com.co/cartelera/bogota-colombia",
+   "fuente": "cinepolis"
+  },
+  {
    "sala_id": "rf-americas",
    "pelicula": "Avengers: doomsday",
    "hora": "2027-01-01T17:30:00-05:00",
@@ -5934,6 +6198,18 @@
    "clasificacion": "Para mayores de 7 años",
    "duracion_min": 126,
    "url_compra": "https://www.cinemasroyalfilms.com/pelicula/4130/jumanji:-en-el-mundo-real",
+   "fuente": "royal_films"
+  },
+  {
+   "sala_id": "rf-villa-del-rio",
+   "pelicula": "Avengers: doomsday",
+   "hora": "2027-01-01T17:30:00-05:00",
+   "titulo_original": "Avengers: doomsday",
+   "formato": "2D",
+   "idioma": "Doblada",
+   "clasificacion": "Para mayores de 12 años",
+   "duracion_min": 150,
+   "url_compra": "https://www.cinemasroyalfilms.com/pelicula/4097/avengers:-doomsday",
    "fuente": "royal_films"
   },
   {
@@ -6030,6 +6306,18 @@
    "clasificacion": "+7 AÑOS",
    "duracion_min": 125,
    "url_compra": "https://www.cinemark.com.co/ciudad/bogota/gran-plaza-el-ensueno",
+   "fuente": "cinemark"
+  },
+  {
+   "sala_id": "cm-plaza-imperial",
+   "pelicula": "Duna parte 3",
+   "hora": "2027-01-01T17:45:00-05:00",
+   "titulo_original": "",
+   "formato": "2D",
+   "idioma": "Doblada",
+   "clasificacion": "+12 AÑOS",
+   "duracion_min": 150,
+   "url_compra": "https://www.cinemark.com.co/ciudad/bogota/plaza-imperial",
    "fuente": "cinemark"
   },
   {
@@ -6117,6 +6405,18 @@
    "fuente": "cinepolis"
   },
   {
+   "sala_id": "cp-plaza-claro",
+   "pelicula": "Jumanji: En el mundo real",
+   "hora": "2027-01-01T18:00:00-05:00",
+   "titulo_original": "Jumanji: open world",
+   "formato": "2D",
+   "idioma": "Doblada",
+   "clasificacion": "A12",
+   "duracion_min": 126,
+   "url_compra": "https://cinepolis.com.co/cartelera/bogota-colombia",
+   "fuente": "cinepolis"
+  },
+  {
    "sala_id": "rf-altavista",
    "pelicula": "Jumanji: En el mundo real",
    "hora": "2027-01-01T18:00:00-05:00",
@@ -6130,6 +6430,18 @@
   },
   {
    "sala_id": "rf-milenio",
+   "pelicula": "Jumanji: En el mundo real",
+   "hora": "2027-01-01T18:00:00-05:00",
+   "titulo_original": "Jumanji: open world",
+   "formato": "2D",
+   "idioma": "Doblada",
+   "clasificacion": "Para mayores de 7 años",
+   "duracion_min": 126,
+   "url_compra": "https://www.cinemasroyalfilms.com/pelicula/4130/jumanji:-en-el-mundo-real",
+   "fuente": "royal_films"
+  },
+  {
+   "sala_id": "rf-villa-del-rio",
    "pelicula": "Jumanji: En el mundo real",
    "hora": "2027-01-01T18:00:00-05:00",
    "titulo_original": "Jumanji: open world",
@@ -6213,8 +6525,20 @@
    "fuente": "cinemark"
   },
   {
+   "sala_id": "cm-plaza-imperial",
+   "pelicula": "Avengers: doomsday",
+   "hora": "2027-01-01T18:10:00-05:00",
+   "titulo_original": "Avengers: doomsday",
+   "formato": "3D",
+   "idioma": "Doblada",
+   "clasificacion": "+12 AÑOS",
+   "duracion_min": 150,
+   "url_compra": "https://www.cinemark.com.co/ciudad/bogota/plaza-imperial",
+   "fuente": "cinemark"
+  },
+  {
    "sala_id": "rf-americas",
-   "pelicula": "Duna: Parte tres",
+   "pelicula": "Duna: parte tres",
    "hora": "2027-01-01T18:10:00-05:00",
    "titulo_original": "Dune: part three",
    "formato": "2D",
@@ -6231,6 +6555,18 @@
    "titulo_original": "Avengers: doomsday",
    "formato": "",
    "idioma": "",
+   "clasificacion": "Para mayores de 12 años",
+   "duracion_min": 150,
+   "url_compra": "https://www.cinemasroyalfilms.com/pelicula/4097/avengers:-doomsday",
+   "fuente": "royal_films"
+  },
+  {
+   "sala_id": "rf-villa-del-rio",
+   "pelicula": "Avengers: doomsday",
+   "hora": "2027-01-01T18:10:00-05:00",
+   "titulo_original": "Avengers: doomsday",
+   "formato": "2D",
+   "idioma": "Doblada",
    "clasificacion": "Para mayores de 12 años",
    "duracion_min": 150,
    "url_compra": "https://www.cinemasroyalfilms.com/pelicula/4097/avengers:-doomsday",
@@ -6313,11 +6649,23 @@
    "pelicula": "Avengers: doomsday",
    "hora": "2027-01-01T18:20:00-05:00",
    "titulo_original": "Avengers: doomsday",
-   "formato": "",
-   "idioma": "",
+   "formato": "2D",
+   "idioma": "Doblada",
    "clasificacion": "Para mayores de 12 años",
    "duracion_min": 150,
    "url_compra": "https://www.cinemasroyalfilms.com/pelicula/4097/avengers:-doomsday",
+   "fuente": "royal_films"
+  },
+  {
+   "sala_id": "rf-villa-del-rio",
+   "pelicula": "Duna: parte tres",
+   "hora": "2027-01-01T18:20:00-05:00",
+   "titulo_original": "Dune: part three",
+   "formato": "2D",
+   "idioma": "Doblada",
+   "clasificacion": "Para mayores de 12 años",
+   "duracion_min": 150,
+   "url_compra": "https://www.cinemasroyalfilms.com/pelicula/3965/duna:-parte-tres",
    "fuente": "royal_films"
   },
   {
@@ -6357,6 +6705,18 @@
    "fuente": "cinemark"
   },
   {
+   "sala_id": "cm-plaza-imperial",
+   "pelicula": "Jumanji 3",
+   "hora": "2027-01-01T18:25:00-05:00",
+   "titulo_original": "",
+   "formato": "2D",
+   "idioma": "Doblada",
+   "clasificacion": "+7 AÑOS",
+   "duracion_min": 125,
+   "url_compra": "https://www.cinemark.com.co/ciudad/bogota/plaza-imperial",
+   "fuente": "cinemark"
+  },
+  {
    "sala_id": "cm-atlantis",
    "pelicula": "Jumanji 3",
    "hora": "2027-01-01T18:30:00-05:00",
@@ -6393,12 +6753,24 @@
    "fuente": "cinepolis"
   },
   {
+   "sala_id": "cp-plaza-claro",
+   "pelicula": "Avengers: doomsday",
+   "hora": "2027-01-01T18:30:00-05:00",
+   "titulo_original": "Avengers: doomsday",
+   "formato": "IFV",
+   "idioma": "Doblada",
+   "clasificacion": "A12",
+   "duracion_min": 150,
+   "url_compra": "https://cinepolis.com.co/cartelera/bogota-colombia",
+   "fuente": "cinepolis"
+  },
+  {
    "sala_id": "rf-americas",
    "pelicula": "Avengers: doomsday",
    "hora": "2027-01-01T18:30:00-05:00",
    "titulo_original": "Avengers: doomsday",
-   "formato": "",
-   "idioma": "",
+   "formato": "2D",
+   "idioma": "Doblada",
    "clasificacion": "Para mayores de 12 años",
    "duracion_min": 150,
    "url_compra": "https://www.cinemasroyalfilms.com/pelicula/4097/avengers:-doomsday",
@@ -6450,6 +6822,18 @@
    "clasificacion": "Para mayores de 7 años",
    "duracion_min": 126,
    "url_compra": "https://www.cinemasroyalfilms.com/pelicula/4130/jumanji:-en-el-mundo-real",
+   "fuente": "royal_films"
+  },
+  {
+   "sala_id": "rf-villa-del-rio",
+   "pelicula": "Avengers: doomsday",
+   "hora": "2027-01-01T18:40:00-05:00",
+   "titulo_original": "Avengers: doomsday",
+   "formato": "2D",
+   "idioma": "Doblada",
+   "clasificacion": "Para mayores de 12 años",
+   "duracion_min": 150,
+   "url_compra": "https://www.cinemasroyalfilms.com/pelicula/4097/avengers:-doomsday",
    "fuente": "royal_films"
   },
   {
@@ -6505,8 +6889,8 @@
    "pelicula": "Avengers: doomsday",
    "hora": "2027-01-01T18:50:00-05:00",
    "titulo_original": "Avengers: doomsday",
-   "formato": "",
-   "idioma": "",
+   "formato": "2D",
+   "idioma": "Doblada",
    "clasificacion": "Para mayores de 12 años",
    "duracion_min": 150,
    "url_compra": "https://www.cinemasroyalfilms.com/pelicula/4097/avengers:-doomsday",
@@ -6534,6 +6918,18 @@
    "clasificacion": "Para mayores de 12 años",
    "duracion_min": 150,
    "url_compra": "https://www.cinemasroyalfilms.com/pelicula/4097/avengers:-doomsday",
+   "fuente": "royal_films"
+  },
+  {
+   "sala_id": "rf-villa-del-rio",
+   "pelicula": "Jumanji: En el mundo real",
+   "hora": "2027-01-01T18:50:00-05:00",
+   "titulo_original": "Jumanji: open world",
+   "formato": "2D",
+   "idioma": "Doblada",
+   "clasificacion": "Para mayores de 7 años",
+   "duracion_min": 126,
+   "url_compra": "https://www.cinemasroyalfilms.com/pelicula/4130/jumanji:-en-el-mundo-real",
    "fuente": "royal_films"
   },
   {
@@ -6585,6 +6981,18 @@
    "fuente": "cinemark"
   },
   {
+   "sala_id": "cm-plaza-imperial",
+   "pelicula": "Avengers: doomsday",
+   "hora": "2027-01-01T18:55:00-05:00",
+   "titulo_original": "Avengers: doomsday",
+   "formato": "2D",
+   "idioma": "Doblada",
+   "clasificacion": "+12 AÑOS",
+   "duracion_min": 150,
+   "url_compra": "https://www.cinemark.com.co/ciudad/bogota/plaza-imperial",
+   "fuente": "cinemark"
+  },
+  {
    "sala_id": "cp-mallplaza-nqs",
    "pelicula": "Jumanji: En el mundo real",
    "hora": "2027-01-01T18:55:00-05:00",
@@ -6633,6 +7041,18 @@
    "fuente": "cinepolis"
   },
   {
+   "sala_id": "cp-plaza-claro",
+   "pelicula": "Avengers: doomsday",
+   "hora": "2027-01-01T19:00:00-05:00",
+   "titulo_original": "Avengers: doomsday",
+   "formato": "2D",
+   "idioma": "Doblada",
+   "clasificacion": "A12",
+   "duracion_min": 150,
+   "url_compra": "https://cinepolis.com.co/cartelera/bogota-colombia",
+   "fuente": "cinepolis"
+  },
+  {
    "sala_id": "rf-altavista",
    "pelicula": "Avengers: doomsday",
    "hora": "2027-01-01T19:00:00-05:00",
@@ -6654,6 +7074,18 @@
    "clasificacion": "Para mayores de 7 años",
    "duracion_min": 126,
    "url_compra": "https://www.cinemasroyalfilms.com/pelicula/4130/jumanji:-en-el-mundo-real",
+   "fuente": "royal_films"
+  },
+  {
+   "sala_id": "rf-villa-del-rio",
+   "pelicula": "Avengers: doomsday",
+   "hora": "2027-01-01T19:00:00-05:00",
+   "titulo_original": "Avengers: doomsday",
+   "formato": "",
+   "idioma": "",
+   "clasificacion": "Para mayores de 12 años",
+   "duracion_min": 150,
+   "url_compra": "https://www.cinemasroyalfilms.com/pelicula/4097/avengers:-doomsday",
    "fuente": "royal_films"
   },
   {
@@ -6729,6 +7161,18 @@
    "fuente": "cinemark"
   },
   {
+   "sala_id": "cm-plaza-imperial",
+   "pelicula": "Jumanji 3",
+   "hora": "2027-01-01T19:15:00-05:00",
+   "titulo_original": "",
+   "formato": "3D",
+   "idioma": "Doblada",
+   "clasificacion": "+7 AÑOS",
+   "duracion_min": 125,
+   "url_compra": "https://www.cinemark.com.co/ciudad/bogota/plaza-imperial",
+   "fuente": "cinemark"
+  },
+  {
    "sala_id": "cp-diverplaza",
    "pelicula": "Jumanji: En el mundo real",
    "hora": "2027-01-01T19:15:00-05:00",
@@ -6754,18 +7198,30 @@
   },
   {
    "sala_id": "cp-mallplaza-nqs",
-   "pelicula": "Jumanji: En el mundo real",
+   "pelicula": "Avengers: doomsday",
    "hora": "2027-01-01T19:20:00-05:00",
-   "titulo_original": "Jumanji: open world",
+   "titulo_original": "Avengers: doomsday",
    "formato": "2D",
    "idioma": "Doblada",
    "clasificacion": "A12",
-   "duracion_min": 126,
+   "duracion_min": 150,
    "url_compra": "https://cinepolis.com.co/cartelera/bogota-colombia",
    "fuente": "cinepolis"
   },
   {
    "sala_id": "rf-americas",
+   "pelicula": "Avengers: doomsday",
+   "hora": "2027-01-01T19:20:00-05:00",
+   "titulo_original": "Avengers: doomsday",
+   "formato": "",
+   "idioma": "",
+   "clasificacion": "Para mayores de 12 años",
+   "duracion_min": 150,
+   "url_compra": "https://www.cinemasroyalfilms.com/pelicula/4097/avengers:-doomsday",
+   "fuente": "royal_films"
+  },
+  {
+   "sala_id": "rf-villa-del-rio",
    "pelicula": "Avengers: doomsday",
    "hora": "2027-01-01T19:20:00-05:00",
    "titulo_original": "Avengers: doomsday",
@@ -6801,8 +7257,20 @@
    "fuente": "cinepolis"
   },
   {
+   "sala_id": "cp-plaza-claro",
+   "pelicula": "Duna: parte tres",
+   "hora": "2027-01-01T19:30:00-05:00",
+   "titulo_original": "Dune: part three",
+   "formato": "2D",
+   "idioma": "Subtitulada",
+   "clasificacion": "A12",
+   "duracion_min": 150,
+   "url_compra": "https://cinepolis.com.co/cartelera/bogota-colombia",
+   "fuente": "cinepolis"
+  },
+  {
    "sala_id": "rf-milenio",
-   "pelicula": "Duna: Parte tres",
+   "pelicula": "Duna: parte tres",
    "hora": "2027-01-01T19:30:00-05:00",
    "titulo_original": "Dune: part three",
    "formato": "2D",
@@ -6823,6 +7291,18 @@
    "duracion_min": null,
    "url_compra": "https://vizionacines.com/",
    "fuente": "viziona"
+  },
+  {
+   "sala_id": "cp-mallplaza-nqs",
+   "pelicula": "Jumanji: En el mundo real",
+   "hora": "2027-01-01T19:40:00-05:00",
+   "titulo_original": "Jumanji: open world",
+   "formato": "2D",
+   "idioma": "Doblada",
+   "clasificacion": "A12",
+   "duracion_min": 126,
+   "url_compra": "https://cinepolis.com.co/cartelera/bogota-colombia",
+   "fuente": "cinepolis"
   },
   {
    "sala_id": "rf-milenio",
@@ -6849,18 +7329,6 @@
    "fuente": "cinepolis"
   },
   {
-   "sala_id": "cp-mallplaza-nqs",
-   "pelicula": "Avengers: doomsday",
-   "hora": "2027-01-01T19:45:00-05:00",
-   "titulo_original": "Avengers: doomsday",
-   "formato": "2D",
-   "idioma": "Doblada",
-   "clasificacion": "A12",
-   "duracion_min": 150,
-   "url_compra": "https://cinepolis.com.co/cartelera/bogota-colombia",
-   "fuente": "cinepolis"
-  },
-  {
    "sala_id": "vz-eden",
    "pelicula": "Jumanji: En el mundo real",
    "hora": "2027-01-01T19:45:00-05:00",
@@ -6874,6 +7342,18 @@
   },
   {
    "sala_id": "cp-diverplaza",
+   "pelicula": "Avengers: doomsday",
+   "hora": "2027-01-01T20:00:00-05:00",
+   "titulo_original": "Avengers: doomsday",
+   "formato": "2D",
+   "idioma": "Doblada",
+   "clasificacion": "A12",
+   "duracion_min": 150,
+   "url_compra": "https://cinepolis.com.co/cartelera/bogota-colombia",
+   "fuente": "cinepolis"
+  },
+  {
+   "sala_id": "cp-plaza-claro",
    "pelicula": "Avengers: doomsday",
    "hora": "2027-01-01T20:00:00-05:00",
    "titulo_original": "Avengers: doomsday",
@@ -6930,6 +7410,18 @@
    "clasificacion": "Para mayores de 12 años",
    "duracion_min": 150,
    "url_compra": "https://www.cinemasroyalfilms.com/pelicula/4097/avengers:-doomsday",
+   "fuente": "royal_films"
+  },
+  {
+   "sala_id": "rf-villa-del-rio",
+   "pelicula": "Cobarde",
+   "hora": "2027-01-01T20:10:00-05:00",
+   "titulo_original": "Coward",
+   "formato": "2D",
+   "idioma": "SUB",
+   "clasificacion": "Para mayores de 15 años",
+   "duracion_min": 120,
+   "url_compra": "https://www.cinemasroyalfilms.com/pelicula/4217/cobarde",
    "fuente": "royal_films"
   },
   {
@@ -7005,6 +7497,18 @@
    "fuente": "cinemark"
   },
   {
+   "sala_id": "cp-plaza-claro",
+   "pelicula": "Jumanji: En el mundo real",
+   "hora": "2027-01-01T20:30:00-05:00",
+   "titulo_original": "Jumanji: open world",
+   "formato": "2D",
+   "idioma": "Doblada",
+   "clasificacion": "A12",
+   "duracion_min": 126,
+   "url_compra": "https://cinepolis.com.co/cartelera/bogota-colombia",
+   "fuente": "cinepolis"
+  },
+  {
    "sala_id": "rf-altavista",
    "pelicula": "Avengers: doomsday",
    "hora": "2027-01-01T20:30:00-05:00",
@@ -7030,7 +7534,7 @@
   },
   {
    "sala_id": "rf-san-rafael",
-   "pelicula": "Duna: Parte tres",
+   "pelicula": "Duna: parte tres",
    "hora": "2027-01-01T20:30:00-05:00",
    "titulo_original": "Dune: part three",
    "formato": "",
@@ -7054,7 +7558,7 @@
   },
   {
    "sala_id": "cp-mallplaza-nqs",
-   "pelicula": "Duna: Parte tres",
+   "pelicula": "Duna: parte tres",
    "hora": "2027-01-01T20:35:00-05:00",
    "titulo_original": "Dune: part three",
    "formato": "2D",
@@ -7149,6 +7653,18 @@
    "fuente": "cinemark"
   },
   {
+   "sala_id": "cm-plaza-imperial",
+   "pelicula": "Avengers: doomsday",
+   "hora": "2027-01-01T20:50:00-05:00",
+   "titulo_original": "Avengers: doomsday",
+   "formato": "2D",
+   "idioma": "Doblada",
+   "clasificacion": "+12 AÑOS",
+   "duracion_min": 150,
+   "url_compra": "https://www.cinemark.com.co/ciudad/bogota/plaza-imperial",
+   "fuente": "cinemark"
+  },
+  {
    "sala_id": "rf-altavista",
    "pelicula": "Jumanji: En el mundo real",
    "hora": "2027-01-01T20:50:00-05:00",
@@ -7162,6 +7678,18 @@
   },
   {
    "sala_id": "rf-milenio",
+   "pelicula": "Jumanji: En el mundo real",
+   "hora": "2027-01-01T20:50:00-05:00",
+   "titulo_original": "Jumanji: open world",
+   "formato": "2D",
+   "idioma": "Doblada",
+   "clasificacion": "Para mayores de 7 años",
+   "duracion_min": 126,
+   "url_compra": "https://www.cinemasroyalfilms.com/pelicula/4130/jumanji:-en-el-mundo-real",
+   "fuente": "royal_films"
+  },
+  {
+   "sala_id": "rf-villa-del-rio",
    "pelicula": "Jumanji: En el mundo real",
    "hora": "2027-01-01T20:50:00-05:00",
    "titulo_original": "Jumanji: open world",
@@ -7219,6 +7747,18 @@
    "duracion_min": 150,
    "url_compra": "https://www.cinemark.com.co/ciudad/bogota/multiplaza",
    "fuente": "cinemark"
+  },
+  {
+   "sala_id": "cp-plaza-claro",
+   "pelicula": "Jumanji: En el mundo real",
+   "hora": "2027-01-01T21:00:00-05:00",
+   "titulo_original": "Jumanji: open world",
+   "formato": "2D",
+   "idioma": "Subtitulada",
+   "clasificacion": "A12",
+   "duracion_min": 126,
+   "url_compra": "https://cinepolis.com.co/cartelera/bogota-colombia",
+   "fuente": "cinepolis"
   },
   {
    "sala_id": "rf-altavista",
@@ -7290,6 +7830,18 @@
    "clasificacion": "+12 AÑOS",
    "duracion_min": 150,
    "url_compra": "https://www.cinemark.com.co/ciudad/bogota/gran-plaza-bosa",
+   "fuente": "cinemark"
+  },
+  {
+   "sala_id": "cm-plaza-imperial",
+   "pelicula": "Duna parte 3",
+   "hora": "2027-01-01T21:10:00-05:00",
+   "titulo_original": "",
+   "formato": "2D",
+   "idioma": "Doblada",
+   "clasificacion": "+12 AÑOS",
+   "duracion_min": 150,
+   "url_compra": "https://www.cinemark.com.co/ciudad/bogota/plaza-imperial",
    "fuente": "cinemark"
   },
   {
@@ -7378,7 +7930,7 @@
   },
   {
    "sala_id": "rf-americas",
-   "pelicula": "Duna: Parte tres",
+   "pelicula": "Duna: parte tres",
    "hora": "2027-01-01T21:20:00-05:00",
    "titulo_original": "Dune: part three",
    "formato": "2D",
@@ -7395,6 +7947,18 @@
    "titulo_original": "Avengers: doomsday",
    "formato": "",
    "idioma": "",
+   "clasificacion": "Para mayores de 12 años",
+   "duracion_min": 150,
+   "url_compra": "https://www.cinemasroyalfilms.com/pelicula/4097/avengers:-doomsday",
+   "fuente": "royal_films"
+  },
+  {
+   "sala_id": "rf-villa-del-rio",
+   "pelicula": "Avengers: doomsday",
+   "hora": "2027-01-01T21:20:00-05:00",
+   "titulo_original": "Avengers: doomsday",
+   "formato": "2D",
+   "idioma": "Doblada",
    "clasificacion": "Para mayores de 12 años",
    "duracion_min": 150,
    "url_compra": "https://www.cinemasroyalfilms.com/pelicula/4097/avengers:-doomsday",
@@ -7425,6 +7989,18 @@
    "fuente": "cinemark"
   },
   {
+   "sala_id": "cm-plaza-imperial",
+   "pelicula": "Jumanji 3",
+   "hora": "2027-01-01T21:25:00-05:00",
+   "titulo_original": "",
+   "formato": "2D",
+   "idioma": "Doblada",
+   "clasificacion": "+7 AÑOS",
+   "duracion_min": 125,
+   "url_compra": "https://www.cinemark.com.co/ciudad/bogota/plaza-imperial",
+   "fuente": "cinemark"
+  },
+  {
    "sala_id": "cm-floresta",
    "pelicula": "Duna parte 3",
    "hora": "2027-01-01T21:30:00-05:00",
@@ -7435,6 +8011,18 @@
    "duracion_min": 150,
    "url_compra": "https://www.cinemark.com.co/ciudad/bogota/floresta",
    "fuente": "cinemark"
+  },
+  {
+   "sala_id": "cp-plaza-claro",
+   "pelicula": "Avengers: doomsday",
+   "hora": "2027-01-01T21:30:00-05:00",
+   "titulo_original": "Avengers: doomsday",
+   "formato": "2D",
+   "idioma": "Subtitulada",
+   "clasificacion": "A12",
+   "duracion_min": 150,
+   "url_compra": "https://cinepolis.com.co/cartelera/bogota-colombia",
+   "fuente": "cinepolis"
   },
   {
    "sala_id": "rf-altavista",
@@ -7453,8 +8041,8 @@
    "pelicula": "Avengers: doomsday",
    "hora": "2027-01-01T21:30:00-05:00",
    "titulo_original": "Avengers: doomsday",
-   "formato": "",
-   "idioma": "",
+   "formato": "2D",
+   "idioma": "Doblada",
    "clasificacion": "Para mayores de 12 años",
    "duracion_min": 150,
    "url_compra": "https://www.cinemasroyalfilms.com/pelicula/4097/avengers:-doomsday",
@@ -7470,6 +8058,18 @@
    "clasificacion": "Para mayores de 7 años",
    "duracion_min": 126,
    "url_compra": "https://www.cinemasroyalfilms.com/pelicula/4130/jumanji:-en-el-mundo-real",
+   "fuente": "royal_films"
+  },
+  {
+   "sala_id": "rf-villa-del-rio",
+   "pelicula": "Duna: parte tres",
+   "hora": "2027-01-01T21:30:00-05:00",
+   "titulo_original": "Dune: part three",
+   "formato": "2D",
+   "idioma": "Doblada",
+   "clasificacion": "Para mayores de 12 años",
+   "duracion_min": 150,
+   "url_compra": "https://www.cinemasroyalfilms.com/pelicula/3965/duna:-parte-tres",
    "fuente": "royal_films"
   },
   {
@@ -7549,8 +8149,8 @@
    "pelicula": "Avengers: doomsday",
    "hora": "2027-01-01T21:40:00-05:00",
    "titulo_original": "Avengers: doomsday",
-   "formato": "",
-   "idioma": "",
+   "formato": "2D",
+   "idioma": "Doblada",
    "clasificacion": "Para mayores de 12 años",
    "duracion_min": 150,
    "url_compra": "https://www.cinemasroyalfilms.com/pelicula/4097/avengers:-doomsday",
@@ -7558,6 +8158,18 @@
   },
   {
    "sala_id": "rf-milenio",
+   "pelicula": "Jumanji: En el mundo real",
+   "hora": "2027-01-01T21:40:00-05:00",
+   "titulo_original": "Jumanji: open world",
+   "formato": "2D",
+   "idioma": "Doblada",
+   "clasificacion": "Para mayores de 7 años",
+   "duracion_min": 126,
+   "url_compra": "https://www.cinemasroyalfilms.com/pelicula/4130/jumanji:-en-el-mundo-real",
+   "fuente": "royal_films"
+  },
+  {
+   "sala_id": "rf-villa-del-rio",
    "pelicula": "Jumanji: En el mundo real",
    "hora": "2027-01-01T21:40:00-05:00",
    "titulo_original": "Jumanji: open world",
@@ -7617,6 +8229,18 @@
    "fuente": "cinemark"
   },
   {
+   "sala_id": "cm-plaza-imperial",
+   "pelicula": "Avengers: doomsday",
+   "hora": "2027-01-01T21:45:00-05:00",
+   "titulo_original": "Avengers: doomsday",
+   "formato": "3D",
+   "idioma": "Doblada",
+   "clasificacion": "+12 AÑOS",
+   "duracion_min": 150,
+   "url_compra": "https://www.cinemark.com.co/ciudad/bogota/plaza-imperial",
+   "fuente": "cinemark"
+  },
+  {
    "sala_id": "cm-gran-plaza-bosa",
    "pelicula": "Avengers: doomsday",
    "hora": "2027-01-01T21:50:00-05:00",
@@ -7650,6 +8274,18 @@
    "clasificacion": "Para mayores de 7 años",
    "duracion_min": 126,
    "url_compra": "https://www.cinemasroyalfilms.com/pelicula/4130/jumanji:-en-el-mundo-real",
+   "fuente": "royal_films"
+  },
+  {
+   "sala_id": "rf-villa-del-rio",
+   "pelicula": "Avengers: doomsday",
+   "hora": "2027-01-01T21:50:00-05:00",
+   "titulo_original": "Avengers: doomsday",
+   "formato": "2D",
+   "idioma": "Doblada",
+   "clasificacion": "Para mayores de 12 años",
+   "duracion_min": 150,
+   "url_compra": "https://www.cinemasroyalfilms.com/pelicula/4097/avengers:-doomsday",
    "fuente": "royal_films"
   },
   {
@@ -7717,8 +8353,8 @@
    "pelicula": "Avengers: doomsday",
    "hora": "2027-01-01T22:00:00-05:00",
    "titulo_original": "Avengers: doomsday",
-   "formato": "",
-   "idioma": "",
+   "formato": "2D",
+   "idioma": "Doblada",
    "clasificacion": "Para mayores de 12 años",
    "duracion_min": 150,
    "url_compra": "https://www.cinemasroyalfilms.com/pelicula/4097/avengers:-doomsday",
@@ -7797,6 +8433,18 @@
    "fuente": "royal_films"
   },
   {
+   "sala_id": "rf-villa-del-rio",
+   "pelicula": "Avengers: doomsday",
+   "hora": "2027-01-01T22:10:00-05:00",
+   "titulo_original": "Avengers: doomsday",
+   "formato": "2D",
+   "idioma": "Doblada",
+   "clasificacion": "Para mayores de 12 años",
+   "duracion_min": 150,
+   "url_compra": "https://www.cinemasroyalfilms.com/pelicula/4097/avengers:-doomsday",
+   "fuente": "royal_films"
+  },
+  {
    "sala_id": "cm-atlantis",
    "pelicula": "Jumanji 3",
    "hora": "2027-01-01T22:15:00-05:00",
@@ -7821,6 +8469,18 @@
    "fuente": "cinemark"
   },
   {
+   "sala_id": "cm-plaza-imperial",
+   "pelicula": "Jumanji 3",
+   "hora": "2027-01-01T22:15:00-05:00",
+   "titulo_original": "",
+   "formato": "2D",
+   "idioma": "Doblada",
+   "clasificacion": "+7 AÑOS",
+   "duracion_min": 125,
+   "url_compra": "https://www.cinemark.com.co/ciudad/bogota/plaza-imperial",
+   "fuente": "cinemark"
+  },
+  {
    "sala_id": "cp-diverplaza",
    "pelicula": "Avengers: doomsday",
    "hora": "2027-01-01T22:15:00-05:00",
@@ -7829,18 +8489,6 @@
    "idioma": "Doblada",
    "clasificacion": "A12",
    "duracion_min": 150,
-   "url_compra": "https://cinepolis.com.co/cartelera/bogota-colombia",
-   "fuente": "cinepolis"
-  },
-  {
-   "sala_id": "cp-mallplaza-nqs",
-   "pelicula": "Jumanji: En el mundo real",
-   "hora": "2027-01-01T22:15:00-05:00",
-   "titulo_original": "Jumanji: open world",
-   "formato": "2D",
-   "idioma": "Doblada",
-   "clasificacion": "A12",
-   "duracion_min": 126,
    "url_compra": "https://cinepolis.com.co/cartelera/bogota-colombia",
    "fuente": "cinepolis"
   },
@@ -7879,6 +8527,18 @@
    "duracion_min": 125,
    "url_compra": "https://www.cinemark.com.co/ciudad/bogota/multiplaza",
    "fuente": "cinemark"
+  },
+  {
+   "sala_id": "cp-mallplaza-nqs",
+   "pelicula": "Jumanji: En el mundo real",
+   "hora": "2027-01-01T22:25:00-05:00",
+   "titulo_original": "Jumanji: open world",
+   "formato": "2D",
+   "idioma": "Doblada",
+   "clasificacion": "A12",
+   "duracion_min": 126,
+   "url_compra": "https://cinepolis.com.co/cartelera/bogota-colombia",
+   "fuente": "cinepolis"
   },
   {
    "sala_id": "vz-eden",
@@ -7965,6 +8625,18 @@
    "fuente": "cinemark"
   },
   {
+   "sala_id": "cm-plaza-imperial",
+   "pelicula": "Avengers: doomsday",
+   "hora": "2027-01-01T22:30:00-05:00",
+   "titulo_original": "Avengers: doomsday",
+   "formato": "2D",
+   "idioma": "Doblada",
+   "clasificacion": "+12 AÑOS",
+   "duracion_min": 150,
+   "url_compra": "https://www.cinemark.com.co/ciudad/bogota/plaza-imperial",
+   "fuente": "cinemark"
+  },
+  {
    "sala_id": "cp-diverplaza",
    "pelicula": "Maestros del crimen",
    "hora": "2027-01-01T22:30:00-05:00",
@@ -7977,12 +8649,36 @@
    "fuente": "cinepolis"
   },
   {
+   "sala_id": "cp-plaza-claro",
+   "pelicula": "Avengers: doomsday",
+   "hora": "2027-01-01T22:30:00-05:00",
+   "titulo_original": "Avengers: doomsday",
+   "formato": "IFV",
+   "idioma": "Doblada",
+   "clasificacion": "A12",
+   "duracion_min": 150,
+   "url_compra": "https://cinepolis.com.co/cartelera/bogota-colombia",
+   "fuente": "cinepolis"
+  },
+  {
    "sala_id": "rf-americas",
    "pelicula": "Avengers: doomsday",
    "hora": "2027-01-01T22:30:00-05:00",
    "titulo_original": "Avengers: doomsday",
    "formato": "2D",
    "idioma": "Doblada",
+   "clasificacion": "Para mayores de 12 años",
+   "duracion_min": 150,
+   "url_compra": "https://www.cinemasroyalfilms.com/pelicula/4097/avengers:-doomsday",
+   "fuente": "royal_films"
+  },
+  {
+   "sala_id": "rf-villa-del-rio",
+   "pelicula": "Avengers: doomsday",
+   "hora": "2027-01-01T22:30:00-05:00",
+   "titulo_original": "Avengers: doomsday",
+   "formato": "",
+   "idioma": "",
    "clasificacion": "Para mayores de 12 años",
    "duracion_min": 150,
    "url_compra": "https://www.cinemasroyalfilms.com/pelicula/4097/avengers:-doomsday",
@@ -8004,6 +8700,18 @@
    "sala_id": "cp-mallplaza-nqs",
    "pelicula": "Avengers: doomsday",
    "hora": "2027-01-01T22:45:00-05:00",
+   "titulo_original": "Avengers: doomsday",
+   "formato": "2D",
+   "idioma": "Doblada",
+   "clasificacion": "A12",
+   "duracion_min": 150,
+   "url_compra": "https://cinepolis.com.co/cartelera/bogota-colombia",
+   "fuente": "cinepolis"
+  },
+  {
+   "sala_id": "cp-plaza-claro",
+   "pelicula": "Avengers: doomsday",
+   "hora": "2027-01-01T23:00:00-05:00",
    "titulo_original": "Avengers: doomsday",
    "formato": "2D",
    "idioma": "Doblada",
@@ -8112,7 +8820,7 @@
    "sala_id": "cine-cinemateca",
    "pelicula": "Cobarde",
    "hora": "2027-01-05T20:00:00-05:00",
-   "titulo_original": "",
+   "titulo_original": "Coward",
    "formato": "Sala Capital",
    "idioma": "",
    "clasificacion": "",
@@ -8436,7 +9144,7 @@
    "sala_id": "cine-cinemateca",
    "pelicula": "Cobarde",
    "hora": "2027-01-08T20:00:00-05:00",
-   "titulo_original": "",
+   "titulo_original": "Coward",
    "formato": "Sala Capital",
    "idioma": "",
    "clasificacion": "",
@@ -8700,7 +9408,7 @@
    "sala_id": "cine-cinemateca",
    "pelicula": "Cobarde",
    "hora": "2027-01-10T19:30:00-05:00",
-   "titulo_original": "",
+   "titulo_original": "Coward",
    "formato": "Sala Capital",
    "idioma": "",
    "clasificacion": "",
@@ -8892,7 +9600,7 @@
    "sala_id": "cine-cinemateca",
    "pelicula": "Cobarde",
    "hora": "2027-01-13T17:30:00-05:00",
-   "titulo_original": "",
+   "titulo_original": "Coward",
    "formato": "Sala Capital",
    "idioma": "",
    "clasificacion": "",
@@ -9132,7 +9840,7 @@
    "sala_id": "cine-cinemateca",
    "pelicula": "Cobarde",
    "hora": "2027-01-15T17:30:00-05:00",
-   "titulo_original": "",
+   "titulo_original": "Coward",
    "formato": "Sala Capital",
    "idioma": "",
    "clasificacion": "",
@@ -9348,7 +10056,7 @@
    "sala_id": "cine-cinemateca",
    "pelicula": "Cobarde",
    "hora": "2027-01-17T13:30:00-05:00",
-   "titulo_original": "",
+   "titulo_original": "Coward",
    "formato": "Sala Capital",
    "idioma": "",
    "clasificacion": "",
@@ -9720,7 +10428,7 @@
    "sala_id": "cine-cinemateca",
    "pelicula": "Cobarde",
    "hora": "2027-01-21T17:00:00-05:00",
-   "titulo_original": "",
+   "titulo_original": "Coward",
    "formato": "Sala Capital",
    "idioma": "",
    "clasificacion": "",
@@ -10788,7 +11496,7 @@
    "sala_id": "cine-cinemateca",
    "pelicula": "Cobarde",
    "hora": "2027-01-31T16:00:00-05:00",
-   "titulo_original": "",
+   "titulo_original": "Coward",
    "formato": "Sala Capital",
    "idioma": "",
    "clasificacion": "",
