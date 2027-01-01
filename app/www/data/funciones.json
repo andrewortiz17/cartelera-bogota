@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-31T13:39:40-05:00",
+ "generado": "2026-12-31T19:18:41-05:00",
  "estado": {
   "cinemark": {
    "funciones": 314,
@@ -14,7 +14,7 @@
    "error": null
   },
   "cinepolis": {
-   "funciones": 289,
+   "funciones": 239,
    "error": null
   },
   "viziona": {
@@ -39,15 +39,15 @@
   }
  },
  "posters": {
-  "Avengers: doomsday": "https://d11w3vv8f1cdqg.cloudfront.net/movies-poster/1793734585929-3_ALTA_APPLEPIE_4DX_1Sht_DigiPrint_.webp",
-  "Jumanji: En el mundo real": "https://dqq1cn0vfegag.cloudfront.net/movies-poster/1793990160731-Poster_.webp",
-  "Submarinitos: viaje": "https://static.cinepolis.com/img/peliculas/54550/1/1/54550.jpg",
-  "Duna: parte tres": "https://d26kspurjdvkkz.cloudfront.net/movies-poster/1795470212449-Poster_2.webp",
   "Jumanji 3": "https://assets.cinemark-core.com/5db771be04daec00076df3f5/vista/movies/6b0046aa0924cd44a7ccc05b/common/jumanji-3-114135-1795185131978",
+  "Avengers: doomsday": "https://d26kspurjdvkkz.cloudfront.net/movies-poster/1793734585929-3_ALTA_APPLEPIE_4DX_1Sht_DigiPrint_.webp",
   "Duna parte 3": "https://score.vizionacines.com/scoreimg/imgpel/310.jpg",
-  "Hechizo: bienvenidos a hexe": "https://d11w3vv8f1cdqg.cloudfront.net/movies-poster/1792605972076-HECHIZO BIENVENIDOS A HEXE_.webp",
+  "Submarinitos: viaje": "https://static.cinepolis.com/img/peliculas/54550/1/1/54550.jpg",
+  "Jumanji: en el mundo real": "https://d26kspurjdvkkz.cloudfront.net/movies-poster/1793990160731-Poster_.webp",
+  "Hechizo: bienvenidos a hexe": "https://d2gok2bmf4ckrg.cloudfront.net/movies-poster/1792605972076-HECHIZO BIENVENIDOS A HEXE_.webp",
+  "Duna: parte tres": "https://dqq1cn0vfegag.cloudfront.net/movies-poster/1795470212449-Poster_2.webp",
   "Tiempos de ilusión": "https://cinemania.com.co/wp-content/uploads/2026/12/tiempos.jpg",
-  "Cobarde": "https://d11w3vv8f1cdqg.cloudfront.net/movies-poster/1795543703559-COWARD_KEY-ART_DIGI_TROOP_ES-LAT_GRID_Proximamente-Cineplex_.webp",
+  "Cobarde": "https://d1h560xa7cmqwq.cloudfront.net/movies-poster/1795543703559-COWARD_KEY-ART_DIGI_TROOP_ES-LAT_GRID_Proximamente-Cineplex_.webp",
   "La nueva focker": "https://cinemania.com.co/wp-content/uploads/2026/11/FOCKER.jpg",
   "¡behemoth!": "https://cinemania.com.co/wp-content/uploads/2026/11/BEHEMOTH.jpg",
   "Maestros del crimen": "https://static.cinepolis.com/img/peliculas/54551/1/1/54551.jpg",
@@ -104,606 +104,6 @@
   "28midbo": "https://cinematecadebogota.gov.co/sites/default/files/styles/poster/public/2026-10/Plantilla%20Poster%20imag%20secundaria%20-%202026-10-28T161119.625.jpg?itok=dvTGfcN8"
  },
  "funciones": [
-  {
-   "sala_id": "cp-hayuelos",
-   "pelicula": "Avengers: doomsday",
-   "hora": "2026-12-31T12:15:00-05:00",
-   "titulo_original": "Avengers: doomsday",
-   "formato": "2D",
-   "idioma": "Doblada",
-   "clasificacion": "A12",
-   "duracion_min": 150,
-   "url_compra": "https://cinepolis.com.co/cartelera/bogota-colombia",
-   "fuente": "cinepolis"
-  },
-  {
-   "sala_id": "cp-mallplaza-nqs",
-   "pelicula": "Jumanji: En el mundo real",
-   "hora": "2026-12-31T12:15:00-05:00",
-   "titulo_original": "Jumanji: open world",
-   "formato": "2D",
-   "idioma": "Doblada",
-   "clasificacion": "A12",
-   "duracion_min": 126,
-   "url_compra": "https://cinepolis.com.co/cartelera/bogota-colombia",
-   "fuente": "cinepolis"
-  },
-  {
-   "sala_id": "cp-hayuelos",
-   "pelicula": "Avengers: doomsday",
-   "hora": "2026-12-31T12:30:00-05:00",
-   "titulo_original": "Avengers: doomsday",
-   "formato": "2D",
-   "idioma": "Doblada",
-   "clasificacion": "A12",
-   "duracion_min": 150,
-   "url_compra": "https://cinepolis.com.co/cartelera/bogota-colombia",
-   "fuente": "cinepolis"
-  },
-  {
-   "sala_id": "cp-mallplaza-nqs",
-   "pelicula": "Avengers: doomsday",
-   "hora": "2026-12-31T12:30:00-05:00",
-   "titulo_original": "Avengers: doomsday",
-   "formato": "2D",
-   "idioma": "Doblada",
-   "clasificacion": "A12",
-   "duracion_min": 150,
-   "url_compra": "https://cinepolis.com.co/cartelera/bogota-colombia",
-   "fuente": "cinepolis"
-  },
-  {
-   "sala_id": "cp-plaza-claro",
-   "pelicula": "Avengers: doomsday",
-   "hora": "2026-12-31T12:30:00-05:00",
-   "titulo_original": "Avengers: doomsday",
-   "formato": "2D",
-   "idioma": "Doblada",
-   "clasificacion": "A12",
-   "duracion_min": 150,
-   "url_compra": "https://cinepolis.com.co/cartelera/bogota-colombia",
-   "fuente": "cinepolis"
-  },
-  {
-   "sala_id": "cp-hayuelos",
-   "pelicula": "Jumanji: En el mundo real",
-   "hora": "2026-12-31T12:45:00-05:00",
-   "titulo_original": "Jumanji: open world",
-   "formato": "2D",
-   "idioma": "Doblada",
-   "clasificacion": "A12",
-   "duracion_min": 126,
-   "url_compra": "https://cinepolis.com.co/cartelera/bogota-colombia",
-   "fuente": "cinepolis"
-  },
-  {
-   "sala_id": "cp-mallplaza-nqs",
-   "pelicula": "Avengers: doomsday",
-   "hora": "2026-12-31T12:45:00-05:00",
-   "titulo_original": "Avengers: doomsday",
-   "formato": "2D",
-   "idioma": "Doblada",
-   "clasificacion": "A12",
-   "duracion_min": 150,
-   "url_compra": "https://cinepolis.com.co/cartelera/bogota-colombia",
-   "fuente": "cinepolis"
-  },
-  {
-   "sala_id": "cp-mallplaza-nqs",
-   "pelicula": "Jumanji: En el mundo real",
-   "hora": "2026-12-31T13:00:00-05:00",
-   "titulo_original": "Jumanji: open world",
-   "formato": "2D",
-   "idioma": "Doblada",
-   "clasificacion": "A12",
-   "duracion_min": 126,
-   "url_compra": "https://cinepolis.com.co/cartelera/bogota-colombia",
-   "fuente": "cinepolis"
-  },
-  {
-   "sala_id": "cp-diverplaza",
-   "pelicula": "Avengers: doomsday",
-   "hora": "2026-12-31T13:20:00-05:00",
-   "titulo_original": "Avengers: doomsday",
-   "formato": "2D",
-   "idioma": "Doblada",
-   "clasificacion": "A12",
-   "duracion_min": 150,
-   "url_compra": "https://cinepolis.com.co/cartelera/bogota-colombia",
-   "fuente": "cinepolis"
-  },
-  {
-   "sala_id": "cp-plaza-claro",
-   "pelicula": "Avengers: doomsday",
-   "hora": "2026-12-31T13:20:00-05:00",
-   "titulo_original": "Avengers: doomsday",
-   "formato": "2D",
-   "idioma": "Subtitulada",
-   "clasificacion": "A12",
-   "duracion_min": 150,
-   "url_compra": "https://cinepolis.com.co/cartelera/bogota-colombia",
-   "fuente": "cinepolis"
-  },
-  {
-   "sala_id": "cp-hayuelos",
-   "pelicula": "Jumanji: En el mundo real",
-   "hora": "2026-12-31T13:30:00-05:00",
-   "titulo_original": "Jumanji: open world",
-   "formato": "2D",
-   "idioma": "Doblada",
-   "clasificacion": "A12",
-   "duracion_min": 126,
-   "url_compra": "https://cinepolis.com.co/cartelera/bogota-colombia",
-   "fuente": "cinepolis"
-  },
-  {
-   "sala_id": "cp-mallplaza-nqs",
-   "pelicula": "Jumanji: En el mundo real",
-   "hora": "2026-12-31T13:30:00-05:00",
-   "titulo_original": "Jumanji: open world",
-   "formato": "2D",
-   "idioma": "Doblada",
-   "clasificacion": "A12",
-   "duracion_min": 126,
-   "url_compra": "https://cinepolis.com.co/cartelera/bogota-colombia",
-   "fuente": "cinepolis"
-  },
-  {
-   "sala_id": "cp-plaza-claro",
-   "pelicula": "Jumanji: En el mundo real",
-   "hora": "2026-12-31T13:40:00-05:00",
-   "titulo_original": "Jumanji: open world",
-   "formato": "2D",
-   "idioma": "Doblada",
-   "clasificacion": "A12",
-   "duracion_min": 126,
-   "url_compra": "https://cinepolis.com.co/cartelera/bogota-colombia",
-   "fuente": "cinepolis"
-  },
-  {
-   "sala_id": "cp-hayuelos",
-   "pelicula": "Submarinitos: viaje",
-   "hora": "2026-12-31T13:45:00-05:00",
-   "titulo_original": "",
-   "formato": "2D",
-   "idioma": "Doblada",
-   "clasificacion": "A7",
-   "duracion_min": 86,
-   "url_compra": "https://cinepolis.com.co/cartelera/bogota-colombia",
-   "fuente": "cinepolis"
-  },
-  {
-   "sala_id": "cp-diverplaza",
-   "pelicula": "Avengers: doomsday",
-   "hora": "2026-12-31T13:50:00-05:00",
-   "titulo_original": "Avengers: doomsday",
-   "formato": "2D",
-   "idioma": "Doblada",
-   "clasificacion": "A12",
-   "duracion_min": 150,
-   "url_compra": "https://cinepolis.com.co/cartelera/bogota-colombia",
-   "fuente": "cinepolis"
-  },
-  {
-   "sala_id": "cp-diverplaza",
-   "pelicula": "Jumanji: En el mundo real",
-   "hora": "2026-12-31T14:00:00-05:00",
-   "titulo_original": "Jumanji: open world",
-   "formato": "2D",
-   "idioma": "Doblada",
-   "clasificacion": "A12",
-   "duracion_min": 126,
-   "url_compra": "https://cinepolis.com.co/cartelera/bogota-colombia",
-   "fuente": "cinepolis"
-  },
-  {
-   "sala_id": "cp-hayuelos",
-   "pelicula": "Jumanji: En el mundo real",
-   "hora": "2026-12-31T14:00:00-05:00",
-   "titulo_original": "Jumanji: open world",
-   "formato": "2D",
-   "idioma": "Doblada",
-   "clasificacion": "A12",
-   "duracion_min": 126,
-   "url_compra": "https://cinepolis.com.co/cartelera/bogota-colombia",
-   "fuente": "cinepolis"
-  },
-  {
-   "sala_id": "cp-mallplaza-nqs",
-   "pelicula": "Jumanji: En el mundo real",
-   "hora": "2026-12-31T14:00:00-05:00",
-   "titulo_original": "Jumanji: open world",
-   "formato": "2D",
-   "idioma": "Doblada",
-   "clasificacion": "A12",
-   "duracion_min": 126,
-   "url_compra": "https://cinepolis.com.co/cartelera/bogota-colombia",
-   "fuente": "cinepolis"
-  },
-  {
-   "sala_id": "cp-diverplaza",
-   "pelicula": "Avengers: doomsday",
-   "hora": "2026-12-31T14:20:00-05:00",
-   "titulo_original": "Avengers: doomsday",
-   "formato": "2D",
-   "idioma": "Doblada",
-   "clasificacion": "A12",
-   "duracion_min": 150,
-   "url_compra": "https://cinepolis.com.co/cartelera/bogota-colombia",
-   "fuente": "cinepolis"
-  },
-  {
-   "sala_id": "cp-hayuelos",
-   "pelicula": "Avengers: doomsday",
-   "hora": "2026-12-31T14:30:00-05:00",
-   "titulo_original": "Avengers: doomsday",
-   "formato": "2D",
-   "idioma": "Doblada",
-   "clasificacion": "A12",
-   "duracion_min": 150,
-   "url_compra": "https://cinepolis.com.co/cartelera/bogota-colombia",
-   "fuente": "cinepolis"
-  },
-  {
-   "sala_id": "cp-mallplaza-nqs",
-   "pelicula": "Avengers: doomsday",
-   "hora": "2026-12-31T14:30:00-05:00",
-   "titulo_original": "Avengers: doomsday",
-   "formato": "2D",
-   "idioma": "Subtitulada",
-   "clasificacion": "A12",
-   "duracion_min": 150,
-   "url_compra": "https://cinepolis.com.co/cartelera/bogota-colombia",
-   "fuente": "cinepolis"
-  },
-  {
-   "sala_id": "cp-plaza-claro",
-   "pelicula": "Avengers: doomsday",
-   "hora": "2026-12-31T14:30:00-05:00",
-   "titulo_original": "Avengers: doomsday",
-   "formato": "IFV",
-   "idioma": "Doblada",
-   "clasificacion": "A12",
-   "duracion_min": 150,
-   "url_compra": "https://cinepolis.com.co/cartelera/bogota-colombia",
-   "fuente": "cinepolis"
-  },
-  {
-   "sala_id": "cp-diverplaza",
-   "pelicula": "Avengers: doomsday",
-   "hora": "2026-12-31T15:00:00-05:00",
-   "titulo_original": "Avengers: doomsday",
-   "formato": "2D",
-   "idioma": "Doblada",
-   "clasificacion": "A12",
-   "duracion_min": 150,
-   "url_compra": "https://cinepolis.com.co/cartelera/bogota-colombia",
-   "fuente": "cinepolis"
-  },
-  {
-   "sala_id": "cp-hayuelos",
-   "pelicula": "Avengers: doomsday",
-   "hora": "2026-12-31T15:00:00-05:00",
-   "titulo_original": "Avengers: doomsday",
-   "formato": "3D",
-   "idioma": "Doblada",
-   "clasificacion": "A12",
-   "duracion_min": 150,
-   "url_compra": "https://cinepolis.com.co/cartelera/bogota-colombia",
-   "fuente": "cinepolis"
-  },
-  {
-   "sala_id": "cp-mallplaza-nqs",
-   "pelicula": "Jumanji: En el mundo real",
-   "hora": "2026-12-31T15:00:00-05:00",
-   "titulo_original": "Jumanji: open world",
-   "formato": "2D",
-   "idioma": "Doblada",
-   "clasificacion": "A12",
-   "duracion_min": 126,
-   "url_compra": "https://cinepolis.com.co/cartelera/bogota-colombia",
-   "fuente": "cinepolis"
-  },
-  {
-   "sala_id": "cp-plaza-claro",
-   "pelicula": "Jumanji: En el mundo real",
-   "hora": "2026-12-31T15:00:00-05:00",
-   "titulo_original": "Jumanji: open world",
-   "formato": "2D",
-   "idioma": "Doblada",
-   "clasificacion": "A12",
-   "duracion_min": 126,
-   "url_compra": "https://cinepolis.com.co/cartelera/bogota-colombia",
-   "fuente": "cinepolis"
-  },
-  {
-   "sala_id": "cp-diverplaza",
-   "pelicula": "Jumanji: En el mundo real",
-   "hora": "2026-12-31T15:10:00-05:00",
-   "titulo_original": "Jumanji: open world",
-   "formato": "2D",
-   "idioma": "Doblada",
-   "clasificacion": "A12",
-   "duracion_min": 126,
-   "url_compra": "https://cinepolis.com.co/cartelera/bogota-colombia",
-   "fuente": "cinepolis"
-  },
-  {
-   "sala_id": "cp-mallplaza-nqs",
-   "pelicula": "Avengers: doomsday",
-   "hora": "2026-12-31T15:20:00-05:00",
-   "titulo_original": "Avengers: doomsday",
-   "formato": "2D",
-   "idioma": "Doblada",
-   "clasificacion": "A12",
-   "duracion_min": 150,
-   "url_compra": "https://cinepolis.com.co/cartelera/bogota-colombia",
-   "fuente": "cinepolis"
-  },
-  {
-   "sala_id": "cp-plaza-claro",
-   "pelicula": "Avengers: doomsday",
-   "hora": "2026-12-31T15:20:00-05:00",
-   "titulo_original": "Avengers: doomsday",
-   "formato": "3D",
-   "idioma": "Doblada",
-   "clasificacion": "A12",
-   "duracion_min": 150,
-   "url_compra": "https://cinepolis.com.co/cartelera/bogota-colombia",
-   "fuente": "cinepolis"
-  },
-  {
-   "sala_id": "cp-diverplaza",
-   "pelicula": "Avengers: doomsday",
-   "hora": "2026-12-31T15:30:00-05:00",
-   "titulo_original": "Avengers: doomsday",
-   "formato": "2D",
-   "idioma": "Doblada",
-   "clasificacion": "A12",
-   "duracion_min": 150,
-   "url_compra": "https://cinepolis.com.co/cartelera/bogota-colombia",
-   "fuente": "cinepolis"
-  },
-  {
-   "sala_id": "cp-hayuelos",
-   "pelicula": "Avengers: doomsday",
-   "hora": "2026-12-31T15:30:00-05:00",
-   "titulo_original": "Avengers: doomsday",
-   "formato": "2D",
-   "idioma": "Doblada",
-   "clasificacion": "A12",
-   "duracion_min": 150,
-   "url_compra": "https://cinepolis.com.co/cartelera/bogota-colombia",
-   "fuente": "cinepolis"
-  },
-  {
-   "sala_id": "cp-mallplaza-nqs",
-   "pelicula": "Duna: parte tres",
-   "hora": "2026-12-31T15:40:00-05:00",
-   "titulo_original": "Dune: part three",
-   "formato": "2D",
-   "idioma": "Doblada",
-   "clasificacion": "A12",
-   "duracion_min": 150,
-   "url_compra": "https://cinepolis.com.co/cartelera/bogota-colombia",
-   "fuente": "cinepolis"
-  },
-  {
-   "sala_id": "cp-plaza-claro",
-   "pelicula": "Avengers: doomsday",
-   "hora": "2026-12-31T15:40:00-05:00",
-   "titulo_original": "Avengers: doomsday",
-   "formato": "2D",
-   "idioma": "Doblada",
-   "clasificacion": "A12",
-   "duracion_min": 150,
-   "url_compra": "https://cinepolis.com.co/cartelera/bogota-colombia",
-   "fuente": "cinepolis"
-  },
-  {
-   "sala_id": "cp-hayuelos",
-   "pelicula": "Avengers: doomsday",
-   "hora": "2026-12-31T15:45:00-05:00",
-   "titulo_original": "Avengers: doomsday",
-   "formato": "2D",
-   "idioma": "Doblada",
-   "clasificacion": "A12",
-   "duracion_min": 150,
-   "url_compra": "https://cinepolis.com.co/cartelera/bogota-colombia",
-   "fuente": "cinepolis"
-  },
-  {
-   "sala_id": "cp-diverplaza",
-   "pelicula": "Avengers: doomsday",
-   "hora": "2026-12-31T16:00:00-05:00",
-   "titulo_original": "Avengers: doomsday",
-   "formato": "3D",
-   "idioma": "Doblada",
-   "clasificacion": "A12",
-   "duracion_min": 150,
-   "url_compra": "https://cinepolis.com.co/cartelera/bogota-colombia",
-   "fuente": "cinepolis"
-  },
-  {
-   "sala_id": "cp-hayuelos",
-   "pelicula": "Avengers: doomsday",
-   "hora": "2026-12-31T16:00:00-05:00",
-   "titulo_original": "Avengers: doomsday",
-   "formato": "2D",
-   "idioma": "Doblada",
-   "clasificacion": "A12",
-   "duracion_min": 150,
-   "url_compra": "https://cinepolis.com.co/cartelera/bogota-colombia",
-   "fuente": "cinepolis"
-  },
-  {
-   "sala_id": "cp-mallplaza-nqs",
-   "pelicula": "Avengers: doomsday",
-   "hora": "2026-12-31T16:00:00-05:00",
-   "titulo_original": "Avengers: doomsday",
-   "formato": "2D",
-   "idioma": "Doblada",
-   "clasificacion": "A12",
-   "duracion_min": 150,
-   "url_compra": "https://cinepolis.com.co/cartelera/bogota-colombia",
-   "fuente": "cinepolis"
-  },
-  {
-   "sala_id": "cp-plaza-claro",
-   "pelicula": "Avengers: doomsday",
-   "hora": "2026-12-31T16:00:00-05:00",
-   "titulo_original": "Avengers: doomsday",
-   "formato": "2D",
-   "idioma": "Doblada",
-   "clasificacion": "A12",
-   "duracion_min": 150,
-   "url_compra": "https://cinepolis.com.co/cartelera/bogota-colombia",
-   "fuente": "cinepolis"
-  },
-  {
-   "sala_id": "cp-hayuelos",
-   "pelicula": "Duna: parte tres",
-   "hora": "2026-12-31T16:15:00-05:00",
-   "titulo_original": "Dune: part three",
-   "formato": "2D",
-   "idioma": "Doblada",
-   "clasificacion": "A12",
-   "duracion_min": 150,
-   "url_compra": "https://cinepolis.com.co/cartelera/bogota-colombia",
-   "fuente": "cinepolis"
-  },
-  {
-   "sala_id": "cp-diverplaza",
-   "pelicula": "Jumanji: En el mundo real",
-   "hora": "2026-12-31T16:20:00-05:00",
-   "titulo_original": "Jumanji: open world",
-   "formato": "2D",
-   "idioma": "Doblada",
-   "clasificacion": "A12",
-   "duracion_min": 126,
-   "url_compra": "https://cinepolis.com.co/cartelera/bogota-colombia",
-   "fuente": "cinepolis"
-  },
-  {
-   "sala_id": "cp-mallplaza-nqs",
-   "pelicula": "Avengers: doomsday",
-   "hora": "2026-12-31T16:20:00-05:00",
-   "titulo_original": "Avengers: doomsday",
-   "formato": "2D",
-   "idioma": "Doblada",
-   "clasificacion": "A12",
-   "duracion_min": 150,
-   "url_compra": "https://cinepolis.com.co/cartelera/bogota-colombia",
-   "fuente": "cinepolis"
-  },
-  {
-   "sala_id": "cp-hayuelos",
-   "pelicula": "Jumanji: En el mundo real",
-   "hora": "2026-12-31T16:30:00-05:00",
-   "titulo_original": "Jumanji: open world",
-   "formato": "2D",
-   "idioma": "Doblada",
-   "clasificacion": "A12",
-   "duracion_min": 126,
-   "url_compra": "https://cinepolis.com.co/cartelera/bogota-colombia",
-   "fuente": "cinepolis"
-  },
-  {
-   "sala_id": "cp-diverplaza",
-   "pelicula": "Avengers: doomsday",
-   "hora": "2026-12-31T16:40:00-05:00",
-   "titulo_original": "Avengers: doomsday",
-   "formato": "2D",
-   "idioma": "Doblada",
-   "clasificacion": "A12",
-   "duracion_min": 150,
-   "url_compra": "https://cinepolis.com.co/cartelera/bogota-colombia",
-   "fuente": "cinepolis"
-  },
-  {
-   "sala_id": "cp-mallplaza-nqs",
-   "pelicula": "Jumanji: En el mundo real",
-   "hora": "2026-12-31T16:40:00-05:00",
-   "titulo_original": "Jumanji: open world",
-   "formato": "2D",
-   "idioma": "Doblada",
-   "clasificacion": "A12",
-   "duracion_min": 126,
-   "url_compra": "https://cinepolis.com.co/cartelera/bogota-colombia",
-   "fuente": "cinepolis"
-  },
-  {
-   "sala_id": "cp-hayuelos",
-   "pelicula": "Jumanji: En el mundo real",
-   "hora": "2026-12-31T16:45:00-05:00",
-   "titulo_original": "Jumanji: open world",
-   "formato": "2D",
-   "idioma": "Doblada",
-   "clasificacion": "A12",
-   "duracion_min": 126,
-   "url_compra": "https://cinepolis.com.co/cartelera/bogota-colombia",
-   "fuente": "cinepolis"
-  },
-  {
-   "sala_id": "cp-diverplaza",
-   "pelicula": "Jumanji: En el mundo real",
-   "hora": "2026-12-31T17:00:00-05:00",
-   "titulo_original": "Jumanji: open world",
-   "formato": "2D",
-   "idioma": "Doblada",
-   "clasificacion": "A12",
-   "duracion_min": 126,
-   "url_compra": "https://cinepolis.com.co/cartelera/bogota-colombia",
-   "fuente": "cinepolis"
-  },
-  {
-   "sala_id": "cp-hayuelos",
-   "pelicula": "Jumanji: En el mundo real",
-   "hora": "2026-12-31T17:00:00-05:00",
-   "titulo_original": "Jumanji: open world",
-   "formato": "2D",
-   "idioma": "Doblada",
-   "clasificacion": "A12",
-   "duracion_min": 126,
-   "url_compra": "https://cinepolis.com.co/cartelera/bogota-colombia",
-   "fuente": "cinepolis"
-  },
-  {
-   "sala_id": "cp-mallplaza-nqs",
-   "pelicula": "Avengers: doomsday",
-   "hora": "2026-12-31T17:00:00-05:00",
-   "titulo_original": "Avengers: doomsday",
-   "formato": "3D",
-   "idioma": "Doblada",
-   "clasificacion": "A12",
-   "duracion_min": 150,
-   "url_compra": "https://cinepolis.com.co/cartelera/bogota-colombia",
-   "fuente": "cinepolis"
-  },
-  {
-   "sala_id": "cp-plaza-claro",
-   "pelicula": "Jumanji: En el mundo real",
-   "hora": "2026-12-31T17:00:00-05:00",
-   "titulo_original": "Jumanji: open world",
-   "formato": "2D",
-   "idioma": "Doblada",
-   "clasificacion": "A12",
-   "duracion_min": 126,
-   "url_compra": "https://cinepolis.com.co/cartelera/bogota-colombia",
-   "fuente": "cinepolis"
-  },
-  {
-   "sala_id": "cp-diverplaza",
-   "pelicula": "Avengers: doomsday",
-   "hora": "2026-12-31T17:10:00-05:00",
-   "titulo_original": "Avengers: doomsday",
-   "formato": "2D",
-   "idioma": "Doblada",
-   "clasificacion": "A12",
-   "duracion_min": 150,
-   "url_compra": "https://cinepolis.com.co/cartelera/bogota-colombia",
-   "fuente": "cinepolis"
-  },
   {
    "sala_id": "cm-atlantis",
    "pelicula": "Jumanji 3",
@@ -1042,7 +442,7 @@
   },
   {
    "sala_id": "vz-eden",
-   "pelicula": "Jumanji: En el mundo real",
+   "pelicula": "Jumanji: en el mundo real",
    "hora": "2027-01-01T10:50:00-05:00",
    "titulo_original": "Jumanji: open world",
    "formato": "2D Ge Y Vip",
@@ -1390,7 +790,7 @@
   },
   {
    "sala_id": "rf-altavista",
-   "pelicula": "Jumanji: En el mundo real",
+   "pelicula": "Jumanji: en el mundo real",
    "hora": "2027-01-01T11:40:00-05:00",
    "titulo_original": "Jumanji: open world",
    "formato": "2D",
@@ -1402,7 +802,7 @@
   },
   {
    "sala_id": "rf-villa-del-rio",
-   "pelicula": "Jumanji: En el mundo real",
+   "pelicula": "Jumanji: en el mundo real",
    "hora": "2027-01-01T11:40:00-05:00",
    "titulo_original": "Jumanji: open world",
    "formato": "2D",
@@ -1426,7 +826,7 @@
   },
   {
    "sala_id": "vz-eden",
-   "pelicula": "Jumanji: En el mundo real",
+   "pelicula": "Jumanji: en el mundo real",
    "hora": "2027-01-01T11:45:00-05:00",
    "titulo_original": "Jumanji: open world",
    "formato": "2D General",
@@ -1510,7 +910,7 @@
   },
   {
    "sala_id": "rf-americas",
-   "pelicula": "Jumanji: En el mundo real",
+   "pelicula": "Jumanji: en el mundo real",
    "hora": "2027-01-01T12:00:00-05:00",
    "titulo_original": "Jumanji: open world",
    "formato": "2D",
@@ -1618,7 +1018,7 @@
   },
   {
    "sala_id": "cp-mallplaza-nqs",
-   "pelicula": "Jumanji: En el mundo real",
+   "pelicula": "Jumanji: en el mundo real",
    "hora": "2027-01-01T12:20:00-05:00",
    "titulo_original": "Jumanji: open world",
    "formato": "2D",
@@ -1630,7 +1030,7 @@
   },
   {
    "sala_id": "rf-altavista",
-   "pelicula": "Jumanji: En el mundo real",
+   "pelicula": "Jumanji: en el mundo real",
    "hora": "2027-01-01T12:20:00-05:00",
    "titulo_original": "Jumanji: open world",
    "formato": "2D",
@@ -1642,7 +1042,7 @@
   },
   {
    "sala_id": "rf-milenio",
-   "pelicula": "Jumanji: En el mundo real",
+   "pelicula": "Jumanji: en el mundo real",
    "hora": "2027-01-01T12:20:00-05:00",
    "titulo_original": "Jumanji: open world",
    "formato": "2D",
@@ -1666,7 +1066,7 @@
   },
   {
    "sala_id": "rf-villa-del-rio",
-   "pelicula": "Jumanji: En el mundo real",
+   "pelicula": "Jumanji: en el mundo real",
    "hora": "2027-01-01T12:20:00-05:00",
    "titulo_original": "Jumanji: open world",
    "formato": "2D",
@@ -1702,7 +1102,7 @@
   },
   {
    "sala_id": "cp-hayuelos",
-   "pelicula": "Jumanji: En el mundo real",
+   "pelicula": "Jumanji: en el mundo real",
    "hora": "2027-01-01T12:30:00-05:00",
    "titulo_original": "Jumanji: open world",
    "formato": "2D",
@@ -1714,7 +1114,7 @@
   },
   {
    "sala_id": "cp-mallplaza-nqs",
-   "pelicula": "Jumanji: En el mundo real",
+   "pelicula": "Jumanji: en el mundo real",
    "hora": "2027-01-01T12:30:00-05:00",
    "titulo_original": "Jumanji: open world",
    "formato": "2D",
@@ -1810,7 +1210,7 @@
   },
   {
    "sala_id": "rf-americas",
-   "pelicula": "Jumanji: En el mundo real",
+   "pelicula": "Jumanji: en el mundo real",
    "hora": "2027-01-01T12:40:00-05:00",
    "titulo_original": "Jumanji: open world",
    "formato": "2D",
@@ -1834,7 +1234,7 @@
   },
   {
    "sala_id": "vz-eden",
-   "pelicula": "Jumanji: En el mundo real",
+   "pelicula": "Jumanji: en el mundo real",
    "hora": "2027-01-01T12:40:00-05:00",
    "titulo_original": "Jumanji: open world",
    "formato": "2D General",
@@ -1918,7 +1318,7 @@
   },
   {
    "sala_id": "cp-mallplaza-nqs",
-   "pelicula": "Jumanji: En el mundo real",
+   "pelicula": "Jumanji: en el mundo real",
    "hora": "2027-01-01T13:00:00-05:00",
    "titulo_original": "Jumanji: open world",
    "formato": "2D",
@@ -1942,7 +1342,7 @@
   },
   {
    "sala_id": "rf-san-rafael",
-   "pelicula": "Jumanji: En el mundo real",
+   "pelicula": "Jumanji: en el mundo real",
    "hora": "2027-01-01T13:00:00-05:00",
    "titulo_original": "Jumanji: open world",
    "formato": "2D",
@@ -1990,7 +1390,7 @@
   },
   {
    "sala_id": "cp-diverplaza",
-   "pelicula": "Jumanji: En el mundo real",
+   "pelicula": "Jumanji: en el mundo real",
    "hora": "2027-01-01T13:05:00-05:00",
    "titulo_original": "Jumanji: open world",
    "formato": "2D",
@@ -2014,7 +1414,7 @@
   },
   {
    "sala_id": "rf-altavista",
-   "pelicula": "Jumanji: En el mundo real",
+   "pelicula": "Jumanji: en el mundo real",
    "hora": "2027-01-01T13:10:00-05:00",
    "titulo_original": "Jumanji: open world",
    "formato": "2D",
@@ -2026,7 +1426,7 @@
   },
   {
    "sala_id": "rf-milenio",
-   "pelicula": "Jumanji: En el mundo real",
+   "pelicula": "Jumanji: en el mundo real",
    "hora": "2027-01-01T13:10:00-05:00",
    "titulo_original": "Jumanji: open world",
    "formato": "2D",
@@ -2038,7 +1438,7 @@
   },
   {
    "sala_id": "rf-villa-del-rio",
-   "pelicula": "Jumanji: En el mundo real",
+   "pelicula": "Jumanji: en el mundo real",
    "hora": "2027-01-01T13:10:00-05:00",
    "titulo_original": "Jumanji: open world",
    "formato": "2D",
@@ -2062,7 +1462,7 @@
   },
   {
    "sala_id": "cp-hayuelos",
-   "pelicula": "Jumanji: En el mundo real",
+   "pelicula": "Jumanji: en el mundo real",
    "hora": "2027-01-01T13:15:00-05:00",
    "titulo_original": "Jumanji: open world",
    "formato": "2D",
@@ -2146,7 +1546,7 @@
   },
   {
    "sala_id": "rf-americas",
-   "pelicula": "Jumanji: En el mundo real",
+   "pelicula": "Jumanji: en el mundo real",
    "hora": "2027-01-01T13:20:00-05:00",
    "titulo_original": "Jumanji: open world",
    "formato": "2D",
@@ -2170,7 +1570,7 @@
   },
   {
    "sala_id": "vz-eden",
-   "pelicula": "Jumanji: En el mundo real",
+   "pelicula": "Jumanji: en el mundo real",
    "hora": "2027-01-01T13:30:00-05:00",
    "titulo_original": "Jumanji: open world",
    "formato": "2D Ge Y Vip",
@@ -2194,7 +1594,7 @@
   },
   {
    "sala_id": "cp-diverplaza",
-   "pelicula": "Jumanji: En el mundo real",
+   "pelicula": "Jumanji: en el mundo real",
    "hora": "2027-01-01T13:35:00-05:00",
    "titulo_original": "Jumanji: open world",
    "formato": "2D",
@@ -2230,7 +1630,7 @@
   },
   {
    "sala_id": "cp-mallplaza-nqs",
-   "pelicula": "Jumanji: En el mundo real",
+   "pelicula": "Jumanji: en el mundo real",
    "hora": "2027-01-01T13:40:00-05:00",
    "titulo_original": "Jumanji: open world",
    "formato": "2D",
@@ -2242,7 +1642,7 @@
   },
   {
    "sala_id": "cp-plaza-claro",
-   "pelicula": "Jumanji: En el mundo real",
+   "pelicula": "Jumanji: en el mundo real",
    "hora": "2027-01-01T13:40:00-05:00",
    "titulo_original": "Jumanji: open world",
    "formato": "2D",
@@ -2290,7 +1690,7 @@
   },
   {
    "sala_id": "cp-hayuelos",
-   "pelicula": "Jumanji: En el mundo real",
+   "pelicula": "Jumanji: en el mundo real",
    "hora": "2027-01-01T13:45:00-05:00",
    "titulo_original": "Jumanji: open world",
    "formato": "2D",
@@ -2338,7 +1738,7 @@
   },
   {
    "sala_id": "rf-milenio",
-   "pelicula": "Jumanji: En el mundo real",
+   "pelicula": "Jumanji: en el mundo real",
    "hora": "2027-01-01T13:50:00-05:00",
    "titulo_original": "Jumanji: open world",
    "formato": "2D",
@@ -2470,7 +1870,7 @@
   },
   {
    "sala_id": "cp-diverplaza",
-   "pelicula": "Jumanji: En el mundo real",
+   "pelicula": "Jumanji: en el mundo real",
    "hora": "2027-01-01T14:10:00-05:00",
    "titulo_original": "Jumanji: open world",
    "formato": "2D",
@@ -2542,7 +1942,7 @@
   },
   {
    "sala_id": "cp-hayuelos",
-   "pelicula": "Jumanji: En el mundo real",
+   "pelicula": "Jumanji: en el mundo real",
    "hora": "2027-01-01T14:15:00-05:00",
    "titulo_original": "Jumanji: open world",
    "formato": "2D",
@@ -2602,7 +2002,7 @@
   },
   {
    "sala_id": "vz-eden",
-   "pelicula": "Jumanji: En el mundo real",
+   "pelicula": "Jumanji: en el mundo real",
    "hora": "2027-01-01T14:25:00-05:00",
    "titulo_original": "Jumanji: open world",
    "formato": "2D General",
@@ -2698,7 +2098,7 @@
   },
   {
    "sala_id": "rf-villa-del-rio",
-   "pelicula": "Jumanji: En el mundo real",
+   "pelicula": "Jumanji: en el mundo real",
    "hora": "2027-01-01T14:30:00-05:00",
    "titulo_original": "Jumanji: open world",
    "formato": "2D",
@@ -2770,7 +2170,7 @@
   },
   {
    "sala_id": "rf-san-rafael",
-   "pelicula": "Jumanji: En el mundo real",
+   "pelicula": "Jumanji: en el mundo real",
    "hora": "2027-01-01T14:40:00-05:00",
    "titulo_original": "Jumanji: open world",
    "formato": "2D",
@@ -2854,7 +2254,7 @@
   },
   {
    "sala_id": "rf-americas",
-   "pelicula": "Jumanji: En el mundo real",
+   "pelicula": "Jumanji: en el mundo real",
    "hora": "2027-01-01T14:50:00-05:00",
    "titulo_original": "Jumanji: open world",
    "formato": "2D",
@@ -2902,7 +2302,7 @@
   },
   {
    "sala_id": "cp-diverplaza",
-   "pelicula": "Jumanji: En el mundo real",
+   "pelicula": "Jumanji: en el mundo real",
    "hora": "2027-01-01T14:55:00-05:00",
    "titulo_original": "Jumanji: open world",
    "formato": "2D",
@@ -2950,7 +2350,7 @@
   },
   {
    "sala_id": "cp-plaza-claro",
-   "pelicula": "Jumanji: En el mundo real",
+   "pelicula": "Jumanji: en el mundo real",
    "hora": "2027-01-01T15:00:00-05:00",
    "titulo_original": "Jumanji: open world",
    "formato": "2D",
@@ -3082,7 +2482,7 @@
   },
   {
    "sala_id": "rf-altavista",
-   "pelicula": "Jumanji: En el mundo real",
+   "pelicula": "Jumanji: en el mundo real",
    "hora": "2027-01-01T15:10:00-05:00",
    "titulo_original": "Jumanji: open world",
    "formato": "2D",
@@ -3106,7 +2506,7 @@
   },
   {
    "sala_id": "rf-milenio",
-   "pelicula": "Jumanji: En el mundo real",
+   "pelicula": "Jumanji: en el mundo real",
    "hora": "2027-01-01T15:10:00-05:00",
    "titulo_original": "Jumanji: open world",
    "formato": "2D",
@@ -3118,7 +2518,7 @@
   },
   {
    "sala_id": "rf-villa-del-rio",
-   "pelicula": "Jumanji: En el mundo real",
+   "pelicula": "Jumanji: en el mundo real",
    "hora": "2027-01-01T15:10:00-05:00",
    "titulo_original": "Jumanji: open world",
    "formato": "2D",
@@ -3166,7 +2566,7 @@
   },
   {
    "sala_id": "vz-eden",
-   "pelicula": "Jumanji: En el mundo real",
+   "pelicula": "Jumanji: en el mundo real",
    "hora": "2027-01-01T15:15:00-05:00",
    "titulo_original": "Jumanji: open world",
    "formato": "2D General",
@@ -3202,7 +2602,7 @@
   },
   {
    "sala_id": "cp-mallplaza-nqs",
-   "pelicula": "Jumanji: En el mundo real",
+   "pelicula": "Jumanji: en el mundo real",
    "hora": "2027-01-01T15:20:00-05:00",
    "titulo_original": "Jumanji: open world",
    "formato": "2D",
@@ -3286,7 +2686,7 @@
   },
   {
    "sala_id": "cp-hayuelos",
-   "pelicula": "Jumanji: En el mundo real",
+   "pelicula": "Jumanji: en el mundo real",
    "hora": "2027-01-01T15:30:00-05:00",
    "titulo_original": "Jumanji: open world",
    "formato": "2D",
@@ -3298,7 +2698,7 @@
   },
   {
    "sala_id": "rf-americas",
-   "pelicula": "Jumanji: En el mundo real",
+   "pelicula": "Jumanji: en el mundo real",
    "hora": "2027-01-01T15:30:00-05:00",
    "titulo_original": "Jumanji: open world",
    "formato": "2D",
@@ -3430,7 +2830,7 @@
   },
   {
    "sala_id": "cp-mallplaza-nqs",
-   "pelicula": "Jumanji: En el mundo real",
+   "pelicula": "Jumanji: en el mundo real",
    "hora": "2027-01-01T15:50:00-05:00",
    "titulo_original": "Jumanji: open world",
    "formato": "2D",
@@ -3454,7 +2854,7 @@
   },
   {
    "sala_id": "rf-san-rafael",
-   "pelicula": "Jumanji: En el mundo real",
+   "pelicula": "Jumanji: en el mundo real",
    "hora": "2027-01-01T15:50:00-05:00",
    "titulo_original": "Jumanji: open world",
    "formato": "2D",
@@ -3478,7 +2878,7 @@
   },
   {
    "sala_id": "cp-diverplaza",
-   "pelicula": "Jumanji: En el mundo real",
+   "pelicula": "Jumanji: en el mundo real",
    "hora": "2027-01-01T15:55:00-05:00",
    "titulo_original": "Jumanji: open world",
    "formato": "2D",
@@ -3538,7 +2938,7 @@
   },
   {
    "sala_id": "rf-altavista",
-   "pelicula": "Jumanji: En el mundo real",
+   "pelicula": "Jumanji: en el mundo real",
    "hora": "2027-01-01T16:00:00-05:00",
    "titulo_original": "Jumanji: open world",
    "formato": "2D",
@@ -3550,7 +2950,7 @@
   },
   {
    "sala_id": "rf-milenio",
-   "pelicula": "Jumanji: En el mundo real",
+   "pelicula": "Jumanji: en el mundo real",
    "hora": "2027-01-01T16:00:00-05:00",
    "titulo_original": "Jumanji: open world",
    "formato": "2D",
@@ -3562,7 +2962,7 @@
   },
   {
    "sala_id": "rf-villa-del-rio",
-   "pelicula": "Jumanji: En el mundo real",
+   "pelicula": "Jumanji: en el mundo real",
    "hora": "2027-01-01T16:00:00-05:00",
    "titulo_original": "Jumanji: open world",
    "formato": "2D",
@@ -3658,7 +3058,7 @@
   },
   {
    "sala_id": "rf-americas",
-   "pelicula": "Jumanji: En el mundo real",
+   "pelicula": "Jumanji: en el mundo real",
    "hora": "2027-01-01T16:10:00-05:00",
    "titulo_original": "Jumanji: open world",
    "formato": "2D",
@@ -3682,7 +3082,7 @@
   },
   {
    "sala_id": "vz-eden",
-   "pelicula": "Jumanji: En el mundo real",
+   "pelicula": "Jumanji: en el mundo real",
    "hora": "2027-01-01T16:10:00-05:00",
    "titulo_original": "Jumanji: open world",
    "formato": "2D Ge Y Vip",
@@ -3694,7 +3094,7 @@
   },
   {
    "sala_id": "cp-hayuelos",
-   "pelicula": "Jumanji: En el mundo real",
+   "pelicula": "Jumanji: en el mundo real",
    "hora": "2027-01-01T16:15:00-05:00",
    "titulo_original": "Jumanji: open world",
    "formato": "2D",
@@ -3742,7 +3142,7 @@
   },
   {
    "sala_id": "cp-diverplaza",
-   "pelicula": "Jumanji: En el mundo real",
+   "pelicula": "Jumanji: en el mundo real",
    "hora": "2027-01-01T16:25:00-05:00",
    "titulo_original": "Jumanji: open world",
    "formato": "2D",
@@ -3766,7 +3166,7 @@
   },
   {
    "sala_id": "cp-mallplaza-nqs",
-   "pelicula": "Jumanji: En el mundo real",
+   "pelicula": "Jumanji: en el mundo real",
    "hora": "2027-01-01T16:30:00-05:00",
    "titulo_original": "Jumanji: open world",
    "formato": "2D",
@@ -3790,7 +3190,7 @@
   },
   {
    "sala_id": "rf-milenio",
-   "pelicula": "Jumanji: En el mundo real",
+   "pelicula": "Jumanji: en el mundo real",
    "hora": "2027-01-01T16:40:00-05:00",
    "titulo_original": "Jumanji: open world",
    "formato": "2D",
@@ -3862,7 +3262,7 @@
   },
   {
    "sala_id": "cp-diverplaza",
-   "pelicula": "Jumanji: En el mundo real",
+   "pelicula": "Jumanji: en el mundo real",
    "hora": "2027-01-01T16:55:00-05:00",
    "titulo_original": "Jumanji: open world",
    "formato": "2D",
@@ -3898,7 +3298,7 @@
   },
   {
    "sala_id": "cp-hayuelos",
-   "pelicula": "Jumanji: En el mundo real",
+   "pelicula": "Jumanji: en el mundo real",
    "hora": "2027-01-01T17:00:00-05:00",
    "titulo_original": "Jumanji: open world",
    "formato": "2D",
@@ -3910,7 +3310,7 @@
   },
   {
    "sala_id": "cp-plaza-claro",
-   "pelicula": "Jumanji: En el mundo real",
+   "pelicula": "Jumanji: en el mundo real",
    "hora": "2027-01-01T17:00:00-05:00",
    "titulo_original": "Jumanji: open world",
    "formato": "2D",
@@ -3946,7 +3346,7 @@
   },
   {
    "sala_id": "vz-eden",
-   "pelicula": "Jumanji: En el mundo real",
+   "pelicula": "Jumanji: en el mundo real",
    "hora": "2027-01-01T17:05:00-05:00",
    "titulo_original": "Jumanji: open world",
    "formato": "2D General",
@@ -4042,7 +3442,7 @@
   },
   {
    "sala_id": "cp-hayuelos",
-   "pelicula": "Jumanji: En el mundo real",
+   "pelicula": "Jumanji: en el mundo real",
    "hora": "2027-01-01T17:15:00-05:00",
    "titulo_original": "Jumanji: open world",
    "formato": "2D",
@@ -4090,7 +3490,7 @@
   },
   {
    "sala_id": "rf-villa-del-rio",
-   "pelicula": "Jumanji: En el mundo real",
+   "pelicula": "Jumanji: en el mundo real",
    "hora": "2027-01-01T17:20:00-05:00",
    "titulo_original": "Jumanji: open world",
    "formato": "2D",
@@ -4198,7 +3598,7 @@
   },
   {
    "sala_id": "rf-san-rafael",
-   "pelicula": "Jumanji: En el mundo real",
+   "pelicula": "Jumanji: en el mundo real",
    "hora": "2027-01-01T17:30:00-05:00",
    "titulo_original": "Jumanji: open world",
    "formato": "2D",
@@ -4270,7 +3670,7 @@
   },
   {
    "sala_id": "rf-altavista",
-   "pelicula": "Jumanji: En el mundo real",
+   "pelicula": "Jumanji: en el mundo real",
    "hora": "2027-01-01T17:40:00-05:00",
    "titulo_original": "Jumanji: open world",
    "formato": "2D",
@@ -4282,7 +3682,7 @@
   },
   {
    "sala_id": "rf-americas",
-   "pelicula": "Jumanji: En el mundo real",
+   "pelicula": "Jumanji: en el mundo real",
    "hora": "2027-01-01T17:40:00-05:00",
    "titulo_original": "Jumanji: open world",
    "formato": "2D",
@@ -4342,7 +3742,7 @@
   },
   {
    "sala_id": "cp-diverplaza",
-   "pelicula": "Jumanji: En el mundo real",
+   "pelicula": "Jumanji: en el mundo real",
    "hora": "2027-01-01T17:45:00-05:00",
    "titulo_original": "Jumanji: open world",
    "formato": "2D",
@@ -4438,7 +3838,7 @@
   },
   {
    "sala_id": "cp-plaza-claro",
-   "pelicula": "Jumanji: En el mundo real",
+   "pelicula": "Jumanji: en el mundo real",
    "hora": "2027-01-01T18:00:00-05:00",
    "titulo_original": "Jumanji: open world",
    "formato": "2D",
@@ -4450,7 +3850,7 @@
   },
   {
    "sala_id": "rf-altavista",
-   "pelicula": "Jumanji: En el mundo real",
+   "pelicula": "Jumanji: en el mundo real",
    "hora": "2027-01-01T18:00:00-05:00",
    "titulo_original": "Jumanji: open world",
    "formato": "2D",
@@ -4462,7 +3862,7 @@
   },
   {
    "sala_id": "rf-milenio",
-   "pelicula": "Jumanji: En el mundo real",
+   "pelicula": "Jumanji: en el mundo real",
    "hora": "2027-01-01T18:00:00-05:00",
    "titulo_original": "Jumanji: open world",
    "formato": "2D",
@@ -4474,7 +3874,7 @@
   },
   {
    "sala_id": "rf-villa-del-rio",
-   "pelicula": "Jumanji: En el mundo real",
+   "pelicula": "Jumanji: en el mundo real",
    "hora": "2027-01-01T18:00:00-05:00",
    "titulo_original": "Jumanji: open world",
    "formato": "2D",
@@ -4486,7 +3886,7 @@
   },
   {
    "sala_id": "vz-eden",
-   "pelicula": "Jumanji: En el mundo real",
+   "pelicula": "Jumanji: en el mundo real",
    "hora": "2027-01-01T18:00:00-05:00",
    "titulo_original": "Jumanji: open world",
    "formato": "2D General",
@@ -4510,7 +3910,7 @@
   },
   {
    "sala_id": "cp-mallplaza-nqs",
-   "pelicula": "Jumanji: En el mundo real",
+   "pelicula": "Jumanji: en el mundo real",
    "hora": "2027-01-01T18:05:00-05:00",
    "titulo_original": "Jumanji: open world",
    "formato": "2D",
@@ -4678,7 +4078,7 @@
   },
   {
    "sala_id": "rf-americas",
-   "pelicula": "Jumanji: En el mundo real",
+   "pelicula": "Jumanji: en el mundo real",
    "hora": "2027-01-01T18:20:00-05:00",
    "titulo_original": "Jumanji: open world",
    "formato": "2D",
@@ -4870,7 +4270,7 @@
   },
   {
    "sala_id": "rf-san-rafael",
-   "pelicula": "Jumanji: En el mundo real",
+   "pelicula": "Jumanji: en el mundo real",
    "hora": "2027-01-01T18:40:00-05:00",
    "titulo_original": "Jumanji: open world",
    "formato": "2D",
@@ -4894,7 +4294,7 @@
   },
   {
    "sala_id": "cp-diverplaza",
-   "pelicula": "Jumanji: En el mundo real",
+   "pelicula": "Jumanji: en el mundo real",
    "hora": "2027-01-01T18:45:00-05:00",
    "titulo_original": "Jumanji: open world",
    "formato": "2D",
@@ -4930,7 +4330,7 @@
   },
   {
    "sala_id": "rf-altavista",
-   "pelicula": "Jumanji: En el mundo real",
+   "pelicula": "Jumanji: en el mundo real",
    "hora": "2027-01-01T18:50:00-05:00",
    "titulo_original": "Jumanji: open world",
    "formato": "2D",
@@ -4954,7 +4354,7 @@
   },
   {
    "sala_id": "rf-milenio",
-   "pelicula": "Jumanji: En el mundo real",
+   "pelicula": "Jumanji: en el mundo real",
    "hora": "2027-01-01T18:50:00-05:00",
    "titulo_original": "Jumanji: open world",
    "formato": "2D",
@@ -4978,7 +4378,7 @@
   },
   {
    "sala_id": "rf-villa-del-rio",
-   "pelicula": "Jumanji: En el mundo real",
+   "pelicula": "Jumanji: en el mundo real",
    "hora": "2027-01-01T18:50:00-05:00",
    "titulo_original": "Jumanji: open world",
    "formato": "2D",
@@ -4990,7 +4390,7 @@
   },
   {
    "sala_id": "vz-eden",
-   "pelicula": "Jumanji: En el mundo real",
+   "pelicula": "Jumanji: en el mundo real",
    "hora": "2027-01-01T18:50:00-05:00",
    "titulo_original": "Jumanji: open world",
    "formato": "2D Ge Y Vip",
@@ -5050,7 +4450,7 @@
   },
   {
    "sala_id": "cp-mallplaza-nqs",
-   "pelicula": "Jumanji: En el mundo real",
+   "pelicula": "Jumanji: en el mundo real",
    "hora": "2027-01-01T18:55:00-05:00",
    "titulo_original": "Jumanji: open world",
    "formato": "2D",
@@ -5098,7 +4498,7 @@
   },
   {
    "sala_id": "cp-hayuelos",
-   "pelicula": "Jumanji: En el mundo real",
+   "pelicula": "Jumanji: en el mundo real",
    "hora": "2027-01-01T19:00:00-05:00",
    "titulo_original": "Jumanji: open world",
    "formato": "2D",
@@ -5134,7 +4534,7 @@
   },
   {
    "sala_id": "rf-americas",
-   "pelicula": "Jumanji: En el mundo real",
+   "pelicula": "Jumanji: en el mundo real",
    "hora": "2027-01-01T19:00:00-05:00",
    "titulo_original": "Jumanji: open world",
    "formato": "2D",
@@ -5242,7 +4642,7 @@
   },
   {
    "sala_id": "cp-diverplaza",
-   "pelicula": "Jumanji: En el mundo real",
+   "pelicula": "Jumanji: en el mundo real",
    "hora": "2027-01-01T19:15:00-05:00",
    "titulo_original": "Jumanji: open world",
    "formato": "2D",
@@ -5410,7 +4810,7 @@
   },
   {
    "sala_id": "cp-mallplaza-nqs",
-   "pelicula": "Jumanji: En el mundo real",
+   "pelicula": "Jumanji: en el mundo real",
    "hora": "2027-01-01T19:40:00-05:00",
    "titulo_original": "Jumanji: open world",
    "formato": "2D",
@@ -5470,7 +4870,7 @@
   },
   {
    "sala_id": "vz-eden",
-   "pelicula": "Jumanji: En el mundo real",
+   "pelicula": "Jumanji: en el mundo real",
    "hora": "2027-01-01T19:45:00-05:00",
    "titulo_original": "Jumanji: open world",
    "formato": "2D General",
@@ -5506,7 +4906,7 @@
   },
   {
    "sala_id": "cp-hayuelos",
-   "pelicula": "Jumanji: En el mundo real",
+   "pelicula": "Jumanji: en el mundo real",
    "hora": "2027-01-01T20:00:00-05:00",
    "titulo_original": "Jumanji: open world",
    "formato": "2D",
@@ -5602,7 +5002,7 @@
   },
   {
    "sala_id": "rf-villa-del-rio",
-   "pelicula": "Jumanji: En el mundo real",
+   "pelicula": "Jumanji: en el mundo real",
    "hora": "2027-01-01T20:15:00-05:00",
    "titulo_original": "Jumanji: open world",
    "formato": "2D",
@@ -5626,7 +5026,7 @@
   },
   {
    "sala_id": "rf-san-rafael",
-   "pelicula": "Jumanji: En el mundo real",
+   "pelicula": "Jumanji: en el mundo real",
    "hora": "2027-01-01T20:20:00-05:00",
    "titulo_original": "Jumanji: open world",
    "formato": "2D",
@@ -5686,7 +5086,7 @@
   },
   {
    "sala_id": "cp-hayuelos",
-   "pelicula": "Jumanji: En el mundo real",
+   "pelicula": "Jumanji: en el mundo real",
    "hora": "2027-01-01T20:30:00-05:00",
    "titulo_original": "Jumanji: open world",
    "formato": "2D",
@@ -5698,7 +5098,7 @@
   },
   {
    "sala_id": "cp-plaza-claro",
-   "pelicula": "Jumanji: En el mundo real",
+   "pelicula": "Jumanji: en el mundo real",
    "hora": "2027-01-01T20:30:00-05:00",
    "titulo_original": "Jumanji: open world",
    "formato": "2D",
@@ -5722,7 +5122,7 @@
   },
   {
    "sala_id": "rf-americas",
-   "pelicula": "Jumanji: En el mundo real",
+   "pelicula": "Jumanji: en el mundo real",
    "hora": "2027-01-01T20:30:00-05:00",
    "titulo_original": "Jumanji: open world",
    "formato": "2D",
@@ -5746,7 +5146,7 @@
   },
   {
    "sala_id": "cp-diverplaza",
-   "pelicula": "Jumanji: En el mundo real",
+   "pelicula": "Jumanji: en el mundo real",
    "hora": "2027-01-01T20:35:00-05:00",
    "titulo_original": "Jumanji: open world",
    "formato": "2D",
@@ -5806,7 +5206,7 @@
   },
   {
    "sala_id": "vz-eden",
-   "pelicula": "Jumanji: En el mundo real",
+   "pelicula": "Jumanji: en el mundo real",
    "hora": "2027-01-01T20:40:00-05:00",
    "titulo_original": "Jumanji: open world",
    "formato": "2D General",
@@ -5878,7 +5278,7 @@
   },
   {
    "sala_id": "rf-altavista",
-   "pelicula": "Jumanji: En el mundo real",
+   "pelicula": "Jumanji: en el mundo real",
    "hora": "2027-01-01T20:50:00-05:00",
    "titulo_original": "Jumanji: open world",
    "formato": "2D",
@@ -5890,7 +5290,7 @@
   },
   {
    "sala_id": "rf-milenio",
-   "pelicula": "Jumanji: En el mundo real",
+   "pelicula": "Jumanji: en el mundo real",
    "hora": "2027-01-01T20:50:00-05:00",
    "titulo_original": "Jumanji: open world",
    "formato": "2D",
@@ -5902,7 +5302,7 @@
   },
   {
    "sala_id": "rf-villa-del-rio",
-   "pelicula": "Jumanji: En el mundo real",
+   "pelicula": "Jumanji: en el mundo real",
    "hora": "2027-01-01T20:50:00-05:00",
    "titulo_original": "Jumanji: open world",
    "formato": "2D",
@@ -5926,7 +5326,7 @@
   },
   {
    "sala_id": "cp-mallplaza-nqs",
-   "pelicula": "Jumanji: En el mundo real",
+   "pelicula": "Jumanji: en el mundo real",
    "hora": "2027-01-01T20:55:00-05:00",
    "titulo_original": "Jumanji: open world",
    "formato": "2D",
@@ -5962,7 +5362,7 @@
   },
   {
    "sala_id": "cp-plaza-claro",
-   "pelicula": "Jumanji: En el mundo real",
+   "pelicula": "Jumanji: en el mundo real",
    "hora": "2027-01-01T21:00:00-05:00",
    "titulo_original": "Jumanji: open world",
    "formato": "2D",
@@ -6070,7 +5470,7 @@
   },
   {
    "sala_id": "rf-americas",
-   "pelicula": "Jumanji: En el mundo real",
+   "pelicula": "Jumanji: en el mundo real",
    "hora": "2027-01-01T21:10:00-05:00",
    "titulo_original": "Jumanji: open world",
    "formato": "2D",
@@ -6286,7 +5686,7 @@
   },
   {
    "sala_id": "rf-san-rafael",
-   "pelicula": "Jumanji: En el mundo real",
+   "pelicula": "Jumanji: en el mundo real",
    "hora": "2027-01-01T21:30:00-05:00",
    "titulo_original": "Jumanji: open world",
    "formato": "2D",
@@ -6310,7 +5710,7 @@
   },
   {
    "sala_id": "vz-eden",
-   "pelicula": "Jumanji: En el mundo real",
+   "pelicula": "Jumanji: en el mundo real",
    "hora": "2027-01-01T21:30:00-05:00",
    "titulo_original": "Jumanji: open world",
    "formato": "2D Ge Y Vip",
@@ -6322,7 +5722,7 @@
   },
   {
    "sala_id": "cp-diverplaza",
-   "pelicula": "Jumanji: En el mundo real",
+   "pelicula": "Jumanji: en el mundo real",
    "hora": "2027-01-01T21:35:00-05:00",
    "titulo_original": "Jumanji: open world",
    "formato": "2D",
@@ -6370,7 +5770,7 @@
   },
   {
    "sala_id": "cp-mallplaza-nqs",
-   "pelicula": "Jumanji: En el mundo real",
+   "pelicula": "Jumanji: en el mundo real",
    "hora": "2027-01-01T21:40:00-05:00",
    "titulo_original": "Jumanji: open world",
    "formato": "2D",
@@ -6382,7 +5782,7 @@
   },
   {
    "sala_id": "rf-altavista",
-   "pelicula": "Jumanji: En el mundo real",
+   "pelicula": "Jumanji: en el mundo real",
    "hora": "2027-01-01T21:40:00-05:00",
    "titulo_original": "Jumanji: open world",
    "formato": "2D",
@@ -6406,7 +5806,7 @@
   },
   {
    "sala_id": "rf-milenio",
-   "pelicula": "Jumanji: En el mundo real",
+   "pelicula": "Jumanji: en el mundo real",
    "hora": "2027-01-01T21:40:00-05:00",
    "titulo_original": "Jumanji: open world",
    "formato": "2D",
@@ -6418,7 +5818,7 @@
   },
   {
    "sala_id": "rf-villa-del-rio",
-   "pelicula": "Jumanji: En el mundo real",
+   "pelicula": "Jumanji: en el mundo real",
    "hora": "2027-01-01T21:40:00-05:00",
    "titulo_original": "Jumanji: open world",
    "formato": "2D",
@@ -6514,7 +5914,7 @@
   },
   {
    "sala_id": "rf-americas",
-   "pelicula": "Jumanji: En el mundo real",
+   "pelicula": "Jumanji: en el mundo real",
    "hora": "2027-01-01T21:50:00-05:00",
    "titulo_original": "Jumanji: open world",
    "formato": "2D",
@@ -6586,7 +5986,7 @@
   },
   {
    "sala_id": "cp-hayuelos",
-   "pelicula": "Jumanji: En el mundo real",
+   "pelicula": "Jumanji: en el mundo real",
    "hora": "2027-01-01T22:00:00-05:00",
    "titulo_original": "Jumanji: open world",
    "formato": "2D",
@@ -6634,7 +6034,7 @@
   },
   {
    "sala_id": "cp-diverplaza",
-   "pelicula": "Jumanji: En el mundo real",
+   "pelicula": "Jumanji: en el mundo real",
    "hora": "2027-01-01T22:05:00-05:00",
    "titulo_original": "Jumanji: open world",
    "formato": "2D",
@@ -6802,7 +6202,7 @@
   },
   {
    "sala_id": "cp-mallplaza-nqs",
-   "pelicula": "Jumanji: En el mundo real",
+   "pelicula": "Jumanji: en el mundo real",
    "hora": "2027-01-01T22:25:00-05:00",
    "titulo_original": "Jumanji: open world",
    "formato": "2D",
@@ -6970,7 +6370,7 @@
   },
   {
    "sala_id": "vz-eden",
-   "pelicula": "Jumanji: En el mundo real",
+   "pelicula": "Jumanji: en el mundo real",
    "hora": "2027-01-01T22:30:00-05:00",
    "titulo_original": "Jumanji: open world",
    "formato": "2D General",
@@ -6982,7 +6382,7 @@
   },
   {
    "sala_id": "cp-hayuelos",
-   "pelicula": "Jumanji: En el mundo real",
+   "pelicula": "Jumanji: en el mundo real",
    "hora": "2027-01-01T22:45:00-05:00",
    "titulo_original": "Jumanji: open world",
    "formato": "2D",
@@ -7054,7 +6454,7 @@
   },
   {
    "sala_id": "cp-plaza-claro",
-   "pelicula": "Jumanji: En el mundo real",
+   "pelicula": "Jumanji: en el mundo real",
    "hora": "2027-01-02T10:00:00-05:00",
    "titulo_original": "Jumanji: open world",
    "formato": "2D",
@@ -7282,7 +6682,7 @@
   },
   {
    "sala_id": "cp-hayuelos",
-   "pelicula": "Jumanji: En el mundo real",
+   "pelicula": "Jumanji: en el mundo real",
    "hora": "2027-01-02T11:15:00-05:00",
    "titulo_original": "Jumanji: open world",
    "formato": "2D",
@@ -7414,7 +6814,7 @@
   },
   {
    "sala_id": "rf-altavista",
-   "pelicula": "Jumanji: En el mundo real",
+   "pelicula": "Jumanji: en el mundo real",
    "hora": "2027-01-02T11:40:00-05:00",
    "titulo_original": "Jumanji: open world",
    "formato": "2D",
@@ -7426,7 +6826,7 @@
   },
   {
    "sala_id": "rf-villa-del-rio",
-   "pelicula": "Jumanji: En el mundo real",
+   "pelicula": "Jumanji: en el mundo real",
    "hora": "2027-01-02T11:40:00-05:00",
    "titulo_original": "Jumanji: open world",
    "formato": "2D",
@@ -7462,7 +6862,7 @@
   },
   {
    "sala_id": "cp-diverplaza",
-   "pelicula": "Jumanji: En el mundo real",
+   "pelicula": "Jumanji: en el mundo real",
    "hora": "2027-01-02T11:50:00-05:00",
    "titulo_original": "Jumanji: open world",
    "formato": "2D",
@@ -7522,7 +6922,7 @@
   },
   {
    "sala_id": "cp-mallplaza-nqs",
-   "pelicula": "Jumanji: En el mundo real",
+   "pelicula": "Jumanji: en el mundo real",
    "hora": "2027-01-02T12:00:00-05:00",
    "titulo_original": "Jumanji: open world",
    "formato": "2D",
@@ -7534,7 +6934,7 @@
   },
   {
    "sala_id": "cp-plaza-claro",
-   "pelicula": "Jumanji: En el mundo real",
+   "pelicula": "Jumanji: en el mundo real",
    "hora": "2027-01-02T12:00:00-05:00",
    "titulo_original": "Jumanji: open world",
    "formato": "2D",
@@ -7558,7 +6958,7 @@
   },
   {
    "sala_id": "rf-americas",
-   "pelicula": "Jumanji: En el mundo real",
+   "pelicula": "Jumanji: en el mundo real",
    "hora": "2027-01-02T12:00:00-05:00",
    "titulo_original": "Jumanji: open world",
    "formato": "2D",
@@ -7678,7 +7078,7 @@
   },
   {
    "sala_id": "cp-mallplaza-nqs",
-   "pelicula": "Jumanji: En el mundo real",
+   "pelicula": "Jumanji: en el mundo real",
    "hora": "2027-01-02T12:20:00-05:00",
    "titulo_original": "Jumanji: open world",
    "formato": "2D",
@@ -7690,7 +7090,7 @@
   },
   {
    "sala_id": "rf-altavista",
-   "pelicula": "Jumanji: En el mundo real",
+   "pelicula": "Jumanji: en el mundo real",
    "hora": "2027-01-02T12:20:00-05:00",
    "titulo_original": "Jumanji: open world",
    "formato": "2D",
@@ -7702,7 +7102,7 @@
   },
   {
    "sala_id": "rf-milenio",
-   "pelicula": "Jumanji: En el mundo real",
+   "pelicula": "Jumanji: en el mundo real",
    "hora": "2027-01-02T12:20:00-05:00",
    "titulo_original": "Jumanji: open world",
    "formato": "2D",
@@ -7726,7 +7126,7 @@
   },
   {
    "sala_id": "rf-villa-del-rio",
-   "pelicula": "Jumanji: En el mundo real",
+   "pelicula": "Jumanji: en el mundo real",
    "hora": "2027-01-02T12:20:00-05:00",
    "titulo_original": "Jumanji: open world",
    "formato": "2D",
@@ -7750,7 +7150,7 @@
   },
   {
    "sala_id": "cp-hayuelos",
-   "pelicula": "Jumanji: En el mundo real",
+   "pelicula": "Jumanji: en el mundo real",
    "hora": "2027-01-02T12:30:00-05:00",
    "titulo_original": "Jumanji: open world",
    "formato": "2D",
@@ -7834,7 +7234,7 @@
   },
   {
    "sala_id": "rf-americas",
-   "pelicula": "Jumanji: En el mundo real",
+   "pelicula": "Jumanji: en el mundo real",
    "hora": "2027-01-02T12:40:00-05:00",
    "titulo_original": "Jumanji: open world",
    "formato": "2D",
@@ -7918,7 +7318,7 @@
   },
   {
    "sala_id": "cp-mallplaza-nqs",
-   "pelicula": "Jumanji: En el mundo real",
+   "pelicula": "Jumanji: en el mundo real",
    "hora": "2027-01-02T13:00:00-05:00",
    "titulo_original": "Jumanji: open world",
    "formato": "2D",
@@ -7942,7 +7342,7 @@
   },
   {
    "sala_id": "rf-san-rafael",
-   "pelicula": "Jumanji: En el mundo real",
+   "pelicula": "Jumanji: en el mundo real",
    "hora": "2027-01-02T13:00:00-05:00",
    "titulo_original": "Jumanji: open world",
    "formato": "2D",
@@ -7978,7 +7378,7 @@
   },
   {
    "sala_id": "cp-diverplaza",
-   "pelicula": "Jumanji: En el mundo real",
+   "pelicula": "Jumanji: en el mundo real",
    "hora": "2027-01-02T13:05:00-05:00",
    "titulo_original": "Jumanji: open world",
    "formato": "2D",
@@ -7990,7 +7390,7 @@
   },
   {
    "sala_id": "rf-altavista",
-   "pelicula": "Jumanji: En el mundo real",
+   "pelicula": "Jumanji: en el mundo real",
    "hora": "2027-01-02T13:10:00-05:00",
    "titulo_original": "Jumanji: open world",
    "formato": "2D",
@@ -8002,7 +7402,7 @@
   },
   {
    "sala_id": "rf-milenio",
-   "pelicula": "Jumanji: En el mundo real",
+   "pelicula": "Jumanji: en el mundo real",
    "hora": "2027-01-02T13:10:00-05:00",
    "titulo_original": "Jumanji: open world",
    "formato": "2D",
@@ -8014,7 +7414,7 @@
   },
   {
    "sala_id": "rf-villa-del-rio",
-   "pelicula": "Jumanji: En el mundo real",
+   "pelicula": "Jumanji: en el mundo real",
    "hora": "2027-01-02T13:10:00-05:00",
    "titulo_original": "Jumanji: open world",
    "formato": "2D",
@@ -8026,7 +7426,7 @@
   },
   {
    "sala_id": "cp-hayuelos",
-   "pelicula": "Jumanji: En el mundo real",
+   "pelicula": "Jumanji: en el mundo real",
    "hora": "2027-01-02T13:15:00-05:00",
    "titulo_original": "Jumanji: open world",
    "formato": "2D",
@@ -8074,7 +7474,7 @@
   },
   {
    "sala_id": "rf-americas",
-   "pelicula": "Jumanji: En el mundo real",
+   "pelicula": "Jumanji: en el mundo real",
    "hora": "2027-01-02T13:20:00-05:00",
    "titulo_original": "Jumanji: open world",
    "formato": "2D",
@@ -8098,7 +7498,7 @@
   },
   {
    "sala_id": "cp-diverplaza",
-   "pelicula": "Jumanji: En el mundo real",
+   "pelicula": "Jumanji: en el mundo real",
    "hora": "2027-01-02T13:35:00-05:00",
    "titulo_original": "Jumanji: open world",
    "formato": "2D",
@@ -8134,7 +7534,7 @@
   },
   {
    "sala_id": "cp-mallplaza-nqs",
-   "pelicula": "Jumanji: En el mundo real",
+   "pelicula": "Jumanji: en el mundo real",
    "hora": "2027-01-02T13:40:00-05:00",
    "titulo_original": "Jumanji: open world",
    "formato": "2D",
@@ -8146,7 +7546,7 @@
   },
   {
    "sala_id": "cp-plaza-claro",
-   "pelicula": "Jumanji: En el mundo real",
+   "pelicula": "Jumanji: en el mundo real",
    "hora": "2027-01-02T13:40:00-05:00",
    "titulo_original": "Jumanji: open world",
    "formato": "2D",
@@ -8170,7 +7570,7 @@
   },
   {
    "sala_id": "cp-hayuelos",
-   "pelicula": "Jumanji: En el mundo real",
+   "pelicula": "Jumanji: en el mundo real",
    "hora": "2027-01-02T13:45:00-05:00",
    "titulo_original": "Jumanji: open world",
    "formato": "2D",
@@ -8194,7 +7594,7 @@
   },
   {
    "sala_id": "rf-milenio",
-   "pelicula": "Jumanji: En el mundo real",
+   "pelicula": "Jumanji: en el mundo real",
    "hora": "2027-01-02T13:50:00-05:00",
    "titulo_original": "Jumanji: open world",
    "formato": "2D",
@@ -8278,7 +7678,7 @@
   },
   {
    "sala_id": "cp-diverplaza",
-   "pelicula": "Jumanji: En el mundo real",
+   "pelicula": "Jumanji: en el mundo real",
    "hora": "2027-01-02T14:10:00-05:00",
    "titulo_original": "Jumanji: open world",
    "formato": "2D",
@@ -8326,7 +7726,7 @@
   },
   {
    "sala_id": "cp-hayuelos",
-   "pelicula": "Jumanji: En el mundo real",
+   "pelicula": "Jumanji: en el mundo real",
    "hora": "2027-01-02T14:15:00-05:00",
    "titulo_original": "Jumanji: open world",
    "formato": "2D",
@@ -8422,7 +7822,7 @@
   },
   {
    "sala_id": "rf-villa-del-rio",
-   "pelicula": "Jumanji: En el mundo real",
+   "pelicula": "Jumanji: en el mundo real",
    "hora": "2027-01-02T14:30:00-05:00",
    "titulo_original": "Jumanji: open world",
    "formato": "2D",
@@ -8482,7 +7882,7 @@
   },
   {
    "sala_id": "rf-san-rafael",
-   "pelicula": "Jumanji: En el mundo real",
+   "pelicula": "Jumanji: en el mundo real",
    "hora": "2027-01-02T14:40:00-05:00",
    "titulo_original": "Jumanji: open world",
    "formato": "2D",
@@ -8518,7 +7918,7 @@
   },
   {
    "sala_id": "rf-americas",
-   "pelicula": "Jumanji: En el mundo real",
+   "pelicula": "Jumanji: en el mundo real",
    "hora": "2027-01-02T14:50:00-05:00",
    "titulo_original": "Jumanji: open world",
    "formato": "2D",
@@ -8542,7 +7942,7 @@
   },
   {
    "sala_id": "cp-diverplaza",
-   "pelicula": "Jumanji: En el mundo real",
+   "pelicula": "Jumanji: en el mundo real",
    "hora": "2027-01-02T14:55:00-05:00",
    "titulo_original": "Jumanji: open world",
    "formato": "2D",
@@ -8578,7 +7978,7 @@
   },
   {
    "sala_id": "cp-plaza-claro",
-   "pelicula": "Jumanji: En el mundo real",
+   "pelicula": "Jumanji: en el mundo real",
    "hora": "2027-01-02T15:00:00-05:00",
    "titulo_original": "Jumanji: open world",
    "formato": "2D",
@@ -8698,7 +8098,7 @@
   },
   {
    "sala_id": "rf-altavista",
-   "pelicula": "Jumanji: En el mundo real",
+   "pelicula": "Jumanji: en el mundo real",
    "hora": "2027-01-02T15:10:00-05:00",
    "titulo_original": "Jumanji: open world",
    "formato": "2D",
@@ -8722,7 +8122,7 @@
   },
   {
    "sala_id": "rf-milenio",
-   "pelicula": "Jumanji: En el mundo real",
+   "pelicula": "Jumanji: en el mundo real",
    "hora": "2027-01-02T15:10:00-05:00",
    "titulo_original": "Jumanji: open world",
    "formato": "2D",
@@ -8734,7 +8134,7 @@
   },
   {
    "sala_id": "rf-villa-del-rio",
-   "pelicula": "Jumanji: En el mundo real",
+   "pelicula": "Jumanji: en el mundo real",
    "hora": "2027-01-02T15:10:00-05:00",
    "titulo_original": "Jumanji: open world",
    "formato": "2D",
@@ -8782,7 +8182,7 @@
   },
   {
    "sala_id": "cp-mallplaza-nqs",
-   "pelicula": "Jumanji: En el mundo real",
+   "pelicula": "Jumanji: en el mundo real",
    "hora": "2027-01-02T15:20:00-05:00",
    "titulo_original": "Jumanji: open world",
    "formato": "2D",
@@ -8842,7 +8242,7 @@
   },
   {
    "sala_id": "cp-hayuelos",
-   "pelicula": "Jumanji: En el mundo real",
+   "pelicula": "Jumanji: en el mundo real",
    "hora": "2027-01-02T15:30:00-05:00",
    "titulo_original": "Jumanji: open world",
    "formato": "2D",
@@ -8854,7 +8254,7 @@
   },
   {
    "sala_id": "rf-americas",
-   "pelicula": "Jumanji: En el mundo real",
+   "pelicula": "Jumanji: en el mundo real",
    "hora": "2027-01-02T15:30:00-05:00",
    "titulo_original": "Jumanji: open world",
    "formato": "2D",
@@ -8974,7 +8374,7 @@
   },
   {
    "sala_id": "cp-mallplaza-nqs",
-   "pelicula": "Jumanji: En el mundo real",
+   "pelicula": "Jumanji: en el mundo real",
    "hora": "2027-01-02T15:50:00-05:00",
    "titulo_original": "Jumanji: open world",
    "formato": "2D",
@@ -8998,7 +8398,7 @@
   },
   {
    "sala_id": "rf-san-rafael",
-   "pelicula": "Jumanji: En el mundo real",
+   "pelicula": "Jumanji: en el mundo real",
    "hora": "2027-01-02T15:50:00-05:00",
    "titulo_original": "Jumanji: open world",
    "formato": "2D",
@@ -9022,7 +8422,7 @@
   },
   {
    "sala_id": "cp-diverplaza",
-   "pelicula": "Jumanji: En el mundo real",
+   "pelicula": "Jumanji: en el mundo real",
    "hora": "2027-01-02T15:55:00-05:00",
    "titulo_original": "Jumanji: open world",
    "formato": "2D",
@@ -9058,7 +8458,7 @@
   },
   {
    "sala_id": "rf-altavista",
-   "pelicula": "Jumanji: En el mundo real",
+   "pelicula": "Jumanji: en el mundo real",
    "hora": "2027-01-02T16:00:00-05:00",
    "titulo_original": "Jumanji: open world",
    "formato": "2D",
@@ -9070,7 +8470,7 @@
   },
   {
    "sala_id": "rf-milenio",
-   "pelicula": "Jumanji: En el mundo real",
+   "pelicula": "Jumanji: en el mundo real",
    "hora": "2027-01-02T16:00:00-05:00",
    "titulo_original": "Jumanji: open world",
    "formato": "2D",
@@ -9082,7 +8482,7 @@
   },
   {
    "sala_id": "rf-villa-del-rio",
-   "pelicula": "Jumanji: En el mundo real",
+   "pelicula": "Jumanji: en el mundo real",
    "hora": "2027-01-02T16:00:00-05:00",
    "titulo_original": "Jumanji: open world",
    "formato": "2D",
@@ -9154,7 +8554,7 @@
   },
   {
    "sala_id": "rf-americas",
-   "pelicula": "Jumanji: En el mundo real",
+   "pelicula": "Jumanji: en el mundo real",
    "hora": "2027-01-02T16:10:00-05:00",
    "titulo_original": "Jumanji: open world",
    "formato": "2D",
@@ -9178,7 +8578,7 @@
   },
   {
    "sala_id": "cp-hayuelos",
-   "pelicula": "Jumanji: En el mundo real",
+   "pelicula": "Jumanji: en el mundo real",
    "hora": "2027-01-02T16:15:00-05:00",
    "titulo_original": "Jumanji: open world",
    "formato": "2D",
@@ -9202,7 +8602,7 @@
   },
   {
    "sala_id": "cp-diverplaza",
-   "pelicula": "Jumanji: En el mundo real",
+   "pelicula": "Jumanji: en el mundo real",
    "hora": "2027-01-02T16:25:00-05:00",
    "titulo_original": "Jumanji: open world",
    "formato": "2D",
@@ -9226,7 +8626,7 @@
   },
   {
    "sala_id": "cp-mallplaza-nqs",
-   "pelicula": "Jumanji: En el mundo real",
+   "pelicula": "Jumanji: en el mundo real",
    "hora": "2027-01-02T16:30:00-05:00",
    "titulo_original": "Jumanji: open world",
    "formato": "2D",
@@ -9250,7 +8650,7 @@
   },
   {
    "sala_id": "rf-milenio",
-   "pelicula": "Jumanji: En el mundo real",
+   "pelicula": "Jumanji: en el mundo real",
    "hora": "2027-01-02T16:40:00-05:00",
    "titulo_original": "Jumanji: open world",
    "formato": "2D",
@@ -9298,7 +8698,7 @@
   },
   {
    "sala_id": "cp-diverplaza",
-   "pelicula": "Jumanji: En el mundo real",
+   "pelicula": "Jumanji: en el mundo real",
    "hora": "2027-01-02T16:55:00-05:00",
    "titulo_original": "Jumanji: open world",
    "formato": "2D",
@@ -9322,7 +8722,7 @@
   },
   {
    "sala_id": "cp-hayuelos",
-   "pelicula": "Jumanji: En el mundo real",
+   "pelicula": "Jumanji: en el mundo real",
    "hora": "2027-01-02T17:00:00-05:00",
    "titulo_original": "Jumanji: open world",
    "formato": "2D",
@@ -9334,7 +8734,7 @@
   },
   {
    "sala_id": "cp-plaza-claro",
-   "pelicula": "Jumanji: En el mundo real",
+   "pelicula": "Jumanji: en el mundo real",
    "hora": "2027-01-02T17:00:00-05:00",
    "titulo_original": "Jumanji: open world",
    "formato": "2D",
@@ -9430,7 +8830,7 @@
   },
   {
    "sala_id": "cp-hayuelos",
-   "pelicula": "Jumanji: En el mundo real",
+   "pelicula": "Jumanji: en el mundo real",
    "hora": "2027-01-02T17:15:00-05:00",
    "titulo_original": "Jumanji: open world",
    "formato": "2D",
@@ -9478,7 +8878,7 @@
   },
   {
    "sala_id": "rf-villa-del-rio",
-   "pelicula": "Jumanji: En el mundo real",
+   "pelicula": "Jumanji: en el mundo real",
    "hora": "2027-01-02T17:20:00-05:00",
    "titulo_original": "Jumanji: open world",
    "formato": "2D",
@@ -9538,7 +8938,7 @@
   },
   {
    "sala_id": "rf-san-rafael",
-   "pelicula": "Jumanji: En el mundo real",
+   "pelicula": "Jumanji: en el mundo real",
    "hora": "2027-01-02T17:30:00-05:00",
    "titulo_original": "Jumanji: open world",
    "formato": "2D",
@@ -9598,7 +8998,7 @@
   },
   {
    "sala_id": "rf-altavista",
-   "pelicula": "Jumanji: En el mundo real",
+   "pelicula": "Jumanji: en el mundo real",
    "hora": "2027-01-02T17:40:00-05:00",
    "titulo_original": "Jumanji: open world",
    "formato": "2D",
@@ -9610,7 +9010,7 @@
   },
   {
    "sala_id": "rf-americas",
-   "pelicula": "Jumanji: En el mundo real",
+   "pelicula": "Jumanji: en el mundo real",
    "hora": "2027-01-02T17:40:00-05:00",
    "titulo_original": "Jumanji: open world",
    "formato": "2D",
@@ -9646,7 +9046,7 @@
   },
   {
    "sala_id": "cp-diverplaza",
-   "pelicula": "Jumanji: En el mundo real",
+   "pelicula": "Jumanji: en el mundo real",
    "hora": "2027-01-02T17:45:00-05:00",
    "titulo_original": "Jumanji: open world",
    "formato": "2D",
@@ -9706,7 +9106,7 @@
   },
   {
    "sala_id": "cp-plaza-claro",
-   "pelicula": "Jumanji: En el mundo real",
+   "pelicula": "Jumanji: en el mundo real",
    "hora": "2027-01-02T18:00:00-05:00",
    "titulo_original": "Jumanji: open world",
    "formato": "2D",
@@ -9718,7 +9118,7 @@
   },
   {
    "sala_id": "rf-altavista",
-   "pelicula": "Jumanji: En el mundo real",
+   "pelicula": "Jumanji: en el mundo real",
    "hora": "2027-01-02T18:00:00-05:00",
    "titulo_original": "Jumanji: open world",
    "formato": "2D",
@@ -9730,7 +9130,7 @@
   },
   {
    "sala_id": "rf-milenio",
-   "pelicula": "Jumanji: En el mundo real",
+   "pelicula": "Jumanji: en el mundo real",
    "hora": "2027-01-02T18:00:00-05:00",
    "titulo_original": "Jumanji: open world",
    "formato": "2D",
@@ -9742,7 +9142,7 @@
   },
   {
    "sala_id": "rf-villa-del-rio",
-   "pelicula": "Jumanji: En el mundo real",
+   "pelicula": "Jumanji: en el mundo real",
    "hora": "2027-01-02T18:00:00-05:00",
    "titulo_original": "Jumanji: open world",
    "formato": "2D",
@@ -9754,7 +9154,7 @@
   },
   {
    "sala_id": "cp-mallplaza-nqs",
-   "pelicula": "Jumanji: En el mundo real",
+   "pelicula": "Jumanji: en el mundo real",
    "hora": "2027-01-02T18:05:00-05:00",
    "titulo_original": "Jumanji: open world",
    "formato": "2D",
@@ -9862,7 +9262,7 @@
   },
   {
    "sala_id": "rf-americas",
-   "pelicula": "Jumanji: En el mundo real",
+   "pelicula": "Jumanji: en el mundo real",
    "hora": "2027-01-02T18:20:00-05:00",
    "titulo_original": "Jumanji: open world",
    "formato": "2D",
@@ -9994,7 +9394,7 @@
   },
   {
    "sala_id": "rf-san-rafael",
-   "pelicula": "Jumanji: En el mundo real",
+   "pelicula": "Jumanji: en el mundo real",
    "hora": "2027-01-02T18:40:00-05:00",
    "titulo_original": "Jumanji: open world",
    "formato": "2D",
@@ -10018,7 +9418,7 @@
   },
   {
    "sala_id": "cp-diverplaza",
-   "pelicula": "Jumanji: En el mundo real",
+   "pelicula": "Jumanji: en el mundo real",
    "hora": "2027-01-02T18:45:00-05:00",
    "titulo_original": "Jumanji: open world",
    "formato": "2D",
@@ -10042,7 +9442,7 @@
   },
   {
    "sala_id": "rf-altavista",
-   "pelicula": "Jumanji: En el mundo real",
+   "pelicula": "Jumanji: en el mundo real",
    "hora": "2027-01-02T18:50:00-05:00",
    "titulo_original": "Jumanji: open world",
    "formato": "2D",
@@ -10066,7 +9466,7 @@
   },
   {
    "sala_id": "rf-milenio",
-   "pelicula": "Jumanji: En el mundo real",
+   "pelicula": "Jumanji: en el mundo real",
    "hora": "2027-01-02T18:50:00-05:00",
    "titulo_original": "Jumanji: open world",
    "formato": "2D",
@@ -10090,7 +9490,7 @@
   },
   {
    "sala_id": "rf-villa-del-rio",
-   "pelicula": "Jumanji: En el mundo real",
+   "pelicula": "Jumanji: en el mundo real",
    "hora": "2027-01-02T18:50:00-05:00",
    "titulo_original": "Jumanji: open world",
    "formato": "2D",
@@ -10126,7 +9526,7 @@
   },
   {
    "sala_id": "cp-mallplaza-nqs",
-   "pelicula": "Jumanji: En el mundo real",
+   "pelicula": "Jumanji: en el mundo real",
    "hora": "2027-01-02T18:55:00-05:00",
    "titulo_original": "Jumanji: open world",
    "formato": "2D",
@@ -10162,7 +9562,7 @@
   },
   {
    "sala_id": "cp-hayuelos",
-   "pelicula": "Jumanji: En el mundo real",
+   "pelicula": "Jumanji: en el mundo real",
    "hora": "2027-01-02T19:00:00-05:00",
    "titulo_original": "Jumanji: open world",
    "formato": "2D",
@@ -10198,7 +9598,7 @@
   },
   {
    "sala_id": "rf-americas",
-   "pelicula": "Jumanji: En el mundo real",
+   "pelicula": "Jumanji: en el mundo real",
    "hora": "2027-01-02T19:00:00-05:00",
    "titulo_original": "Jumanji: open world",
    "formato": "2D",
@@ -10258,7 +9658,7 @@
   },
   {
    "sala_id": "cp-diverplaza",
-   "pelicula": "Jumanji: En el mundo real",
+   "pelicula": "Jumanji: en el mundo real",
    "hora": "2027-01-02T19:15:00-05:00",
    "titulo_original": "Jumanji: open world",
    "formato": "2D",
@@ -10390,7 +9790,7 @@
   },
   {
    "sala_id": "cp-mallplaza-nqs",
-   "pelicula": "Jumanji: En el mundo real",
+   "pelicula": "Jumanji: en el mundo real",
    "hora": "2027-01-02T19:40:00-05:00",
    "titulo_original": "Jumanji: open world",
    "formato": "2D",
@@ -10474,7 +9874,7 @@
   },
   {
    "sala_id": "cp-hayuelos",
-   "pelicula": "Jumanji: En el mundo real",
+   "pelicula": "Jumanji: en el mundo real",
    "hora": "2027-01-02T20:00:00-05:00",
    "titulo_original": "Jumanji: open world",
    "formato": "2D",
@@ -10558,7 +9958,7 @@
   },
   {
    "sala_id": "rf-villa-del-rio",
-   "pelicula": "Jumanji: En el mundo real",
+   "pelicula": "Jumanji: en el mundo real",
    "hora": "2027-01-02T20:15:00-05:00",
    "titulo_original": "Jumanji: open world",
    "formato": "2D",
@@ -10570,7 +9970,7 @@
   },
   {
    "sala_id": "rf-san-rafael",
-   "pelicula": "Jumanji: En el mundo real",
+   "pelicula": "Jumanji: en el mundo real",
    "hora": "2027-01-02T20:20:00-05:00",
    "titulo_original": "Jumanji: open world",
    "formato": "2D",
@@ -10606,7 +10006,7 @@
   },
   {
    "sala_id": "cp-hayuelos",
-   "pelicula": "Jumanji: En el mundo real",
+   "pelicula": "Jumanji: en el mundo real",
    "hora": "2027-01-02T20:30:00-05:00",
    "titulo_original": "Jumanji: open world",
    "formato": "2D",
@@ -10618,7 +10018,7 @@
   },
   {
    "sala_id": "cp-plaza-claro",
-   "pelicula": "Jumanji: En el mundo real",
+   "pelicula": "Jumanji: en el mundo real",
    "hora": "2027-01-02T20:30:00-05:00",
    "titulo_original": "Jumanji: open world",
    "formato": "2D",
@@ -10642,7 +10042,7 @@
   },
   {
    "sala_id": "rf-americas",
-   "pelicula": "Jumanji: En el mundo real",
+   "pelicula": "Jumanji: en el mundo real",
    "hora": "2027-01-02T20:30:00-05:00",
    "titulo_original": "Jumanji: open world",
    "formato": "2D",
@@ -10666,7 +10066,7 @@
   },
   {
    "sala_id": "cp-diverplaza",
-   "pelicula": "Jumanji: En el mundo real",
+   "pelicula": "Jumanji: en el mundo real",
    "hora": "2027-01-02T20:35:00-05:00",
    "titulo_original": "Jumanji: open world",
    "formato": "2D",
@@ -10750,7 +10150,7 @@
   },
   {
    "sala_id": "rf-altavista",
-   "pelicula": "Jumanji: En el mundo real",
+   "pelicula": "Jumanji: en el mundo real",
    "hora": "2027-01-02T20:50:00-05:00",
    "titulo_original": "Jumanji: open world",
    "formato": "2D",
@@ -10762,7 +10162,7 @@
   },
   {
    "sala_id": "rf-milenio",
-   "pelicula": "Jumanji: En el mundo real",
+   "pelicula": "Jumanji: en el mundo real",
    "hora": "2027-01-02T20:50:00-05:00",
    "titulo_original": "Jumanji: open world",
    "formato": "2D",
@@ -10774,7 +10174,7 @@
   },
   {
    "sala_id": "rf-villa-del-rio",
-   "pelicula": "Jumanji: En el mundo real",
+   "pelicula": "Jumanji: en el mundo real",
    "hora": "2027-01-02T20:50:00-05:00",
    "titulo_original": "Jumanji: open world",
    "formato": "2D",
@@ -10798,7 +10198,7 @@
   },
   {
    "sala_id": "cp-mallplaza-nqs",
-   "pelicula": "Jumanji: En el mundo real",
+   "pelicula": "Jumanji: en el mundo real",
    "hora": "2027-01-02T20:55:00-05:00",
    "titulo_original": "Jumanji: open world",
    "formato": "2D",
@@ -10822,7 +10222,7 @@
   },
   {
    "sala_id": "cp-plaza-claro",
-   "pelicula": "Jumanji: En el mundo real",
+   "pelicula": "Jumanji: en el mundo real",
    "hora": "2027-01-02T21:00:00-05:00",
    "titulo_original": "Jumanji: open world",
    "formato": "2D",
@@ -10882,7 +10282,7 @@
   },
   {
    "sala_id": "rf-americas",
-   "pelicula": "Jumanji: En el mundo real",
+   "pelicula": "Jumanji: en el mundo real",
    "hora": "2027-01-02T21:10:00-05:00",
    "titulo_original": "Jumanji: open world",
    "formato": "2D",
@@ -11014,7 +10414,7 @@
   },
   {
    "sala_id": "rf-san-rafael",
-   "pelicula": "Jumanji: En el mundo real",
+   "pelicula": "Jumanji: en el mundo real",
    "hora": "2027-01-02T21:30:00-05:00",
    "titulo_original": "Jumanji: open world",
    "formato": "2D",
@@ -11038,7 +10438,7 @@
   },
   {
    "sala_id": "cp-diverplaza",
-   "pelicula": "Jumanji: En el mundo real",
+   "pelicula": "Jumanji: en el mundo real",
    "hora": "2027-01-02T21:35:00-05:00",
    "titulo_original": "Jumanji: open world",
    "formato": "2D",
@@ -11074,7 +10474,7 @@
   },
   {
    "sala_id": "cp-mallplaza-nqs",
-   "pelicula": "Jumanji: En el mundo real",
+   "pelicula": "Jumanji: en el mundo real",
    "hora": "2027-01-02T21:40:00-05:00",
    "titulo_original": "Jumanji: open world",
    "formato": "2D",
@@ -11086,7 +10486,7 @@
   },
   {
    "sala_id": "rf-altavista",
-   "pelicula": "Jumanji: En el mundo real",
+   "pelicula": "Jumanji: en el mundo real",
    "hora": "2027-01-02T21:40:00-05:00",
    "titulo_original": "Jumanji: open world",
    "formato": "2D",
@@ -11110,7 +10510,7 @@
   },
   {
    "sala_id": "rf-milenio",
-   "pelicula": "Jumanji: En el mundo real",
+   "pelicula": "Jumanji: en el mundo real",
    "hora": "2027-01-02T21:40:00-05:00",
    "titulo_original": "Jumanji: open world",
    "formato": "2D",
@@ -11122,7 +10522,7 @@
   },
   {
    "sala_id": "rf-villa-del-rio",
-   "pelicula": "Jumanji: En el mundo real",
+   "pelicula": "Jumanji: en el mundo real",
    "hora": "2027-01-02T21:40:00-05:00",
    "titulo_original": "Jumanji: open world",
    "formato": "2D",
@@ -11146,7 +10546,7 @@
   },
   {
    "sala_id": "rf-americas",
-   "pelicula": "Jumanji: En el mundo real",
+   "pelicula": "Jumanji: en el mundo real",
    "hora": "2027-01-02T21:50:00-05:00",
    "titulo_original": "Jumanji: open world",
    "formato": "2D",
@@ -11206,7 +10606,7 @@
   },
   {
    "sala_id": "cp-hayuelos",
-   "pelicula": "Jumanji: En el mundo real",
+   "pelicula": "Jumanji: en el mundo real",
    "hora": "2027-01-02T22:00:00-05:00",
    "titulo_original": "Jumanji: open world",
    "formato": "2D",
@@ -11254,7 +10654,7 @@
   },
   {
    "sala_id": "cp-diverplaza",
-   "pelicula": "Jumanji: En el mundo real",
+   "pelicula": "Jumanji: en el mundo real",
    "hora": "2027-01-02T22:05:00-05:00",
    "titulo_original": "Jumanji: open world",
    "formato": "2D",
@@ -11374,7 +10774,7 @@
   },
   {
    "sala_id": "cp-mallplaza-nqs",
-   "pelicula": "Jumanji: En el mundo real",
+   "pelicula": "Jumanji: en el mundo real",
    "hora": "2027-01-02T22:25:00-05:00",
    "titulo_original": "Jumanji: open world",
    "formato": "2D",
@@ -11482,7 +10882,7 @@
   },
   {
    "sala_id": "cp-hayuelos",
-   "pelicula": "Jumanji: En el mundo real",
+   "pelicula": "Jumanji: en el mundo real",
    "hora": "2027-01-02T22:45:00-05:00",
    "titulo_original": "Jumanji: open world",
    "formato": "2D",
